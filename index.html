@@ -139,6 +139,7 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-si
 .cal .t{background:light-dark(#eef6f9,#17303b);border-radius:6px;margin:2px 0;padding:3px 5px;display:block}
 .tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:5px;padding:1px 6px;white-space:nowrap}
 .tag.d{background:var(--sea2);color:var(--sea)}.tag.v{background:light-dark(#e3f4ea,#173326);color:var(--ok)}.tag.s{background:light-dark(#fff3c4,#3a3110);color:light-dark(#8a6400,#e6c45c)}
+.cons td{font-size:13.5px}.cons td:nth-child(2){color:var(--bad)}.cons td:nth-child(4){color:var(--ok);font-weight:600}
 .ft2 td:nth-child(2){color:var(--bad)}.ft2 td:nth-child(3){color:var(--ok);font-weight:600}
 .ft2 td:nth-child(2)::before{content:"✕ ";}.ft2 td:nth-child(3)::before{content:"→ ";}
 .a3{background:var(--card);border:1px solid var(--line);border-radius:6px;aspect-ratio:420/297;width:100%;padding:1.6%;display:grid;grid-template-rows:auto 1fr auto;gap:1.2%;font-size:clamp(9px,1.05vw,13px);line-height:1.35;overflow:hidden}
@@ -255,74 +256,29 @@ body.pa3{page:a3}
 <section id="tactica">
  <h2>Hoja de ruta 2027–2028</h2>
  <div class="card scroll"><div class="gantt" id="gantt"></div></div>
- <div class="grid3">
-  <div class="card"><h3>Primeros 90 días <a class="small" href="#plan180">(plan detallado a 180 días)</a></h3><ul>
-   <li>Inventario de convenios: moneda, desembolsos, tasa indirecta, cláusulas cambiarias.</li>
-   <li>Flujo de caja consolidado a 13 semanas, aunque sea en hoja de cálculo.</li>
-   <li>Calendario de cierre común y plan de cuentas regional mapeado.</li>
-   <li>Borrador de política cambiaria para la Dirección.</li>
-   <li>Opinión legal sobre los 12 cargos antes de cualquier decisión.</li>
-  </ul></div>
-  <div class="card"><h3>Mes 4 a 12</h3><ul>
-   <li>Cierre a más tardar el día hábil +3 en las tres oficinas, con pre-cierre en el día hábil −3: provisiones, conciliaciones bancarias e intercompañía y cortes de convenios se adelantan antes de fin de mes.</li>
-   <li>Seguimiento presupuestario mensual por país y proyecto.</li>
-   <li>Herramienta de costo total y semáforo para nuevas propuestas.</li>
-   <li>Reporte ejecutivo mensual y matriz de riesgos.</li>
-   <li>Automatización de conciliaciones y reportes a donantes.</li>
-  </ul></div>
-  <div class="card"><h3>Año 2</h3><ul>
-   <li>Decisión sobre una plataforma contable única.</li>
-   <li>Servicios compartidos regionales (pagos, nómina, reportes).</li>
-   <li>Estrategia de fondos irrestrictos: individuos, empresas y fundaciones.</li>
-   <li>Revisión de la estructura con datos de un año completo.</li>
-  </ul></div>
- </div>
- <h2>Indicadores y metas</h2>
- <div class="card scroll"><table>
-  <thead><tr><th>Indicador</th><th class="n">Hoy</th><th class="n">Meta 2027</th><th class="n">Meta 2028</th><th>Responsable</th></tr></thead>
+ <p class="small">Los primeros 180 días, mes a mes, están en <a href="#plan180">Plan 180 días</a>.</p>
+ <h2>Hoja de ruta consolidada: de dónde a dónde, metas y responsables</h2>
+ <p class="mute small">Cada fila reúne la situación actual, las metas de 2027 y 2028, el indicador que lo mide, el responsable y qué se gestiona en la región y qué en cada país.</p>
+ <div class="card scroll"><table class="cons">
+  <thead><tr><th>Dimensión</th><th>Hoy</th><th>Meta 2027</th><th>Meta 2028</th><th>Indicador</th><th>Responsable</th><th>Regional</th><th>Local</th></tr></thead>
   <tbody>
-   <tr><td>Días de cierre tras fin de mes (CR / PA / CO)</td><td class="n">12 / 25 / 35</td><td class="n">≤ 5 hábiles; pre-cierre DH−3</td><td class="n">≤ 3 hábiles en los tres</td><td>Contralor regional</td></tr>
-   <tr><td>Seguimiento presupuestario</td><td class="n">Mensual / trimestral</td><td class="n">Mensual en los tres</td><td class="n">Mensual + proyección</td><td>FP&amp;A</td></tr>
-   <tr><td>Flujo de caja consolidado</td><td class="n">No existe</td><td class="n">13 semanas</td><td class="n">13 semanas + 12 meses</td><td>Tesorería</td></tr>
-   <tr><td>Tasa indirecta en convenios nuevos</td><td class="n" id="tRec0">6 %</td><td class="n">9 %</td><td class="n" id="tRecT">12 %</td><td>CFO + programas</td></tr>
-   <tr><td>Reserva irrestricta (meses de costo institucional)</td><td class="n" id="tRes0">10</td><td class="n">≥ 6</td><td class="n">≥ 3</td><td>CFO</td></tr>
-   <tr><td>Posición cambiaria abierta sin cubrir</td><td class="n">~100 %</td><td class="n">≤ 60 %</td><td class="n">≤ 40 %</td><td>Tesorería</td></tr>
-   <tr><td>Tiempo del equipo en tareas transaccionales</td><td class="n">75 %</td><td class="n">60 %</td><td class="n">50 %</td><td>CFO</td></tr>
-  </tbody>
- </table></div>
-
- <h2>De dónde a dónde: la gestión financiera</h2>
- <div class="card scroll"><table class="ft2">
-  <thead><tr><th>Dimensión</th><th>Hoy (from)</th><th>Meta 2028 (to)</th></tr></thead>
-  <tbody>
-   <tr><td><b>Cierre contable</b></td><td>12, 25 y 35 días según el país</td><td>A más tardar el día hábil +3, con pre-cierre en el día hábil −3</td></tr>
-   <tr><td><b>Seguimiento presupuestario</b></td><td>Mensual en CR; trimestral en PA y CO</td><td>Seguimiento mensual del presupuesto anual por país y proyecto, con proyección al cierre del año</td></tr>
-   <tr><td><b>Liquidez</b></td><td>Sin proyección consolidada; PA sin flujo de caja formal</td><td>Flujo de caja regional a 13 semanas y a 12 meses</td></tr>
-   <tr><td><b>Tipo de cambio</b></td><td>Sin política; conversiones según necesidad</td><td>Política regional, conversiones escalonadas y límites de posición abierta</td></tr>
-   <tr><td><b>Herramientas</b></td><td>Tres sistemas contables distintos</td><td>Plan de cuentas común y capa de reportes; plataforma única en evaluación</td></tr>
-   <tr><td><b>Proyectos</b></td><td>Finanzas llega cuando el convenio ya está firmado</td><td>Finanzas desde la formulación: costo total, tasa indirecta y semáforo</td></tr>
-   <tr><td><b>Financiamiento de la estructura</b></td><td>Aporte irrestricto del fundador</td><td>Indirectos recuperados, personal cargado a proyectos y fondos irrestrictos diversificados</td></tr>
-   <tr><td><b>Riesgos</b></td><td>Reactivo: el aporte del fundador absorbía los desvíos</td><td>Matriz con dueños, disparadores y plan de contingencia</td></tr>
-   <tr><td><b>Equipo</b></td><td>75 % del tiempo en tareas transaccionales</td><td>50 % o menos; lo transaccional tercerizado o automatizado</td></tr>
-   <tr><td><b>Reporte</b></td><td>Información ad hoc y tardía</td><td>Tablero mensual de una página para la Dirección y el Consejo</td></tr>
+   <tr><td><b>Cierre contable</b></td><td>12, 25 y 35 días</td><td>≤ 5 días hábiles; pre-cierre DH−3</td><td>≤ 3 días hábiles en los tres</td><td>Días hábiles de cierre</td><td>Contralor regional</td><td>Calendario, plan de cuentas, consolidación</td><td>Registro, conciliaciones, cierre</td></tr>
+   <tr><td><b>Seguimiento presupuestario</b></td><td>Mensual en CR; trimestral en PA y CO</td><td>Mensual en los tres</td><td>Mensual con proyección al cierre del año</td><td>Ejecución vs. presupuesto anual</td><td>FP&amp;A</td><td>Metodología, consolidación, escenarios</td><td>Insumos y seguimiento por proyecto</td></tr>
+   <tr><td><b>Liquidez</b></td><td>Sin proyección consolidada; PA sin flujo formal</td><td>Caja regional a 13 semanas</td><td>13 semanas y 12 meses</td><td>Punto más bajo de la caja proyectada</td><td>Tesorería</td><td>Liquidez consolidada, bancos principales</td><td>Pagos y caja operativa</td></tr>
+   <tr><td><b>Tipo de cambio</b></td><td>Sin política; posición abierta ~100 %</td><td>Política aprobada; posición abierta ≤ 60 %</td><td>≤ 40 %</td><td>Posición abierta sin cubrir</td><td>Tesorería</td><td>Política y conversiones</td><td>Necesidades de pago en moneda local</td></tr>
+   <tr><td><b>Herramientas</b></td><td>Tres sistemas contables</td><td>Plan de cuentas común y capa de reportes</td><td>Decisión sobre plataforma única</td><td>Reportes desde una sola fuente</td><td>Contralor regional</td><td>Define estándares</td><td>Aplica y mantiene</td></tr>
+   <tr><td><b>Proyectos y donantes</b></td><td>Finanzas llega con el convenio firmado</td><td>Indirectos de 9 % en convenios nuevos</td><td>12 %</td><td>Tasa indirecta recuperada</td><td>CFO y Programas</td><td>Estándares de reporte y elegibilidad</td><td>Soportes y reportes de ejecución</td></tr>
+   <tr><td><b>Financiamiento de la estructura</b></td><td>Aporte del fundador</td><td>Reserva irrestricta ≥ 6 meses</td><td>≥ 3 meses; indirectos e irrestrictos diversificados</td><td>Meses de reserva irrestricta</td><td>CFO</td><td>Reserva y estrategia de fondos</td><td>—</td></tr>
+   <tr><td><b>Impuestos y laboral</b></td><td>Cumplimiento por país</td><td>Criterios regionales documentados</td><td>Sin contingencias abiertas</td><td>Declaraciones a tiempo</td><td>Finanzas local</td><td>Criterios y riesgos</td><td>Cumplimiento, nómina, declaraciones</td></tr>
+   <tr><td><b>Riesgos</b></td><td>Reactivo</td><td>Matriz con dueños</td><td>Disparadores y plan de contingencia</td><td>Riesgos con acción vigente</td><td>CFO</td><td>Matriz y reporte</td><td>Alertas tempranas</td></tr>
+   <tr><td><b>Equipo</b></td><td>75 % transaccional</td><td>≤ 60 %</td><td>≤ 50 %</td><td>% del tiempo en transacciones</td><td>CFO</td><td>Roles y formación</td><td>Ejecución</td></tr>
+   <tr><td><b>Reporte</b></td><td>Información tardía y ad hoc</td><td>Tablero mensual de una página</td><td>Más informe trimestral al Comité</td><td>Entrega en DH+3</td><td>FP&amp;A</td><td>Tablero y análisis</td><td>Datos del país</td></tr>
   </tbody>
  </table></div>
  <h2>Matriz RACI</h2>
  <p class="mute small">R = responsable de ejecutar · A = aprueba y rinde cuentas · C = consultado · I = informado.</p>
  <div class="card scroll"><table class="raci" id="raci"></table></div>
- <h2>Qué se gestiona en la región y qué en cada país</h2>
- <div class="card scroll"><table>
-  <thead><tr><th>Proceso</th><th>Regional</th><th>Local</th></tr></thead>
-  <tbody>
-   <tr><td><b>Políticas</b></td><td>Define y aprueba (cambiaria, tesorería, compras, viajes)</td><td>Aplica y propone ajustes por ley local</td></tr>
-   <tr><td><b>Tesorería y cambio</b></td><td>Liquidez consolidada, conversiones, bancos principales</td><td>Pagos y caja operativa</td></tr>
-   <tr><td><b>Presupuesto y proyección</b></td><td>Metodología, consolidación, escenarios</td><td>Insumos por proyecto y seguimiento</td></tr>
-   <tr><td><b>Contabilidad</b></td><td>Plan de cuentas, calendario, consolidación</td><td>Registro, conciliaciones, cierre</td></tr>
-   <tr><td><b>Convenios y donantes</b></td><td>Estándares de reporte, control de elegibilidad</td><td>Soportes y reportes de ejecución</td></tr>
-   <tr><td><b>Impuestos y laboral</b></td><td>Criterios y riesgos regionales</td><td>Cumplimiento, nómina, declaraciones</td></tr>
-  </tbody>
- </table></div>
-</section>
+ </section>
 
 <!-- PLAN 180 -->
 <section id="plan180">
@@ -373,6 +329,9 @@ body.pa3{page:a3}
    <tr><td><b>Gobierno</b></td><td>Matriz de riesgos borrador</td><td>Resoluciones del Consejo</td><td>Reporte mensual estable</td><td>Informe trimestral al Comité</td></tr>
   </tbody>
  </table></div>
+ <h2>Calendario de cierre propuesto</h2>
+ <p class="mute small">DH = día hábil; DH0 es el último día hábil del mes. El pre-cierre adelanta lo que no depende del corte.</p>
+ <div class="card scroll"><div class="cal" id="cal"></div></div>
 </section>
 
 <!-- PROCESOS -->
@@ -409,9 +368,6 @@ body.pa3{page:a3}
    <tr><td><b>Presupuesto y proyección</b></td><td>Presupuesto anual; seguimiento mensual en CR y trimestral en PA y CO</td><td>Desviación, frecuencia, tiempo de preparación</td><td>Presupuesto anual con seguimiento mensual por país y proyecto y proyección al cierre</td><td>FP&amp;A</td></tr>
   </tbody>
  </table></div>
- <h2>Calendario de cierre propuesto</h2>
- <p class="mute small">DH = día hábil; DH0 es el último día hábil del mes. El pre-cierre adelanta lo que no depende del corte.</p>
- <div class="card scroll"><div class="cal" id="cal"></div></div>
 </section>
 
 <!-- ROLES -->
@@ -1352,8 +1308,7 @@ function render(){
  $("a3gap").textContent="USD "+K(-last.noMeasures)+" mil";
  $("a3lev").innerHTML=`<table><tbody><tr><td>Brecha sin medidas</td><td class="n bad">${KS(last.noMeasures)}</td></tr><tr><td>Indirectos</td><td class="n ok">${KS(last.recUp)}</td></tr><tr><td>Personal a proyectos</td><td class="n ok">${KS(last.A)}</td></tr><tr><td>Eficiencia</td><td class="n ok">${KS(last.effSave)}</td></tr><tr><td>Fondos irrestrictos</td><td class="n ok">${KS(last.F)}</td></tr><tr class="k"><td>Resultado con el plan · reserva ${nf(last.resM,1)} meses</td><td class="n">${KS(last.result)}</td></tr></tbody></table><span class="mute">USD miles, 2029</span>`;
  if($("benchmark").classList.contains("on"))bench();
- $("tRecT").textContent=nf(p.rT,p.rT%1?1:0)+" %";$("tRes0").textContent=nf(p.R0*1000/(1200000/12),0);
-}
+ }
 
 
 /* ---------- exporters ---------- */
@@ -1711,12 +1666,12 @@ const GROUPS=[
  ["Respuesta al caso","Las cuatro preguntas y los entregables",["respuesta","entregables","a3"]],
  ["Dirección y Consejo","Vista ejecutiva, memo y acta",["ejecutiva","consejo"]],
  ["Estrategia","Brecha, escenarios y pares",["brechas","escenarios","benchmark"]],
- ["Ejecución","Hoja de ruta, procesos y equipo",["tactica","plan180","procesos","roles","outsourcing"]],
+ ["Ejecución","Diagnóstico, hoja de ruta y equipo",["procesos","tactica","plan180","roles","outsourcing"]],
  ["Tesorería y cambio","Coberturas, mercado y política",["tesoreria","mercado","politica"]],
  ["Personas","Alternativas laborales",["laboral"]],
  ["Caso y supuestos","Datos, supuestos y método",["caso","supuestos","metodologia"]]];
 const VIEWS=GROUPS.flatMap(g=>g[2]);
-const SHORT=[["Vista ejecutiva","Resumen"],["Matriz de riesgos y medidas","Riesgos"],["Hoja de ruta","Hoja de ruta"],["Indicadores y metas","Indicadores"],["De dónde a dónde","De dónde a dónde"],["Matriz RACI","RACI"],["Qué se gestiona en la región","Regional y local"],["Plan de 60","Plan 60–180 días"],["Diagnóstico y mapeo","Diagnóstico"],["Calendario de cierre","Calendario de cierre"],["Inventario de roles","Roles y FTE"],["Ruta por fases","Fases"],["Qué se terceriza","Alcance"],["Tesorería: coberturas","Tesorería"],["Opciones de cobertura","Coberturas"],["Opciones de concentración","Cash pooling"],["Plan de cierre de brechas","Cierre de brechas"],["Riesgo de recaracterización","Recaracterización"],["Alternativa: reducir la jornada","Jornada parcial"],["Comparación de las alternativas","Comparación"],["Escenarios de sensibilidad","Escenarios"],["Monitoreo activo","Mercado cambiario"],["Benchmark con fundaciones","Pares"],["Prácticas de referencia","Prácticas"],["Caso de estudio","Caso de estudio"],["Anexos del caso","Anexos"],["Condiciones de entrega","Entrega"],["Datos y supuestos","Supuestos"],["Registro de supuestos","Registro"],["A3 ejecutivo","A3 ejecutivo"],["Memo al Consejo","Memo"],["Borrador de acta","Acta"],["Política de gestión cambiaria","Política cambiaria"],["Entregables","Presentación y Excel"],["Metodología técnica","Metodología"],["Respuesta al caso","Respuesta"]];
+const SHORT=[["Vista ejecutiva","Resumen"],["Matriz de riesgos y medidas","Riesgos"],["Hoja de ruta consolidada","Consolidado"],["Hoja de ruta","Hoja de ruta"],["Indicadores y metas","Indicadores"],["De dónde a dónde","De dónde a dónde"],["Matriz RACI","RACI"],["Qué se gestiona en la región","Regional y local"],["Plan de 60","Plan 60–180 días"],["Diagnóstico y mapeo","Diagnóstico"],["Calendario de cierre","Calendario de cierre"],["Inventario de roles","Roles y FTE"],["Ruta por fases","Fases"],["Qué se terceriza","Alcance"],["Tesorería: coberturas","Tesorería"],["Opciones de cobertura","Coberturas"],["Opciones de concentración","Cash pooling"],["Plan de cierre de brechas","Cierre de brechas"],["Riesgo de recaracterización","Recaracterización"],["Alternativa: reducir la jornada","Jornada parcial"],["Comparación de las alternativas","Comparación"],["Escenarios de sensibilidad","Escenarios"],["Monitoreo activo","Mercado cambiario"],["Benchmark con fundaciones","Pares"],["Prácticas de referencia","Prácticas"],["Caso de estudio","Caso de estudio"],["Anexos del caso","Anexos"],["Condiciones de entrega","Entrega"],["Datos y supuestos","Supuestos"],["Registro de supuestos","Registro"],["A3 ejecutivo","A3 ejecutivo"],["Memo al Consejo","Memo"],["Borrador de acta","Acta"],["Política de gestión cambiaria","Política cambiaria"],["Entregables","Presentación y Excel"],["Metodología técnica","Metodología"],["Respuesta al caso","Respuesta"]];
 const shortL=t=>{t=t.trim();const m=SHORT.find(x=>t.startsWith(x[0]));return m?m[1]:t.split(":")[0].split(" ").slice(0,3).join(" ")};
 const PARTS={};
 VIEWS.forEach(id=>{const sec=$(id);const kids=[...sec.children];const parts=[];let cur=null;
