@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fundación Ecosistemas Vivos · Plan Estratégico de Sostenibilidad Financiera 2027–2029</title>
+<meta name="description" content="Vista ejecutiva y táctica, plan de cierre de brechas y escenarios de sensibilidad para una fundación regional de conservación marina. Caso ficticio.">
+<meta property="og:title" content="Fundación Ecosistemas Vivos · Plan Estratégico de Sostenibilidad Financiera 2027–2029">
+<meta property="og:description" content="Vista ejecutiva y táctica, plan de cierre de brechas y escenarios de sensibilidad. Caso ficticio con supuestos explícitos.">
+<meta property="og:type" content="website">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f8f8,#0e1619);--card:light-dark(#fff,#15212a);--ink:light-dark(#0f222a,#e3edf0);--mute:light-dark(#596c74,#9db0b7);--line:light-dark(#d8e2e5,#283842);--sea:#1d6a88;--sea2:light-dark(#e2eff4,#163442);--coral:#d4573b;--sand:#c99a2e;--ok:#2f8f5b;--warn:#b7800f;--bad:#c2412d;--band:light-dark(rgba(29,106,136,.14),rgba(120,190,220,.16))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px 40px}
+header.top{padding:24px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--sea);font-weight:700}
+h1{font-size:clamp(24px,3.4vw,34px);line-height:1.2;margin:4px 0 6px}
+h2{font-size:21px;margin:26px 0 8px}
+h3{font-size:16.5px;margin:0 0 6px}
+p{margin:.4em 0 .8em}.mute{color:var(--mute)}.small{font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14.5px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px}
+nav a.on{background:var(--sea);color:#fff;border-color:var(--sea)}
+section{display:none}section.on{display:block}
+.part{display:none}.part.on{display:block}
+.shell{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start;margin-top:8px}
+#main{min-width:0}
+#side{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;border-right:1px solid var(--line);padding-right:12px}
+#side a{display:block;text-decoration:none;color:var(--ink);padding:9px 10px;border-radius:10px;margin:2px 0;font-size:15px;line-height:1.25}
+#side a small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+#side a:hover{background:var(--card)}
+#side a.on{background:var(--sea);color:#fff}
+#side a.cx{font-size:14px;padding:7px 10px}#side a.main{font-weight:650}#side a.on small{color:#d7ebf2}
+#side .lab{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-weight:700;margin:4px 10px 6px}
+#sub{margin-bottom:6px}
+#sub a{font-size:14px;padding:6px 12px}
+.part>h2:first-child,section>.part:first-child>h2:first-child{margin-top:12px}
+@media (max-width:900px){.shell{grid-template-columns:minmax(0,1fr);gap:0}#side{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:0 0 8px;display:flex;gap:6px;overflow-x:auto}#side .lab{display:none}#side a{flex:none;border:1px solid var(--line);background:var(--card);padding:6px 12px;margin:0;font-size:14px}#side a small{display:none}#side a.on{background:var(--sea)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.grid2>.card,.grid3>.card{margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:14px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--mute);line-height:1.3;display:block}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{color:var(--mute);font-weight:600;white-space:nowrap}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.k td{font-weight:650}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.p1{background:light-dark(#fbe7e3,#3a1d18);color:var(--bad)}.p2{background:light-dark(#fdf3dc,#33290f);color:var(--warn)}.p3{background:var(--sea2);color:var(--sea)}.p4{background:light-dark(#e3f4ea,#173326);color:var(--ok)}
+.lv{margin:9px 0}
+.lv label{display:flex;justify-content:space-between;gap:8px;font-size:14.5px}
+.lv output{font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lv input{width:100%;accent-color:var(--sea);margin:3px 0 0}
+.lv .h{font-size:12.5px;color:var(--mute);line-height:1.3}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.presets button{font:inherit;font-size:14.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer}
+.presets button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.side{display:grid;grid-template-columns:330px minmax(0,1fr);gap:16px;align-items:start}
+.side>div{min-width:0}
+details{border-bottom:1px solid var(--line);padding:4px 0}details:last-child{border-bottom:0}
+summary{cursor:pointer;font-weight:650;padding:6px 0}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--mute);font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute);margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.heat td{text-align:center;font-weight:600;color:#fff;border:2px solid var(--card);border-radius:6px}
+.heat th{text-align:center}
+.note{border-left:4px solid var(--coral);padding:2px 0 2px 12px;margin:12px 0}
+.gantt{display:grid;grid-template-columns:minmax(150px,1.3fr) repeat(6,minmax(44px,1fr));font-size:13.5px;min-width:620px}
+.gantt div{padding:6px 6px;border-bottom:1px solid var(--line)}
+.gantt .hd{color:var(--mute);font-weight:600;text-align:center}
+.gantt .lb{font-weight:600}
+.gantt .b{position:relative}.gantt .b span{position:absolute;inset:8px 2px;border-radius:5px}
+.dec{counter-reset:d;list-style:none;padding:0}
+.dec li{counter-increment:d;display:grid;grid-template-columns:34px 1fr;gap:10px;margin:10px 0}
+.dec li::before{content:counter(d);width:30px;height:30px;border-radius:9px;background:var(--coral);color:#fff;font-weight:700;display:grid;place-items:center}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-size:13.5px;color:var(--mute)}
+.exp{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
+.exp button{font:inherit;font-size:14px;border:1px solid var(--sea);background:var(--card);color:var(--sea);border-radius:10px;padding:6px 12px;cursor:pointer;font-weight:600}
+.exp button:disabled{opacity:.5;cursor:wait}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:6px 0 10px}
+.seg button{font:inherit;font-size:14.5px;border:0;background:var(--card);color:var(--ink);padding:7px 14px;cursor:pointer}
+.seg button.on{background:var(--sea);color:#fff}
+.sl{position:relative;aspect-ratio:13.333/7.5;background:#fff;color:#10232b;border:1px solid var(--line);border-radius:8px;margin:0 0 14px;container-type:inline-size;overflow:hidden;box-shadow:0 6px 18px -12px rgba(0,0,0,.35)}
+.sl-bar{position:absolute;left:0;top:0;right:0;height:1.6%;background:#1d6a88}
+.sl-n{position:absolute;right:1.5%;top:3.3%;font-size:1.15cqw;color:#5b6e76}
+.sl-t{position:absolute;left:3.75%;top:3.6%;width:87%;font-size:2.08cqw;font-weight:700;line-height:1.15}
+.sl-s{position:absolute;left:3.75%;top:14.6%;width:92%;font-size:1.25cqw;color:#5b6e76}
+.sl-f{position:absolute;left:3.75%;top:94%;font-size:.94cqw;color:#5b6e76}
+.sl-b{position:absolute;line-height:1.3}
+.sl-b ul{margin:0;padding-left:1.1em}.sl-b li{margin:0 0 .35em}
+.sl-b table{width:100%;border-collapse:collapse;font-variant-numeric:normal}
+.sl-b th{background:#1d6a88;color:#fff;text-align:left;padding:.35em .5em;font-weight:700;border:1px solid #d9e3e6;white-space:normal}
+.sl-b td{padding:.35em .5em;border:1px solid #d9e3e6;color:#10232b;white-space:normal}
+.sl-b tr:nth-child(even) td{background:#f2f6f7}
+.xltabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:6px}
+.xltabs button{flex:none;font:inherit;font-size:13.5px;border:1px solid var(--line);border-bottom:0;background:var(--bg);color:var(--ink);border-radius:8px 8px 0 0;padding:5px 11px;cursor:pointer}
+.xltabs button.on{background:#1f7a46;color:#fff;border-color:#1f7a46}
+.xl{border-collapse:collapse;font-size:13px;min-width:100%}
+.xl th{background:var(--sea2);color:var(--mute);font-weight:600;text-align:center;padding:3px 6px;border:1px solid var(--line);position:sticky;top:0}
+.xl tbody th{position:static;width:34px}
+.xl td{border:1px solid var(--line);padding:3px 7px;white-space:nowrap;text-align:left}
+.xl td.n{text-align:right;font-variant-numeric:tabular-nums}
+.xl td.f{background:light-dark(#f1f8f3,#14261c)}
+.xl code{font-size:12px;color:var(--sea)}
+.xlbox{max-height:70vh;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.raci td,.raci th{text-align:center;white-space:nowrap}.raci td:first-child,.raci th:first-child{text-align:left;white-space:normal;min-width:210px}
+.raci .R{background:#1d6a88;color:#fff}.raci .A{background:#d4573b;color:#fff}.raci .C{background:light-dark(#fdf3dc,#33290f);color:var(--warn)}.raci .I{background:var(--sea2);color:var(--sea)}
+.raci td.R,.raci td.A,.raci td.C,.raci td.I{font-weight:700;border:2px solid var(--card)}
+.memo{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px 32px;max-width:860px;margin:12px 0;line-height:1.6}
+.memo .mh{display:grid;grid-template-columns:90px 1fr;gap:4px 12px;border-bottom:2px solid var(--sea);padding-bottom:12px;margin-bottom:14px;font-size:15px}
+.memo .mh b{color:var(--mute);font-weight:600}
+.memo h3{font-size:16px;margin:18px 0 6px;color:var(--sea)}
+.memo h4{font-size:15px;margin:12px 0 4px}
+.memo ol.num{padding-left:1.4em}.memo .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px 16px;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0 4px}.memo .meta b{display:block;color:var(--mute);font-weight:600;font-size:12.5px}
+.memo .res{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:10px 0;background:var(--bg)}
+.memo .res p{margin:.3em 0}
+.memo .sig{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.memo .sig div{border-top:1px solid var(--ink);padding-top:6px;font-size:14px}
+.ph{background:light-dark(#fff3c4,#3a3110);padding:0 3px;border-radius:3px}
+.ms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.ms .card{margin:0;border-top:5px solid var(--sea)}
+.ms .card:nth-child(2){border-top-color:var(--sand)}.ms .card:nth-child(3){border-top-color:var(--ok)}.ms .card:nth-child(4){border-top-color:var(--coral)}
+.ms .d{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.ms h4{margin:.2em 0 .4em;font-size:16px}
+.ms .kp{font-size:13px;border-top:1px dashed var(--line);margin-top:8px;padding-top:6px;color:var(--mute)}
+.cal{display:grid;grid-template-columns:150px repeat(7,minmax(92px,1fr));font-size:12.5px;min-width:820px}
+.cal div{padding:6px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.cal .hd{font-weight:700;text-align:center;background:var(--sea2);color:var(--sea)}
+.cal .hd.m{background:var(--coral);color:#fff}
+.cal .rl{font-weight:600}
+.cal .t{background:light-dark(#eef6f9,#17303b);border-radius:6px;margin:2px 0;padding:3px 5px;display:block}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:5px;padding:1px 6px;white-space:nowrap}
+.tag.d{background:var(--sea2);color:var(--sea)}.tag.v{background:light-dark(#e3f4ea,#173326);color:var(--ok)}.tag.s{background:light-dark(#fff3c4,#3a3110);color:light-dark(#8a6400,#e6c45c)}
+.ft2 td:nth-child(2){color:var(--bad)}.ft2 td:nth-child(3){color:var(--ok);font-weight:600}
+.ft2 td:nth-child(2)::before{content:"✕ ";}.ft2 td:nth-child(3)::before{content:"→ ";}
+.a3{background:var(--card);border:1px solid var(--line);border-radius:6px;aspect-ratio:420/297;width:100%;padding:1.6%;display:grid;grid-template-rows:auto 1fr auto;gap:1.2%;font-size:clamp(9px,1.05vw,13px);line-height:1.35;overflow:hidden}
+.a3 h4{margin:0 0 .3em;font-size:1.15em;color:var(--sea)}
+.a3 .hd{display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid var(--sea);padding-bottom:.5%}
+.a3 .hd b{font-size:1.5em;display:block;line-height:1.2}
+.a3 .q4{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1.2%;min-height:0}
+.a3 .q{border:1px solid var(--line);border-radius:6px;padding:1.2%;overflow:hidden}
+.a3 .q .qq{font-weight:700;margin-bottom:.3em}
+.a3 .q .qq span{display:inline-block;background:var(--coral);color:#fff;border-radius:4px;padding:0 .4em;margin-right:.4em}
+.a3 ul{margin:.2em 0;padding-left:1.1em}.a3 li{margin:.1em 0}
+.a3 .ft{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.2%;border-top:2px solid var(--sea);padding-top:.5%}
+.a3 table{font-size:1em}.a3 td,.a3 th{padding:.15em .4em}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:10px;margin:12px 0}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:9px;background:var(--sea);color:#fff;font-weight:700;display:grid;place-items:center}
+pre{background:var(--sea2);border-radius:10px;padding:10px 12px;overflow-x:auto;font-size:13px;line-height:1.45}
+a{color:var(--sea)}
+@media (max-width:900px){.side{grid-template-columns:minmax(0,1fr)}}
+@media print{nav,.presets,.exp{display:none}section{display:block!important;break-inside:avoid-page}
+body.pa3 header.top,body.pa3 footer,body.pa3 section:not(#a3){display:none!important}
+body.pa3 #a3 h2,body.pa3 #a3 .part>p{display:none}body.pa3 #side,body.pa3 #sub{display:none!important}body.pa3 .shell{display:block}body.pa3 #a3 .part{display:block!important}
+body.pa3 .wrap{max-width:none;padding:0}
+body.pa3 .a3{border:0;border-radius:0;aspect-ratio:auto;width:400mm;height:277mm;font-size:12.5px;padding:0}}
+body.pdf nav,body.pdf .exp,body.pdf #levers,body.pdf .presets,body.pdf #metodologia pre,body.pdf #vSeg,body.pdf #vXlsWrap{display:none!important}
+body.pdf section{display:block!important}body.pdf .part{display:block!important}body.pdf #side,body.pdf #sub{display:none!important}body.pdf .shell{display:block}body.pdf #vPptWrap{display:block!important}
+body.pdf .side{grid-template-columns:minmax(0,1fr)}
+body.pdf section{break-before:page}body.pdf section#respuesta{break-before:auto}
+body.pdf .card,body.pdf .kpis,body.pdf .sl,body.pdf tr,body.pdf .res{break-inside:avoid}body.pdf .memo{max-width:none}
+body.pdf .wrap{max-width:none;padding:0}
+body.pdf .a3{aspect-ratio:auto;font-size:11px}
+@page{size:A4 landscape;margin:10mm}
+@page a3{size:A3 landscape;margin:10mm}
+body.pa3{page:a3}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="eyebrow">Fundación Ecosistemas Vivos · Oficina de Finanzas</div>
+ <h1>Plan Estratégico de Sostenibilidad Financiera 2027–2029</h1>
+ <p class="mute">Conservación marina en Costa Rica, Panamá y Colombia · 90 colaboradores · presupuesto anual de USD 6 M. Caso ficticio: los supuestos propios están marcados y se pueden mover en Escenarios.</p>
+ <div class="exp"><button id="bXls">Descargar Excel</button><button id="bPpt">Descargar PowerPoint</button><button id="bPdf">Descargar PDF</button><button id="bA3">Imprimir A3</button><span id="expMsg" class="small mute"></span></div>
+</header>
+<div class="shell"><aside id="side" aria-label="Secciones"></aside><main id="main">
+<nav id="sub" aria-label="Subsecciones"></nav>
+
+<!-- EJECUTIVA -->
+<!-- RESPUESTA -->
+<section id="respuesta">
+ <h2>Respuesta al caso</h2>
+ <p>Las cuatro preguntas del caso con mi respuesta en síntesis. La entrega formal son las seis diapositivas y el Excel; el resto del sitio es material complementario.</p>
+ <div class="grid2">
+  <div class="card"><h3><span class="pill p1" style="margin-right:6px">1</span>Diagnóstico y riesgos</h3>
+   <p><b>El riesgo central es perder el aporte irrestricto del fundador sin información para decidir a tiempo.</b></p>
+   <ul class="small"><li>Prioridad alta: liquidez irrestricta, información tardía, tipo de cambio sin política y contingencia laboral.</li><li>Pediría: calendario del recorte del fundador, convenios con sus cláusulas cambiarias, caja por moneda y perfil de los 12 cargos.</li></ul>
+   <p class="small"><a href="#ejecutiva~1">Matriz de riesgos</a> · Diapositivas 1 y 5</p></div>
+  <div class="card"><h3><span class="pill p1" style="margin-right:6px">2</span>Exposición cambiaria</h3>
+   <p><b>Sin política, un dólar 10 % más débil cuesta USD 109 mil; uno 10 % más fuerte deja USD 276 mil.</b></p>
+   <ul class="small"><li>Al tipo de cambio actual hay un margen favorable de USD 103 mil, que no está asegurado.</li><li>Cobertura natural, conversiones escalonadas de 3 a 6 meses, euros convertidos al recibir y el convenio por delante.</li></ul>
+   <p class="small"><a href="#politica">Política cambiaria</a> · Excel, hojas Cambiario y Sensibilidad · Diapositiva 2</p></div>
+  <div class="card"><h3><span class="pill p1" style="margin-right:6px">3</span>Modalidades contractuales</h3>
+   <p><b>No aprobaría el cambio: el ahorro desaparece con una probabilidad de recaracterización como relación laboral cercana al 60 %.</b></p>
+   <ul class="small"><li>Solo cargo por cargo, con opinión legal, autonomía real y aceptación voluntaria.</li><li>Alternativa: proveedor regional en dólares para lo transaccional, reasignando al personal.</li></ul>
+   <p class="small"><a href="#laboral">Alternativas laborales</a> · Excel, hoja Contratos · Diapositiva 3</p></div>
+  <div class="card"><h3><span class="pill p1" style="margin-right:6px">4</span>Modelo de gestión</h3>
+   <p><b>Tres iniciativas con USD 100 mil: ver, decidir con reglas y liberar capacidad.</b></p>
+   <ul class="small"><li>Cierre homologado (pre-cierre DH−3, cierre DH+3), tesorería regional y finanzas de proyectos.</li><li>Regional: políticas, tesorería y consolidación. Local: registro, pagos, nómina e impuestos. Reporte mensual de una página.</li></ul>
+   <p class="small"><a href="#tactica">Vista táctica</a> · Excel, hojas Iniciativas y Reporte · Diapositivas 4 y 6</p></div>
+ </div>
+ <div class="note"><b>Lo que dejé fuera a propósito:</b> el cambio masivo de contratos, los derivados en el año 1 y un ERP único antes de ordenar los procesos. <a href="#entregables">Ver las seis diapositivas y el Excel</a>.</div>
+</section>
+
+<section id="ejecutiva">
+ <div class="kpis" id="exKpis"></div>
+ <div class="grid2">
+  <div class="card">
+   <h3>La situación en tres frases</h3>
+   <p>El aporte irrestricto del fundador cubre hoy casi todo el costo institucional y desaparece en tres años. Cada desvío de tipo de cambio, costo o proceso, que antes absorbía ese aporte, pasará directo al resultado. Y la información llega tarde: cierres de 12 a 35 días, sin flujo de caja consolidado ni política cambiaria.</p>
+  </div>
+  <div class="card">
+   <h3>La respuesta en tres frases</h3>
+   <p>Primero visibilidad: cierre contable a más tardar el tercer día hábil del mes siguiente, con pre-cierre tres días hábiles antes de fin de mes, y flujo de caja regional a 13 semanas. Después reglas: política cambiaria, reserva mínima y recuperación de costos indirectos en cada propuesta. Y con eso, cerrar la brecha con ingresos y eficiencia, no precarizando contratos.</p>
+  </div>
+ </div>
+ <div class="card">
+  <h3>Brecha estructural y efecto del plan</h3>
+  <p class="small mute" style="margin-top:-2px">Resultado institucional anual (USD miles): lo que queda después de cubrir el costo institucional con recuperación de indirectos, aporte del fundador y demás palancas.</p>
+  <div id="exChart"></div>
+  <div class="legend"><span><i style="background:var(--coral)"></i>Sin medidas</span><span><i style="background:var(--sea)"></i>Con el plan</span></div>
+ </div>
+ <div class="grid2">
+  <div class="card">
+   <h3>Mapa de riesgos</h3>
+   <div id="heatmap"></div>
+  </div>
+  <div class="card">
+   <h3>Decisiones que se piden a la Dirección y al Consejo</h3>
+   <ol class="dec">
+    <li><span><b>Aprobar la política cambiaria y de conversiones</b>, con límites de posición abierta por moneda.</span></li>
+    <li><span><b>Fijar una reserva mínima irrestricta</b> de tres meses de costo institucional y una regla de uso.</span></li>
+    <li><span><b>Exigir la recuperación de costos indirectos</b> en toda propuesta nueva, con meta de 12 % de costos directos.</span></li>
+    <li><span><b>Asignar USD 100 mil</b> a la transformación de la función financiera en 2027.</span></li>
+    <li><span><b>No aprobar el cambio masivo a servicios profesionales</b>. Evaluar en su lugar tercerizar lo transaccional con un proveedor regional en dólares desde Panamá y reasignar al personal actual a funciones de mayor valor.</span></li>
+   </ol>
+  </div>
+ </div>
+ <h2>Matriz de riesgos y medidas de mitigación</h2>
+ <p class="mute small">Probabilidad e impacto en escala de 1 a 5. El riesgo residual es la estimación después de aplicar las medidas.</p>
+ <div class="card scroll"><table id="riskReg"></table></div>
+</section>
+
+<!-- TACTICA -->
+<section id="tactica">
+ <h2>Hoja de ruta 2027–2028</h2>
+ <div class="card scroll"><div class="gantt" id="gantt"></div></div>
+ <div class="grid3">
+  <div class="card"><h3>Primeros 90 días <a class="small" href="#plan180">(plan detallado a 180 días)</a></h3><ul>
+   <li>Inventario de convenios: moneda, desembolsos, tasa indirecta, cláusulas cambiarias.</li>
+   <li>Flujo de caja consolidado a 13 semanas, aunque sea en hoja de cálculo.</li>
+   <li>Calendario de cierre común y plan de cuentas regional mapeado.</li>
+   <li>Borrador de política cambiaria para la Dirección.</li>
+   <li>Opinión legal sobre los 12 cargos antes de cualquier decisión.</li>
+  </ul></div>
+  <div class="card"><h3>Mes 4 a 12</h3><ul>
+   <li>Cierre a más tardar el día hábil +3 en las tres oficinas, con pre-cierre en el día hábil −3: provisiones, conciliaciones bancarias e intercompañía y cortes de convenios se adelantan antes de fin de mes.</li>
+   <li>Seguimiento presupuestario mensual por país y proyecto.</li>
+   <li>Herramienta de costo total y semáforo para nuevas propuestas.</li>
+   <li>Reporte ejecutivo mensual y matriz de riesgos.</li>
+   <li>Automatización de conciliaciones y reportes a donantes.</li>
+  </ul></div>
+  <div class="card"><h3>Año 2</h3><ul>
+   <li>Decisión sobre una plataforma contable única.</li>
+   <li>Servicios compartidos regionales (pagos, nómina, reportes).</li>
+   <li>Estrategia de fondos irrestrictos: individuos, empresas y fundaciones.</li>
+   <li>Revisión de la estructura con datos de un año completo.</li>
+  </ul></div>
+ </div>
+ <h2>Indicadores y metas</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Indicador</th><th class="n">Hoy</th><th class="n">Meta 2027</th><th class="n">Meta 2028</th><th>Responsable</th></tr></thead>
+  <tbody>
+   <tr><td>Días de cierre tras fin de mes (CR / PA / CO)</td><td class="n">12 / 25 / 35</td><td class="n">≤ 5 hábiles; pre-cierre DH−3</td><td class="n">≤ 3 hábiles en los tres</td><td>Contralor regional</td></tr>
+   <tr><td>Seguimiento presupuestario</td><td class="n">Mensual / trimestral</td><td class="n">Mensual en los tres</td><td class="n">Mensual + proyección</td><td>FP&amp;A</td></tr>
+   <tr><td>Flujo de caja consolidado</td><td class="n">No existe</td><td class="n">13 semanas</td><td class="n">13 semanas + 12 meses</td><td>Tesorería</td></tr>
+   <tr><td>Tasa indirecta en convenios nuevos</td><td class="n" id="tRec0">6 %</td><td class="n">9 %</td><td class="n" id="tRecT">12 %</td><td>CFO + programas</td></tr>
+   <tr><td>Reserva irrestricta (meses de costo institucional)</td><td class="n" id="tRes0">10</td><td class="n">≥ 6</td><td class="n">≥ 3</td><td>CFO</td></tr>
+   <tr><td>Posición cambiaria abierta sin cubrir</td><td class="n">~100 %</td><td class="n">≤ 60 %</td><td class="n">≤ 40 %</td><td>Tesorería</td></tr>
+   <tr><td>Tiempo del equipo en tareas transaccionales</td><td class="n">75 %</td><td class="n">60 %</td><td class="n">50 %</td><td>CFO</td></tr>
+  </tbody>
+ </table></div>
+
+ <h2>De dónde a dónde: la gestión financiera</h2>
+ <div class="card scroll"><table class="ft2">
+  <thead><tr><th>Dimensión</th><th>Hoy (from)</th><th>Meta 2028 (to)</th></tr></thead>
+  <tbody>
+   <tr><td><b>Cierre contable</b></td><td>12, 25 y 35 días según el país</td><td>A más tardar el día hábil +3, con pre-cierre en el día hábil −3</td></tr>
+   <tr><td><b>Seguimiento presupuestario</b></td><td>Mensual en CR; trimestral en PA y CO</td><td>Seguimiento mensual del presupuesto anual por país y proyecto, con proyección al cierre del año</td></tr>
+   <tr><td><b>Liquidez</b></td><td>Sin proyección consolidada; PA sin flujo de caja formal</td><td>Flujo de caja regional a 13 semanas y a 12 meses</td></tr>
+   <tr><td><b>Tipo de cambio</b></td><td>Sin política; conversiones según necesidad</td><td>Política regional, conversiones escalonadas y límites de posición abierta</td></tr>
+   <tr><td><b>Herramientas</b></td><td>Tres sistemas contables distintos</td><td>Plan de cuentas común y capa de reportes; plataforma única en evaluación</td></tr>
+   <tr><td><b>Proyectos</b></td><td>Finanzas llega cuando el convenio ya está firmado</td><td>Finanzas desde la formulación: costo total, tasa indirecta y semáforo</td></tr>
+   <tr><td><b>Financiamiento de la estructura</b></td><td>Aporte irrestricto del fundador</td><td>Indirectos recuperados, personal cargado a proyectos y fondos irrestrictos diversificados</td></tr>
+   <tr><td><b>Riesgos</b></td><td>Reactivo: el aporte del fundador absorbía los desvíos</td><td>Matriz con dueños, disparadores y plan de contingencia</td></tr>
+   <tr><td><b>Equipo</b></td><td>75 % del tiempo en tareas transaccionales</td><td>50 % o menos; lo transaccional tercerizado o automatizado</td></tr>
+   <tr><td><b>Reporte</b></td><td>Información ad hoc y tardía</td><td>Tablero mensual de una página para la Dirección y el Consejo</td></tr>
+  </tbody>
+ </table></div>
+ <h2>Matriz RACI</h2>
+ <p class="mute small">R = responsable de ejecutar · A = aprueba y rinde cuentas · C = consultado · I = informado.</p>
+ <div class="card scroll"><table class="raci" id="raci"></table></div>
+ <h2>Qué se gestiona en la región y qué en cada país</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Proceso</th><th>Regional</th><th>Local</th></tr></thead>
+  <tbody>
+   <tr><td><b>Políticas</b></td><td>Define y aprueba (cambiaria, tesorería, compras, viajes)</td><td>Aplica y propone ajustes por ley local</td></tr>
+   <tr><td><b>Tesorería y cambio</b></td><td>Liquidez consolidada, conversiones, bancos principales</td><td>Pagos y caja operativa</td></tr>
+   <tr><td><b>Presupuesto y proyección</b></td><td>Metodología, consolidación, escenarios</td><td>Insumos por proyecto y seguimiento</td></tr>
+   <tr><td><b>Contabilidad</b></td><td>Plan de cuentas, calendario, consolidación</td><td>Registro, conciliaciones, cierre</td></tr>
+   <tr><td><b>Convenios y donantes</b></td><td>Estándares de reporte, control de elegibilidad</td><td>Soportes y reportes de ejecución</td></tr>
+   <tr><td><b>Impuestos y laboral</b></td><td>Criterios y riesgos regionales</td><td>Cumplimiento, nómina, declaraciones</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<!-- PLAN 180 -->
+<section id="plan180">
+ <h2>Plan de 60, 90, 120 y 180 días</h2>
+ <p>Secuencia desde el primer día del CFO: primero diagnóstico y control, luego decisiones del Consejo, después implementación y consolidación. Cada hito tiene entregables y un indicador para saber si se cumplió.</p>
+ <div class="ms">
+  <div class="card"><div class="d">Días 1 a 60</div><h4>Diagnóstico y control inmediato</h4><ul class="small">
+   <li>Entrevistas y mapeo de los procesos financieros actuales en las tres oficinas.</li>
+   <li>Inventario de convenios: moneda, desembolsos, tasa indirecta y cláusulas cambiarias.</li>
+   <li>Flujo de caja regional a 13 semanas, primera versión, actualizado cada semana.</li>
+   <li>Borrador de la política cambiaria y de reserva mínima.</li>
+   <li>Opinión legal sobre los 12 cargos; la propuesta contractual queda en pausa.</li>
+   <li>Calendario de cierre común; conciliaciones bancarias semanales.</li>
+   <li>Visibilidad bancaria de todas las cuentas en un solo reporte.</li>
+   <li>Mapa de entidades legales por país: estatutos, registros, cuentas bancarias y qué donantes contratan con cada una.</li></ul>
+   <div class="kp"><b>Entregables:</b> informe de diagnóstico, mapa de procesos, flujo de caja v1, políticas en borrador.<br><b>Indicador:</b> 100 % de convenios inventariados; caja a 13 semanas cada lunes.</div></div>
+  <div class="card"><div class="d">Día 90</div><h4>Decisiones del Consejo</h4><ul class="small">
+   <li>Aprobación de la política cambiaria, la reserva mínima, la meta de indirectos y los USD 100 mil.</li>
+   <li>Conversiones escalonadas en marcha según la política.</li>
+   <li>Piloto de pre-cierre en el día hábil −3 en Costa Rica.</li>
+   <li>Reporte ejecutivo mensual, primera versión.</li>
+   <li>Solicitud de propuestas a proveedores regionales de servicios transaccionales.</li>
+   <li>Matriz de riesgos con dueños y disparadores.</li></ul>
+   <div class="kp"><b>Entregables:</b> acta con resoluciones, plan de conversiones, reporte ejecutivo v1.<br><b>Indicador:</b> cierre en 10 días o menos en los tres países.</div></div>
+  <div class="card"><div class="d">Día 120</div><h4>Implementación</h4><ul class="small">
+   <li>Plan de cuentas regional mapeado sobre los tres sistemas y capa común de reportes.</li>
+   <li>Seguimiento mensual del presupuesto anual por país y proyecto en las tres oficinas.</li>
+   <li>Herramienta de costo total y semáforo para propuestas nuevas.</li>
+   <li>Cuenta concentradora en dólares en Panamá con fondeo programado a las oficinas.</li>
+   <li>Selección del proveedor regional y plan de transición; reasignación del personal definida.</li></ul>
+   <div class="kp"><b>Entregables:</b> plan de cuentas común, modelo de presupuesto, contrato del proveedor.<br><b>Indicador:</b> cierre en 7 días hábiles; posición cambiaria abierta ≤ 70 %.</div></div>
+  <div class="card"><div class="d">Día 180</div><h4>Consolidación</h4><ul class="small">
+   <li>Cierre a más tardar el día hábil +3 en Costa Rica y Panamá; ≤ 5 en Colombia.</li>
+   <li>Proveedor regional operando pagos y nómina en un país piloto.</li>
+   <li>Conciliaciones y reportes a donantes automatizados.</li>
+   <li>Primer informe trimestral al Comité de Finanzas con sensibilidad cambiaria.</li>
+   <li>Revisión del plan y del presupuesto 2028 con datos de seis meses.</li></ul>
+   <div class="kp"><b>Entregables:</b> informe trimestral, evaluación del piloto, presupuesto 2028.<br><b>Indicador:</b> posición abierta ≤ 60 %; tiempo transaccional ≤ 65 %.</div></div>
+ </div>
+ <div class="card scroll" style="margin-top:14px"><table>
+  <thead><tr><th>Frente</th><th>Día 60</th><th>Día 90</th><th>Día 120</th><th>Día 180</th></tr></thead>
+  <tbody>
+   <tr><td><b>Información y cierre</b></td><td>Calendario común; mapa de procesos</td><td>≤ 10 días; piloto DH−3</td><td>≤ 7 días hábiles; plan de cuentas común</td><td>DH+3 en CR y PA; ≤ 5 en CO</td></tr>
+   <tr><td><b>Liquidez y tesorería</b></td><td>Caja a 13 semanas v1</td><td>Reserva mínima aprobada</td><td>Cuenta concentradora en USD</td><td>Proyección a 12 meses</td></tr>
+   <tr><td><b>Tipo de cambio</b></td><td>Exposición medida; borrador de política</td><td>Política aprobada; conversiones escalonadas</td><td>Posición abierta ≤ 70 %</td><td>≤ 60 %; evaluar NDF en COP</td></tr>
+   <tr><td><b>Proyectos y donantes</b></td><td>Inventario de convenios</td><td>Meta de indirectos aprobada</td><td>Semáforo de propuestas</td><td>Indirectos medidos por convenio</td></tr>
+   <tr><td><b>Personas y modelo</b></td><td>Opinión legal de los 12 cargos</td><td>Solicitud de propuestas</td><td>Proveedor seleccionado</td><td>Piloto operando; personal reasignado</td></tr>
+   <tr><td><b>Gobierno</b></td><td>Matriz de riesgos borrador</td><td>Resoluciones del Consejo</td><td>Reporte mensual estable</td><td>Informe trimestral al Comité</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<!-- PROCESOS -->
+<section id="procesos">
+ <h2>Diagnóstico y mapeo de procesos</h2>
+ <p>Antes de automatizar o tercerizar, hay que ver cómo funciona hoy cada proceso, dónde se atasca y qué controles faltan. El mapeo se hace en las tres oficinas con el mismo método, para comparar y diseñar un solo proceso regional.</p>
+ <div class="grid2">
+  <div class="card"><h3>Método</h3><ol class="small">
+   <li><b>Inventario:</b> lista de procesos y subprocesos con su dueño en cada país.</li>
+   <li><b>SIPOC:</b> proveedores, entradas, pasos, salidas y clientes de cada proceso.</li>
+   <li><b>Mapa actual (as-is):</b> diagrama por carriles en talleres con quienes lo ejecutan; tiempos, traspasos, retrabajos y sistemas.</li>
+   <li><b>Medición:</b> días de ciclo, volumen, errores, tiempo del equipo por tarea (transaccional o de análisis).</li>
+   <li><b>Riesgos y controles:</b> puntos de control existentes, segregación de funciones y brechas.</li>
+   <li><b>Mapa futuro (to-be):</b> proceso regional estándar, qué se automatiza, qué va al proveedor y qué queda local.</li>
+   <li><b>Hoja de ruta:</b> cambios priorizados por impacto y esfuerzo, con dueño y fecha.</li>
+  </ol></div>
+  <div class="card"><h3>Entregables del diagnóstico</h3><ul class="small">
+   <li>Mapa de procesos de nivel 1 (regional) y nivel 2 por país.</li>
+   <li>Diagramas por carriles de los seis procesos críticos, actuales y futuros.</li>
+   <li>Matriz de riesgos y controles por proceso.</li>
+   <li>Línea base de indicadores (días de cierre, tiempo transaccional, errores).</li>
+   <li>Lista de mejoras rápidas y de cambios estructurales, con costo y beneficio.</li>
+   <li>Insumo para la RACI y para la solicitud de propuestas al proveedor regional.</li>
+  </ul></div>
+ </div>
+ <div class="card scroll"><table>
+  <thead><tr><th>Proceso</th><th>Situación actual (del caso)</th><th>Qué se mide</th><th>Estado futuro</th><th>Quién lo ejecuta</th></tr></thead>
+  <tbody>
+   <tr><td><b>Registro a reporte (cierre)</b></td><td>12, 25 y 35 días; tres sistemas; una entidad legal por país</td><td>Días de cierre, ajustes posteriores, conciliaciones pendientes</td><td>Pre-cierre DH−3, cierre DH+3, plan de cuentas común</td><td>Local + contralor regional</td></tr>
+   <tr><td><b>Compras a pagos</b></td><td>Procesos distintos por país</td><td>Ciclo de pago, pagos urgentes, excepciones</td><td>Flujo estándar con aprobaciones en sistema</td><td>Proveedor regional</td></tr>
+   <tr><td><b>Nómina</b></td><td>Local en cada país</td><td>Errores, tiempo de cálculo, cargos a proyectos</td><td>Procesada por el proveedor; distribución por proyecto automática</td><td>Proveedor + RR. HH.</td></tr>
+   <tr><td><b>Tesorería y cambio</b></td><td>Sin política; PA sin flujo de caja formal</td><td>Precisión de la proyección, saldos ociosos, costo de conversión</td><td>Caja a 13 semanas, cuenta concentradora, conversiones escalonadas</td><td>Tesorería regional</td></tr>
+   <tr><td><b>Gestión de convenios</b></td><td>Finanzas entra tarde</td><td>Gastos no elegibles, reportes a tiempo, indirectos recuperados</td><td>Del diseño al cierre del convenio con costo total</td><td>FP&amp;A + programas</td></tr>
+   <tr><td><b>Presupuesto y proyección</b></td><td>Presupuesto anual; seguimiento mensual en CR y trimestral en PA y CO</td><td>Desviación, frecuencia, tiempo de preparación</td><td>Presupuesto anual con seguimiento mensual por país y proyecto y proyección al cierre</td><td>FP&amp;A</td></tr>
+  </tbody>
+ </table></div>
+ <h2>Calendario de cierre propuesto</h2>
+ <p class="mute small">DH = día hábil; DH0 es el último día hábil del mes. El pre-cierre adelanta lo que no depende del corte.</p>
+ <div class="card scroll"><div class="cal" id="cal"></div></div>
+</section>
+
+<!-- ROLES -->
+<section id="roles">
+ <h2>Inventario de roles y análisis de FTE</h2>
+ <p>Cómo se reparte hoy el trabajo del equipo financiero y cómo debería repartirse con el nuevo modelo. El caso solo da dos datos sobre el equipo: que el 75 % de su tiempo se va en tareas operativas y transaccionales, y que hay 12 personas en la propuesta contractual con un costo de USD 480 mil. Todo lo demás es supuesto y está marcado.</p>
+ <p class="small"><span class="tag d">Dato del caso</span> viene del documento · <span class="tag v">Derivado</span> se calcula con datos del caso · <span class="tag s">Supuesto</span> no está en el caso y debe validarse en el diagnóstico</p>
+ <div class="kpis" id="fteK"></div>
+ <div class="card scroll"><table id="fteTbl"></table></div>
+ <div class="grid2">
+  <div class="card"><h3>Composición del tiempo, hoy y con el modelo propuesto</h3><div id="fteChart"></div>
+   <div class="legend"><span><i style="background:var(--coral)"></i>Transaccional</span><span><i style="background:var(--sand)"></i>Control y cumplimiento</span><span><i style="background:var(--sea)"></i>Análisis y socio de negocio</span></div></div>
+  <div class="card"><h3>Recomendaciones</h3><ol class="small">
+   <li><b>Crear dos roles regionales que hoy no existen:</b> contralor regional y tesorero regional. Pueden cubrirse con promoción interna antes que con contrataciones.</li>
+   <li><b>Llevar pagos, registro y nómina al proveedor regional</b> y reasignar a esas personas a control de convenios y soporte de elegibilidad, donde hoy falta capacidad.</li>
+   <li><b>Formar un equipo de finanzas de proyectos (FP&amp;A)</b> que acompañe a programas desde la formulación y cargue el tiempo real del personal a los convenios.</li>
+   <li><b>Mantener un contador por país</b>, porque cada país tiene su propia entidad legal con libros, impuestos y reportes propios, y para el cierre en DH+3.</li>
+   <li><b>No reducir FTE en el año 1:</b> la capacidad liberada se usa para cerrar brechas de control y análisis; el ahorro viene de los indirectos recuperados y del costo cargado a proyectos.</li>
+   <li><b>Validar el inventario en los días 1 a 60</b> con entrevistas y registro de tiempo de dos semanas por persona.</li>
+  </ol></div>
+ </div>
+ <div class="card"><h3>Lo que falta saber del caso</h3><ul class="small">
+   <li>Cuántas personas tiene el equipo financiero por país y con qué cargos.</li>
+   <li>Cuáles son las 12 personas de la propuesta contractual: si son de Finanzas, de programas o de soporte.</li>
+   <li>Costo por cargo y por país; qué parte se carga hoy a proyectos.</li>
+   <li>Cómo se reparte el 75 % transaccional entre tareas (pagos, registro, nómina, reportes).</li>
+ </ul></div>
+</section>
+
+<!-- OUTSOURCING -->
+<section id="outsourcing">
+ <h2>Ruta por fases: de la gestión interna a la tercerización</h2>
+ <p>No se terceriza un proceso desordenado: primero se estandariza en casa, luego se prueba con el proveedor en paralelo y solo después se escala por país. Cada fase tiene una compuerta con criterios medibles; si no se cumplen, no se avanza. Las cifras de alcance y plazos son supuestos para planificar.</p>
+ <div class="card"><h3>Alcance tercerizado del trabajo transaccional</h3><div id="osChart"></div><p class="small mute">Porcentaje del volumen transaccional (pagos, registro, nómina, conciliaciones) que opera el proveedor al final de cada período. Supuesto.</p></div>
+ <div class="card scroll"><table>
+  <thead><tr><th>Fase</th><th>Plazo</th><th>Modelo</th><th>Qué se hace</th><th>Compuerta para avanzar</th></tr></thead>
+  <tbody>
+   <tr><td><b>0. Preparar</b></td><td>Días 1–60</td><td>Interno, por país</td><td>Mapeo de procesos actuales; procedimientos escritos; plan de cuentas común; línea base de indicadores; definir qué se terceriza y qué se retiene; mapa de entidades legales; opinión legal y tributaria por entidad.</td><td>Procedimientos documentados de los procesos a tercerizar; línea base medida; opinión legal favorable.</td></tr>
+   <tr><td><b>1. Estandarizar en casa</b></td><td>Días 60–120</td><td>Centro de servicios compartido interno</td><td>Un equipo regional virtual procesa pagos y registro con el mismo flujo en los tres países; solicitud de propuestas; diseño de acuerdos de nivel de servicio; contrato marco y órdenes de servicio por entidad; plan de reasignación y formación del personal.</td><td>Mismo proceso en los tres países durante dos cierres; proveedor seleccionado; contrato firmado.</td></tr>
+   <tr><td><b>2. Piloto en paralelo</b></td><td>Días 120–180</td><td>Co-sourcing</td><td>El proveedor opera pagos y nómina de la entidad de Panamá (en dólares, sin riesgo cambiario) mientras el equipo interno replica el trabajo; el personal acompaña y documenta.</td><td>Dos cierres con precisión de pagos ≥ 99,5 %, nivel de servicio ≥ 95 % y cero incidentes críticos.</td></tr>
+   <tr><td><b>3. Escalar por olas</b></td><td>Meses 7–12</td><td>Tercerizado con supervisión interna</td><td>Ola 1: Costa Rica. Ola 2: Colombia, cuando su cierre esté estabilizado. Se suman registro contable, conciliaciones y reportes estándar a donantes. El personal pasa a control de convenios y análisis.</td><td>Cada ola repite los criterios del piloto durante dos cierres antes de la siguiente.</td></tr>
+   <tr><td><b>4. Optimizar y gobernar</b></td><td>Año 2</td><td>Tercerizado con gobierno regional</td><td>Revisión trimestral de niveles de servicio; automatización; decisión sobre plataforma contable única; revisión de costos y de alcance adicional; prueba del plan de salida.</td><td>Revisión anual con la Dirección: costo, calidad y riesgo frente a la línea base.</td></tr>
+  </tbody>
+ </table></div>
+ <h2>Qué se terceriza, qué se comparte y qué se retiene</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Tercerizado</th><th>Compartido (co-sourcing)</th><th>Retenido en la Fundación</th></tr></thead>
+  <tbody><tr>
+   <td><ul class="small"><li>Procesamiento de pagos a proveedores</li><li>Registro de facturas y gastos</li><li>Cálculo de nómina</li><li>Conciliaciones bancarias</li><li>Archivo digital de soportes</li></ul></td>
+   <td><ul class="small"><li>Pre-cierre y cierre preliminar</li><li>Preparación de declaraciones, con revisión interna</li><li>Reportes estándar a donantes</li><li>Distribución de costos por proyecto</li></ul></td>
+   <td><ul class="small"><li>Aprobación de pagos y firmas bancarias</li><li>Políticas, tesorería y conversiones</li><li>Relación con donantes y elegibilidad</li><li>Presupuesto, proyección y análisis</li><li>Cierre final, consolidación y estados</li><li>Cumplimiento de cada entidad legal</li></ul></td>
+  </tr></tbody>
+ </table></div>
+ <div class="grid2">
+  <div class="card"><h3>Acuerdos de nivel de servicio propuestos</h3><div class="scroll"><table>
+   <thead><tr><th>Indicador</th><th class="n">Meta</th></tr></thead>
+   <tbody>
+    <tr><td>Pagos ejecutados en fecha</td><td class="n">≥ 98 %</td></tr>
+    <tr><td>Precisión de pagos y registros</td><td class="n">≥ 99,5 %</td></tr>
+    <tr><td>Entrega del cierre preliminar</td><td class="n">DH+2</td></tr>
+    <tr><td>Conciliaciones bancarias al día</td><td class="n">100 % al DH+2</td></tr>
+    <tr><td>Nómina sin errores</td><td class="n">≥ 99,8 %</td></tr>
+    <tr><td>Respuesta a consultas</td><td class="n">≤ 1 día hábil</td></tr>
+   </tbody></table></div></div>
+  <div class="card"><h3>Riesgos de la transición y cómo mitigarlos</h3><ul class="small">
+   <li><b>Pérdida de conocimiento:</b> acompañamiento en paralelo y procedimientos escritos antes de transferir.</li>
+   <li><b>Seguridad y datos:</b> confidencialidad, accesos por rol y propiedad de los datos para la Fundación.</li>
+   <li><b>Laboral:</b> responsabilidad solidaria y reglas de tercerización de cada país; el personal no se desvincula, se reasigna.</li>
+   <li><b>Donantes:</b> proceso competitivo de selección que cumpla sus reglas de compras.</li>
+   <li><b>Dependencia del proveedor:</b> cláusula de salida, transferencia de datos y plan para volver a internalizar.</li>
+   <li><b>Impuestos:</b> facturación en dólares por entidad; IVA y retenciones sobre servicios importados en Costa Rica y Colombia.</li>
+  </ul></div>
+ </div>
+ <div class="note"><b>Por qué en este orden:</b> Panamá primero porque opera en dólares y está en el mismo país del proveedor; Costa Rica después porque ya cierra en 12 días; Colombia al final porque su cierre de 35 días necesita estabilizarse antes de transferirlo. El modelo supone USD 40 mil de transición para cubrir el período en paralelo de las fases 2 y 3; es un supuesto a confirmar con las propuestas de los proveedores.</div>
+</section>
+
+<!-- TESORERIA -->
+<section id="tesoreria">
+ <h2>Tesorería: coberturas y cash pooling</h2>
+ <p>Dos frentes para optimizar los flujos: proteger el valor del gasto en monedas locales y euros (coberturas) y usar mejor el efectivo de las tres oficinas (concentración de caja). Lo que se puede hacer depende de la estructura legal por país, de las reglas cambiarias y de las condiciones de los donantes.</p>
+ <div class="note"><b>Condición de partida:</b> la Fundación necesita una entidad legal en cada país para recibir donaciones y subvenciones locales. Por eso los fondos de cada entidad no pueden mezclarse libremente: cualquier movimiento entre países es una transferencia entre entidades distintas, que debe documentarse (convenio de transferencia o subvención entre entidades) y respetar las reglas tributarias, cambiarias y de los donantes de cada país.</div>
+ <h2>Opciones de cobertura</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Instrumento</th><th>Cómo funciona</th><th>A favor</th><th>En contra</th><th>Uso propuesto</th></tr></thead>
+  <tbody>
+   <tr><td><b>Cobertura natural</b></td><td>Calzar la moneda del ingreso con la del gasto</td><td>Sin costo; reduce la exposición de raíz</td><td>Depende de lo que acepten los donantes</td><td><span class="pill p4">Primera opción</span> Pedir presupuestos en moneda local cuando el donante lo permita</td></tr>
+   <tr><td><b>Conversiones escalonadas</b></td><td>Compras periódicas de moneda local según el flujo de caja</td><td>Promedia el tipo de cambio; simple</td><td>No fija la tasa</td><td><span class="pill p4">Base</span> 3 a 6 meses de gasto convertido (FIN-POL-01)</td></tr>
+   <tr><td><b>Forward entregable</b></td><td>Fijar hoy la tasa de una compra futura con un banco local</td><td>Certeza para el presupuesto</td><td>Requiere línea de crédito y documentación; mercado de colones poco profundo</td><td><span class="pill p2">Selectivo</span> Para pagos grandes y conocidos</td></tr>
+   <tr><td><b>NDF (sin entrega)</b></td><td>Se liquida la diferencia en dólares fuera del país</td><td>Mercado líquido para el peso colombiano</td><td>Contrato marco con el banco; liquidez limitada para el colón</td><td><span class="pill p2">Piloto</span> USD/COP si la posición abierta supera el límite</td></tr>
+   <tr><td><b>Opciones compradas</b></td><td>Derecho a comprar a una tasa máxima, pagando una prima</td><td>Protege y deja la ganancia</td><td>Prima costosa; los collares implican vender opciones, prohibido por la política</td><td><span class="pill p3">No por ahora</span></td></tr>
+   <tr><td><b>Cláusulas en convenios</b></td><td>Que el donante absorba o comparta la variación</td><td>Traslada el riesgo a quien fija la moneda</td><td>Negociación caso por caso</td><td><span class="pill p4">Sí</span> En propuestas y renovaciones</td></tr>
+   <tr><td><b>Euros</b></td><td>Convertir al recibir, salvo gasto en euros</td><td>Elimina la exposición acumulada</td><td>Pierde una eventual apreciación</td><td><span class="pill p4">Base</span> Regla 8.2 de la política</td></tr>
+  </tbody>
+ </table></div>
+ <h2>Opciones de concentración de caja (cash pooling)</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Modalidad</th><th>Qué hace</th><th>Beneficio</th><th>Restricciones a revisar</th><th>Viabilidad</th></tr></thead>
+  <tbody>
+   <tr><td><b>Visibilidad consolidada</b></td><td>Reporte diario de saldos de todos los bancos, sin mover fondos</td><td>Decisiones con caja real; base para todo lo demás</td><td>Acceso bancario multipaís o carga manual</td><td><span class="pill p4">Alta · días 1–60</span></td></tr>
+   <tr><td><b>Cuenta concentradora en USD (entidad de Panamá)</b></td><td>Los fondos regionales e internacionales que recibe la entidad panameña se mantienen en una cuenta en USD y se transfieren a las entidades de cada país según su calendario de pagos, con convenio de transferencia</td><td>Menos saldos ociosos, mejor rendimiento y negociación con bancos</td><td>Solo aplica a fondos de la entidad panameña; las donaciones locales quedan en la entidad de cada país; trazabilidad por convenio</td><td><span class="pill p4">Alta · día 120</span></td></tr>
+   <tr><td><b>Barrido a cero dentro de cada país</b></td><td>Las cuentas operativas se vacían cada día a una cuenta principal local</td><td>Control de pagos y menos cuentas inactivas</td><td>Que el banco lo ofrezca; subcuentas por convenio</td><td><span class="pill p2">Media</span></td></tr>
+   <tr><td><b>Pooling físico entre países</b></td><td>Movimiento diario de saldos entre entidades de distintos países</td><td>Máxima eficiencia</td><td>Préstamos entre entidades, precios de transferencia, retenciones; en Colombia, reglas de cambio y registro ante el banco central</td><td><span class="pill p1">Baja</span></td></tr>
+   <tr><td><b>Pooling nocional</b></td><td>El banco calcula intereses sobre la suma de saldos sin moverlos</td><td>Sin movimiento de fondos</td><td>Pocos bancos lo ofrecen en la región; garantías cruzadas</td><td><span class="pill p1">Baja</span></td></tr>
+   <tr><td><b>Compensación (netting)</b></td><td>Compensar cargos entre oficinas y liquidar solo el neto</td><td>Menos transferencias y conversiones</td><td>Acuerdos de servicios entre entidades</td><td><span class="pill p2">Media</span></td></tr>
+  </tbody>
+ </table></div>
+ <div class="grid2">
+  <div class="card">
+   <h3>Beneficio estimado de optimizar la tesorería</h3>
+   <div class="lv"><label>Saldos locales ociosos promedio <output id="o_tsI"></output></label><input id="tsI" type="range" min="100" max="2000" step="50" value="600"></div>
+   <div class="lv"><label>Reducción con fondeo programado <output id="o_tsR"></output></label><input id="tsR" type="range" min="0" max="80" step="5" value="40"></div>
+   <div class="lv"><label>Rendimiento de la liquidez en USD <output id="o_tsY"></output></label><input id="tsY" type="range" min="0" max="6" step=".25" value="3"></div>
+   <div class="lv"><label>Volumen anual de conversiones <output id="o_tsV"></output></label><input id="tsV" type="range" min="1000" max="6000" step="100" value="3900"><div class="h">Gasto local de CR y CO (USD 2,7 M) más euros (USD 1,2 M).</div></div>
+   <div class="lv"><label>Mejora del diferencial cambiario <output id="o_tsS"></output></label><input id="tsS" type="range" min="0" max="100" step="5" value="30"><div class="h">Puntos básicos ganados al cotizar con dos bancos y concentrar volumen.</div></div>
+   <div class="kpis" id="tsK"></div>
+   <p class="small mute">Supuestos propios. Los intereses sobre fondos restringidos pueden pertenecer al proyecto o al donante según el convenio.</p>
+  </div>
+  <div class="card"><h3>Arquitectura propuesta por fases</h3><ol class="small">
+   <li><b>Visibilidad (días 1–60):</b> saldos diarios de todas las cuentas y caja a 13 semanas.</li>
+   <li><b>Concentración (día 120):</b> cuenta en USD de la entidad panameña para los fondos regionales; cada entidad de país conserva sus cuentas y sus donaciones locales, con un saldo objetivo de un mes de pagos y fondeo programado mediante convenios de transferencia.</li>
+   <li><b>Subcuentas por convenio:</b> trazabilidad de cada fondo restringido aunque el efectivo esté concentrado.</li>
+   <li><b>Conversiones centralizadas:</b> Tesorería compra colones y pesos para las oficinas con dos cotizaciones.</li>
+   <li><b>Coberturas selectivas (día 180):</b> piloto de NDF USD/COP si la posición abierta supera el límite de la política.</li>
+   <li><b>Antes de mover fondos entre países:</b> opinión legal y tributaria por entidad sobre transferencias y préstamos entre entidades, reglas cambiarias y condiciones de los donantes.</li>
+   <li><b>Una entidad por país:</b> se mantiene porque es la vía para acceder a donaciones y subvenciones locales; la tesorería regional coordina, pero no sustituye, la caja de cada entidad.</li>
+  </ol></div>
+ </div>
+</section>
+
+<!-- BRECHAS -->
+<section id="brechas">
+ <h2>Plan de cierre de brechas</h2>
+ <p>La brecha es el costo institucional que deja de cubrir el aporte del fundador. El plan la cierra con cinco palancas; lo que falte se cubre con la reserva mientras las palancas maduran. Los montos responden a los supuestos de la pestaña Escenarios.</p>
+ <div class="card">
+  <h3 id="wfTitle">Cascada 2029: de la brecha sin medidas al resultado con el plan (USD miles)</h3>
+  <div id="waterfall"></div>
+  <div class="legend"><span><i style="background:var(--coral)"></i>Brecha</span><span><i style="background:var(--ok)"></i>Palanca</span><span><i style="background:var(--sea)"></i>Resultado</span></div>
+ </div>
+ <div class="card scroll"><table id="levTbl"></table></div>
+ <div class="grid2">
+  <div class="card"><h3>Lo que no está en el plan, y por qué</h3><ul>
+   <li><b>Cambio masivo a servicios profesionales:</b> ahorro bruto de USD 120 mil al año, pero sobre funciones permanentes con horario y supervisión. El riesgo de que se declare la relación laboral se come el ahorro. El detalle está en <a href="#laboral">Riesgo laboral</a>.</li>
+   <li><b>Ganancias cambiarias:</b> no se cuentan como palanca. Si el dólar se aprecia, la ganancia sobre fondos restringidos suele pertenecer al proyecto.</li>
+  </ul></div>
+  <div class="card"><h3>Alternativa: proveedor regional desde Panamá</h3><ul>
+   <li><b>Qué:</b> contabilidad, pagos y nómina de las tres oficinas procesados por un proveedor regional con sede en Panamá, con contrato y honorario en dólares.</li>
+   <li><b>Las personas se quedan:</b> los 12 colaboradores no se desvinculan; pasan a control de convenios, análisis, apoyo a programas y formulación de proyectos, y parte de su costo se carga a proyectos.</li>
+   <li><b>Por qué conviene:</b> estandariza procesos y cierre (DH+3), baja la exposición cambiaria de ese costo, evita el riesgo de recaracterización como relación laboral y libera al equipo del 75 % transaccional.</li>
+   <li><b>Contratación por entidad:</b> como cada país tiene su propia entidad legal, el servicio se contrata con un acuerdo marco y órdenes de servicio por entidad, con facturación a cada una.</li>
+   <li><b>Qué revisar:</b> responsabilidad solidaria y reglas de tercerización en cada país, impuestos sobre servicios importados (IVA y retenciones en CR y CO), protección de datos, reglas de compras de los donantes y acuerdos de nivel de servicio.</li>
+   <li>Actívala en Escenarios (“Tercerización regional”) para ver el efecto neto.</li>
+  </ul></div>
+  <div class="card"><h3>Reserva: el puente</h3><div id="resChart"></div><p class="small mute" id="resTxt"></p></div>
+ </div>
+</section>
+
+<!-- LABORAL -->
+<section id="laboral">
+ <h2>Riesgo de recaracterización como relación laboral: por qué el ahorro desaparece</h2>
+ <p>La propuesta ahorra USD 120 mil al año sobre el papel. Pero si una autoridad o un tribunal concluye que las 12 personas seguían siendo trabajadores dependientes, la Fundación paga lo que dejó de pagar, con recargos, más los costos de defensa. Este análisis muestra a partir de qué probabilidad ese riesgo se come todo el ahorro.</p>
+ <div class="kpis" id="lbK"></div>
+ <div class="grid2">
+  <div class="card">
+   <h3>Qué es la recaracterización</h3>
+   <p>En Costa Rica, Panamá y Colombia rige el principio de primacía de la realidad: lo que cuenta es cómo se presta el servicio, no el nombre del contrato. Si hay subordinación, hay relación laboral, aunque se haya firmado un contrato de servicios profesionales.</p>
+   <p>Puede activarse por un reclamo de un colaborador, una inspección laboral o una fiscalización de seguridad social, y suele cubrir todo el período en que se usó la figura.</p>
+  </div>
+  <div class="card">
+   <h3>Los indicios en este caso</h3>
+   <div class="scroll"><table>
+    <thead><tr><th>Indicio de subordinación</th><th>¿Está presente?</th></tr></thead>
+    <tbody>
+     <tr><td>Funciones permanentes del giro de la Fundación</td><td><span class="pill p1">Sí, según el caso</span></td></tr>
+     <tr><td>Horario definido</td><td><span class="pill p1">Sí, en parte</span></td></tr>
+     <tr><td>Supervisión directa</td><td><span class="pill p1">Sí, en parte</span></td></tr>
+     <tr><td>Coordinación continua con equipos internos</td><td><span class="pill p1">Sí</span></td></tr>
+     <tr><td>Mismas personas y mismas tareas antes y después del cambio</td><td><span class="pill p1">Sí</span></td></tr>
+     <tr><td>Evaluación legal previa por país</td><td><span class="pill p2">No realizada</span></td></tr>
+    </tbody>
+   </table></div>
+   <p class="small mute">Con estos indicios, una probabilidad alta de recaracterización como relación laboral es razonable. La opinión legal de cada país debe confirmarla.</p>
+  </div>
+ </div>
+ <div class="card">
+  <h3>El cálculo</h3>
+  <div class="side" style="grid-template-columns:300px minmax(0,1fr)">
+   <div>
+    <div class="lv"><label>Probabilidad de recaracterización como relación laboral <output id="o_lp"></output></label><input id="lp" type="range" min="0" max="100" step="5" value="60"></div>
+    <div class="lv"><label>Recargos, multas e intereses <output id="o_lm"></output></label><input id="lm" type="range" min="0" max="100" step="5" value="30"><div class="h">Sobre la diferencia de costo dejada de pagar.</div></div>
+    <div class="lv"><label>Costos legales y de defensa <output id="o_ll"></output></label><input id="ll" type="range" min="0" max="150" step="10" value="30"></div>
+    <div class="lv"><label>Horizonte <output id="o_ln"></output></label><input id="ln" type="range" min="1" max="6" step="1" value="3"></div>
+   </div>
+   <div>
+    <div class="scroll"><table id="lbTbl"></table></div>
+    <div id="lbChart" style="margin-top:10px"></div>
+    <div class="legend"><span><i style="background:var(--sea)"></i>Beneficio esperado</span><span><i style="background:var(--coral)"></i>Punto de equilibrio</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>Probabilidad que anula el ahorro según recargos y horizonte</h3><div class="scroll" id="lbHeat"></div><p class="small mute">Si la probabilidad real supera el valor de la celda, la propuesta destruye valor. Con más recargos el umbral baja.</p></div>
+  <div class="card"><h3>Lo que el número no incluye</h3><ul>
+   <li><b>Donantes:</b> muchos convenios exigen cumplir la legislación laboral. Un gasto de personal cuestionado puede volverse no elegible y obligar a reintegrar fondos.</li>
+   <li><b>Reputación:</b> una fundación de conservación con un conflicto laboral público pierde confianza de donantes y aliados.</li>
+   <li><b>Personas:</b> desmotivación, salida de talento clave y pérdida de conocimiento en funciones operativas.</li>
+   <li><b>Tiempo de la Dirección:</b> reclamos, audiencias y negociaciones durante años.</li>
+   <li><b>Impuestos:</b> retenciones y facturación de los contratistas, que la Fundación debe controlar.</li>
+  </ul></div>
+ </div>
+ <div class="card">
+  <h3>Frente a la alternativa de tercerización regional</h3>
+  <div class="scroll"><table>
+   <thead><tr><th></th><th class="n">Servicios profesionales</th><th class="n">Proveedor regional desde Panamá</th></tr></thead>
+   <tbody id="lbCmp"></tbody>
+  </table></div>
+  <p class="small mute">La tercerización tiene su propio riesgo (responsabilidad solidaria y reglas de tercerización en cada país), pero las personas siguen contratadas por la Fundación en funciones nuevas y el proveedor emplea a su propio personal.</p>
+ </div>
+
+ <h2>Alternativa: reducir la jornada de tiempo completo a tiempo parcial</h2>
+ <p>En lugar de cambiar el tipo de contrato, se mantiene la relación laboral y se reduce la jornada de una parte de los 12 colaboradores, con salario y cargas proporcionales. No hay riesgo de recaracterización como relación laboral, pero sí condiciones legales y un costo en capacidad.</p>
+ <div class="kpis" id="ptK"></div>
+ <div class="card">
+  <div class="side" style="grid-template-columns:300px minmax(0,1fr)">
+   <div>
+    <div class="lv"><label>Reducción de jornada <output id="o_ptr"></output></label><input id="ptr" type="range" min="10" max="50" step="5" value="25"><div class="h">Por ejemplo, de 40 a 30 horas semanales = 25 %.</div></div>
+    <div class="lv"><label>Colaboradores que aceptan <output id="o_pta"></output></label><input id="pta" type="range" min="0" max="100" step="5" value="70"><div class="h">El cambio requiere su acuerdo por escrito.</div></div>
+    <div class="lv"><label>Costo que no baja con la jornada <output id="o_ptn"></output></label><input id="ptn" type="range" min="0" max="30" step="5" value="10"><div class="h">Bases mínimas de cotización, seguros y beneficios fijos.</div></div>
+    <div class="lv"><label>Trabajo que vuelve como horas extra <output id="o_pto"></output></label><input id="pto" type="range" min="0" max="80" step="5" value="30"><div class="h">Si la carga no baja, parte de las horas se pagan como extra (con recargo de 50 %).</div></div>
+    <div class="lv"><label>Parte del costo cargada hoy a proyectos <output id="o_ptp"></output></label><input id="ptp" type="range" min="0" max="80" step="5" value="30"><div class="h">Esa parte del ahorro reduce gasto de proyectos, no costo institucional.</div></div>
+   </div>
+   <div><div class="scroll"><table id="ptTbl"></table></div></div>
+  </div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>Beneficios</h3><ul>
+   <li>Se conserva el contrato laboral: no hay riesgo de recaracterización como relación laboral ni de pasivo retroactivo.</li>
+   <li>Ahorro inmediato y reversible: la jornada puede volver a tiempo completo si llegan fondos.</li>
+   <li>Costo de transición bajo, sin indemnizaciones si el cambio es voluntario.</li>
+   <li>Puede ser atractivo para personas que prefieren menos horas (estudios, cuidado familiar).</li>
+  </ul></div>
+  <div class="card"><h3>Riesgos y condiciones</h3><ul>
+   <li><b>Consentimiento:</b> la jornada y el salario son condiciones esenciales del contrato. Reducirlos sin acuerdo puede tratarse como despido indirecto en los tres países. Se necesita una adenda firmada y voluntaria.</li>
+   <li><b>Cargas que no son proporcionales:</b> bases mínimas de cotización a la seguridad social y beneficios fijos reducen el ahorro. Hay que calcularlo por país.</li>
+   <li><b>Carga de trabajo:</b> si las funciones permanentes no cambian, el trabajo vuelve como horas extra o se acumula, justo cuando el plan exige cerrar en DH+3.</li>
+   <li><b>Personas:</b> riesgo de que se vayan quienes necesitan ingreso completo, y de perder conocimiento operativo.</li>
+   <li><b>Donantes:</b> en cargos financiados por convenios, el ahorro baja el gasto del proyecto, no el costo institucional.</li>
+   <li><b>Igualdad de trato:</b> criterios objetivos para elegir cargos, para evitar reclamos por discriminación.</li>
+  </ul></div>
+ </div>
+ <h2>Comparación de las alternativas</h2>
+ <div class="card scroll"><table id="altTbl"></table></div>
+ <div class="note"><b>Recomendación:</b> la reducción de jornada sirve como medida complementaria y voluntaria, no como sustituto del plan. Conviene aplicarla solo en cargos cuya carga baja de verdad con la tercerización o la automatización, con adenda firmada, criterios objetivos y revisión a los 12 meses. Como medida general, impuesta a los 12 cargos, pierde capacidad en el peor momento y abre riesgo de despido indirecto.</div>
+ <div class="note"><b>Conclusión para el Consejo:</b> con los indicios del caso, la probabilidad de recaracterización como relación laboral está cerca o por encima del punto de equilibrio. El ahorro esperado es nulo o negativo antes de sumar donantes, reputación y personas. Por eso se recomienda no aprobar el cambio masivo y evaluar la tercerización regional con opinión legal en cada país.</div>
+</section>
+
+<!-- ESCENARIOS -->
+<section id="escenarios">
+ <h2>Escenarios de sensibilidad</h2>
+ <div class="presets" id="presets"></div>
+ <div class="side">
+  <div class="card" id="levers"></div>
+  <div>
+   <div class="kpis" id="scKpis"></div>
+   <div class="card"><h3>Resultado institucional y reserva por año</h3><div class="scroll"><table id="scTbl"></table></div></div>
+   <div class="card"><h3>Qué variable pesa más en la reserva 2029</h3><p class="small mute" style="margin-top:-2px">Cambio en la reserva al cierre de 2029 (USD miles) moviendo cada variable hacia el lado desfavorable y el favorable.</p><div id="tornado"></div></div>
+   <div class="card"><h3>Tipo de cambio × aporte del fundador</h3><p class="small mute" style="margin-top:-2px">Reserva al cierre de 2029 en meses de costo institucional, con el resto de supuestos como están.</p><div class="scroll" id="heat2"></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- MERCADO -->
+<section id="mercado">
+ <h2>Monitoreo activo del mercado cambiario</h2>
+ <p>Tipos de cambio de referencia del día para las monedas de la Fundación, comparados con las tasas del presupuesto y con los disparadores de la política FIN-POL-01. Se actualiza al abrir la pestaña y cada 30 minutos mientras está abierta.</p>
+ <div class="exp" style="margin:4px 0 10px"><button id="fxRefresh">Actualizar ahora</button><span id="fxStatus" class="small mute">—</span></div>
+ <div class="kpis" id="fxCards"></div>
+ <div class="card"><h3>Alertas según la política cambiaria</h3><ul id="fxAlerts" class="small"></ul></div>
+ <div class="grid3" id="fxCharts"></div>
+ <div class="grid2">
+  <div class="card">
+   <h3>Efecto sobre el gasto local pendiente de convertir</h3>
+   <p class="small mute" style="margin-top:-2px">Gasto del anexo aún sin convertir (CRC 546 M y COP 3.840 M) valorado a la tasa de mercado de hoy frente a la tasa presupuestada.</p>
+   <div class="scroll"><table id="fxImpact"></table></div>
+  </div>
+  <div class="card">
+   <h3>Tasas de referencia</h3>
+   <div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px">
+    <label class="small">TC presupuestado USD/CRC<input id="refCRC" type="number" value="520" step="1"></label>
+    <label class="small">TC presupuestado USD/COP<input id="refCOP" type="number" value="4000" step="10"></label>
+    <label class="small">Umbral de alerta (%)<input id="refThr" type="number" value="5" step="0.5"></label>
+   </div>
+   <p class="small mute">Por defecto, las tasas del caso. El euro se compara con su propio valor de hace 90 días. Las alertas siguen la sección 13 de la política: movimiento mayor al umbral frente al presupuesto o en 30 días.</p>
+  </div>
+ </div>
+ <p class="small mute">Fuente: <a href="https://github.com/fawazahmed0/exchange-api" target="_blank" rel="noopener">Exchange API (fawazahmed0)</a>, tasas diarias de referencia servidas por jsDelivr. Son indicativas y no sirven para operar; las conversiones se cotizan con los bancos autorizados. Las tasas del caso son ficticias, así que la comparación con el mercado real es ilustrativa.</p>
+ <style>.in input{width:100%;font:inherit;font-size:15px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:3px}</style>
+</section>
+
+<!-- BENCHMARK -->
+<section id="benchmark">
+ <h2>Benchmark con fundaciones similares</h2>
+ <p>Nueve organizaciones de conservación marina y costera de tamaño comparable, registradas en Estados Unidos, con datos de sus declaraciones Form 990 publicadas en ProPublica Nonprofit Explorer. Promedios de cuatro ejercicios (FY2021–FY2024) para suavizar el efecto de donaciones plurianuales.</p>
+ <div class="kpis" id="bmK"></div>
+ <div class="card scroll"><table id="bmTbl"></table>
+  <p class="small mute" style="margin-top:8px">Margen operativo = (ingresos − ingresos de inversión − gastos) ÷ gastos. Inversión / gasto = ingresos de inversión ÷ gastos. Activo neto en meses = activo neto del último ejercicio ÷ gasto mensual; incluye fondos restringidos, por lo que no equivale a la reserva irrestricta. La fila de Ecosistemas Vivos usa el escenario activo y la reserva irrestricta en meses de gasto total.</p>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>Margen operativo sin ingresos de inversión</h3><div id="bmC1"></div></div>
+  <div class="card"><h3>Activo neto en meses de gasto</h3><div id="bmC2"></div></div>
+ </div>
+ <h2>Prácticas de referencia</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Práctica</th><th>Referencia del sector</th><th>Ecosistemas Vivos hoy</th><th>Meta del plan</th></tr></thead>
+  <tbody>
+   <tr><td><b>Reserva operativa irrestricta</b></td><td>Meta habitual de 3 a 6 meses de gasto; el Nonprofit Operating Reserves Initiative sugiere un mínimo de 25 % del gasto anual, unos 3 meses.</td><td>Sin política de reserva; el fundador absorbe los desvíos</td><td>Mínimo de 3 meses de costo institucional, con regla de uso aprobada por el Consejo</td></tr>
+   <tr><td><b>Recuperación de costos indirectos</b></td><td>En subvenciones federales de EE. UU., la tasa de minimis subió de 10 % a 15 % de los costos directos modificados desde octubre de 2024 (2 CFR 200.414).</td><td>6 % de los costos directos (supuesto)</td><td>12 % en propuestas nuevas</td></tr>
+   <tr><td><b>Dependencia de ingresos de inversión</b></td><td>Mediana de los pares: alrededor de 1 % del gasto.</td><td>No aplica: los desvíos los cubre el aporte del fundador</td><td>Resultado operativo sin depender del fundador ni de la cartera</td></tr>
+   <tr><td><b>Política cambiaria</b></td><td>Política formal aprobada por el órgano de gobierno en organizaciones con gasto en varias monedas.</td><td>No existe</td><td>FIN-POL-01 aprobada por el Consejo</td></tr>
+   <tr><td><b>Cierre contable</b></td><td>Meta propia del plan.</td><td>12, 25 y 35 días</td><td>Pre-cierre DH−3 y cierre a más tardar DH+3</td></tr>
+  </tbody>
+ </table>
+ <p class="small mute" style="margin-top:8px">Fuentes: <a href="https://projects.propublica.org/nonprofits/" target="_blank" rel="noopener">ProPublica Nonprofit Explorer</a> (Form 990); <a href="https://learning.candid.org/?p=145660" target="_blank" rel="noopener">Candid Learning</a> y <a href="https://www.forvismazars.us/forsights/2023/07/the-importance-of-a-nonprofit-operating-reserve" target="_blank" rel="noopener">Forvis Mazars</a> sobre reservas; <a href="https://www.neh.gov/grants/manage/2024-Revisions-to-2-CFR-200" target="_blank" rel="noopener">NEH</a> sobre la revisión de 2 CFR 200.</p>
+ </div>
+</section>
+
+<!-- CASO -->
+<section id="caso">
+ <h2>Caso de estudio: datos e información proporcionados</h2>
+ <p class="mute small">Información del caso práctico tal como fue entregada, organizada por bloques. La organización y las cifras son ficticias y fueron diseñadas solo para el ejercicio.</p>
+ <div class="grid2">
+  <div class="card"><h3>La organización</h3><ul>
+   <li>Fundación sin fines de lucro con más de 20 años de trayectoria en conservación marina y protección de ecosistemas costeros en América Latina.</li>
+   <li>Operaciones en Costa Rica, Panamá y Colombia.</li>
+   <li>90 colaboradores y presupuesto anual de USD 6 millones.</li>
+   <li>Proyectos financiados principalmente en dólares y euros; buena parte del gasto operativo y laboral se paga en moneda local.</li>
+  </ul></div>
+  <div class="card"><h3>El contexto</h3><ul>
+   <li>Históricamente, las aportaciones irrestrictas del fundador absorbieron desviaciones financieras y dieron flexibilidad a la estructura.</li>
+   <li>Ante su próxima reducción, la Dirección Ejecutiva quiere fortalecer la gestión financiera, optimizar costos institucionales y anticipar riesgos.</li>
+   <li>Temas de atención: exposición cambiaria, diferencias entre los procesos financieros de cada país y posibles ajustes en las modalidades contractuales.</li>
+   <li>Los cambios no deben comprometer obligaciones legales, contractuales ni laborales, ni afectar innecesariamente los programas.</li>
+  </ul></div>
+ </div>
+ <div class="card"><h3>El desafío: cuatro preguntas</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Bloque</th><th>Qué se pide</th><th>Respuesta en este sitio</th></tr></thead>
+   <tbody>
+    <tr><td><b>1. Diagnóstico y gestión de riesgos</b></td><td>Interpretar la situación, identificar riesgos financieros, operativos y organizacionales, priorizarlos y señalar qué información adicional se necesita.</td><td><a href="#ejecutiva">Vista ejecutiva</a> · <a href="#a3">A3</a></td></tr>
+    <tr><td><b>2. Exposición cambiaria</b></td><td>Analizar en Excel el impacto de una apreciación y una depreciación del dólar del 10 % frente a las monedas locales; proponer mecanismos y criterios de conversión y administración de fondos.</td><td><a href="#supuestos">Supuestos</a> · Excel · <a href="#escenarios">Escenarios</a></td></tr>
+    <tr><td><b>3. Costos y modalidades contractuales</b></td><td>Evaluar la propuesta de cambio contractual: beneficios, riesgos, variables, condiciones y coordinación con Dirección, RR. HH., responsables locales y asesores legales.</td><td><a href="#brechas">Cierre de brechas</a> · <a href="#escenarios">Escenarios</a> · <a href="#a3">A3</a></td></tr>
+    <tr><td><b>4. Modelo de gestión financiera</b></td><td>Tres iniciativas prioritarias para el primer año, qué se gestiona regional y localmente, y una propuesta de reporte ejecutivo.</td><td><a href="#tactica">Vista táctica</a> · <a href="#a3">A3</a></td></tr>
+   </tbody>
+  </table></div>
+ </div>
+<h2>Anexos del caso</h2>
+ <div class="card"><h3>Anexo A · Exposición cambiaria (presupuesto de gastos operativos a 12 meses)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Concepto</th><th class="n">Costa Rica</th><th class="n">Colombia</th></tr></thead>
+   <tbody>
+    <tr><td>Gastos anuales en moneda local</td><td class="n">CRC 780.000.000</td><td class="n">COP 4.800.000.000</td></tr>
+    <tr><td>Tipo de cambio presupuestado por USD</td><td class="n">CRC 520</td><td class="n">COP 4.000</td></tr>
+    <tr><td>Tipo de cambio actual por USD</td><td class="n">CRC 550</td><td class="n">COP 4.200</td></tr>
+    <tr><td>Gastos cubiertos con conversiones ya realizadas</td><td class="n">30 %</td><td class="n">20 %</td></tr>
+   </tbody>
+  </table></div>
+  <ul class="small">
+   <li>Los recursos para cubrir estos gastos están en dólares; las conversiones ya realizadas se hicieron al tipo presupuestado.</li>
+   <li>El resto sigue en dólares y se convertirá durante los próximos 12 meses; los gastos en moneda local se mantienen constantes.</li>
+   <li>Los escenarios de apreciación y depreciación se calculan sobre el tipo de cambio actual.</li>
+   <li>Panamá opera principalmente en dólares.</li>
+   <li>Cerca del 20 % del financiamiento total llega en euros; el anexo no permite cuantificar esa exposición, pero debe considerarse.</li>
+  </ul>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>Anexo B · Propuesta de ajuste contractual</h3>
+   <div class="scroll"><table><tbody>
+    <tr><td>Colaboradores afectados</td><td class="n">12</td></tr>
+    <tr><td>Cambio propuesto</td><td class="n">Contrato laboral → servicios profesionales</td></tr>
+    <tr><td>Costo laboral anual actual (con prestaciones y contribuciones)</td><td class="n">USD 480.000</td></tr>
+    <tr><td>Costo anual estimado bajo la nueva modalidad</td><td class="n">USD 360.000</td></tr>
+    <tr><td>Costos iniciales de transición y terminación</td><td class="n">USD 60.000</td></tr>
+   </tbody></table></div>
+   <ul class="small"><li>Las funciones son permanentes y vinculadas a la operación.</li><li>Parte de ellas requiere horario definido, supervisión directa y coordinación continua con equipos internos.</li><li>No hay todavía evaluación legal y laboral por país.</li><li>La propuesta surgió por razones financieras y no está aprobada.</li></ul>
+  </div>
+  <div class="card"><h3>Anexo C · Modelo financiero regional</h3>
+   <div class="scroll"><table>
+    <thead><tr><th></th><th class="n">Costa Rica</th><th class="n">Panamá</th><th class="n">Colombia</th></tr></thead>
+    <tbody>
+     <tr><td>Cierre contable mensual</td><td class="n">12 días</td><td class="n">25 días</td><td class="n">35 días</td></tr>
+     <tr><td>Seguimiento presupuestario</td><td class="n">Mensual</td><td class="n">Trimestral</td><td class="n">Trimestral</td></tr>
+     <tr><td>Proyección de flujo de caja</td><td class="n">Mensual</td><td class="n">No formalizada</td><td class="n">Trimestral</td></tr>
+    </tbody>
+   </table></div>
+   <ul class="small"><li>Las tres oficinas usan herramientas contables distintas.</li><li>No hay política regional de gestión cambiaria ni metodología común para proyectar liquidez y monitorear riesgos.</li><li>Cerca del 75 % del tiempo del equipo financiero se va en actividades operativas y transaccionales.</li><li>Presupuesto máximo de USD 100.000 para mejorar la función financiera durante el primer año.</li></ul>
+  </div>
+ </div>
+<h2>Condiciones de entrega</h2>
+ <div class="card"><h3>Condiciones de entrega</h3><ul>
+  <li>Presentación en PowerPoint o Keynote, de máximo seis diapositivas, acompañada del archivo Excel del análisis.</li>
+  <li>Tiempo estimado de preparación: dos a tres horas.</li>
+  <li>No se espera un plan integral, sino ver cómo se analiza la información, se gestionan riesgos, se fijan prioridades y se convierte el conocimiento financiero en decisiones.</li>
+  <li>Se valoran la capacidad analítica y de síntesis, el criterio de las recomendaciones y la claridad de la presentación. Se permite apoyarse en IA sin depender mucho de ella.</li>
+  <li>Se pueden establecer supuestos adicionales siempre que sean explícitos (ver <a href="#supuestos">Supuestos</a>).</li>
+ </ul></div>
+</section>
+
+<!-- SUPUESTOS -->
+<section id="supuestos">
+ <h2>Datos y supuestos</h2>
+ <div class="grid2">
+  <div class="card"><h3>Datos del caso (resumen; detalle en <a href="#caso">Caso de estudio</a>)</h3><ul>
+   <li>Presupuesto anual USD 6 M; 90 colaboradores; oficinas en CR, PA y CO.</li>
+   <li>Gasto local: CRC 780 M (TC ppto. 520; actual 550; 30 % convertido) y COP 4.800 M (TC ppto. 4.000; actual 4.200; 20 % convertido). Panamá opera en dólares.</li>
+   <li>Alrededor del 20 % del financiamiento llega en euros.</li>
+   <li>Propuesta contractual: 12 personas, USD 480 mil hoy, USD 360 mil propuesto, USD 60 mil de transición.</li>
+   <li>Cierres de 12, 25 y 35 días; 75 % del tiempo de Finanzas en tareas operativas; USD 100 mil para mejoras.</li>
+  </ul></div>
+  <div class="card"><h3>Supuestos propios (editables en Escenarios)</h3><ul>
+   <li>Costos directos de proyectos USD 4,8 M y costo institucional USD 1,2 M, creciendo con la inflación.</li>
+   <li>Aporte irrestricto del fundador USD 0,9 M en 2026, con reducción progresiva hasta 2029.</li>
+   <li>Recuperación de indirectos actual de 6 % de los costos directos; las tasas nuevas entran a medida que se renueva la cartera.</li>
+   <li>Reserva irrestricta inicial de USD 1 M.</li>
+   <li>Gasto en moneda local: 45 % del total. Las pérdidas cambiarias en costo institucional las absorbe la Fundación; en proyectos, solo la parte indicada. Las ganancias en proyectos no se cuentan.</li>
+  </ul></div>
+ </div>
+
+ <h2>Registro de supuestos: lo que no está en el caso</h2>
+ <div class="card scroll"><table>
+  <thead><tr><th>Tipo</th><th>Concepto</th><th>Valor usado</th><th>Dónde se usa</th><th>Cómo validarlo</th></tr></thead>
+  <tbody>
+   <tr><td><span class="tag v">Aportado</span></td><td>Una entidad legal en cada país</td><td>Necesaria para recibir donaciones y subvenciones locales</td><td>Tesorería, Proveedor regional, Roles</td><td>Registros públicos de cada entidad</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Aporte del fundador y su calendario de reducción</td><td>USD 0,9 M; recorte de 40 %, 70 % y 100 % en 2027–2029</td><td>Brechas, Escenarios, Memo</td><td>Carta o acuerdo con el fundador</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>División entre costo directo e institucional</td><td>USD 4,8 M y USD 1,2 M</td><td>Modelo 2026–2029</td><td>Estados financieros y presupuesto por centro de costo</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Tasa indirecta actual y meta</td><td>6 % hoy; 12 % meta</td><td>Brechas, Benchmark</td><td>Inventario de convenios</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Reserva irrestricta inicial</td><td>USD 1 M</td><td>Reserva, Memo</td><td>Balance y fondos sin restricción</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Gasto en moneda local sobre el total</td><td>45 %</td><td>Escenarios</td><td>Mayor contable por moneda</td></tr>
+   <tr><td><span class="tag v">Derivado</span></td><td>Gasto local sin convertir</td><td>USD 2,01 M</td><td>Cambiario, Mercado</td><td>Anexo A (cálculo)</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Euros como orden de magnitud</td><td>20 % de USD 6 M = USD 1,2 M</td><td>Cambiario, Política</td><td>Cartera de convenios en EUR</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Probabilidad de recaracterización como relación laboral, recargos y costos legales</td><td>60 %; 30 %; USD 30 mil</td><td>Alternativas laborales</td><td>Opinión legal por país</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Honorario del proveedor regional y costo cargado a proyectos</td><td>USD 240 mil; 65 %</td><td>Tercerización, Escenarios</td><td>Solicitud de propuestas y registro de tiempo</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Jornada parcial: aceptación, costo fijo, horas extra</td><td>70 %; 10 %; 30 %</td><td>Alternativas laborales</td><td>Consulta voluntaria y cálculo por país</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Tamaño y mezcla del equipo financiero</td><td>10,5 FTE; mezcla por rol</td><td>Roles y FTE</td><td>Entrevistas y registro de tiempo</td></tr>
+   <tr><td><span class="tag v">Derivado</span></td><td>Costo promedio por persona</td><td>USD 40 mil al año</td><td>Roles y FTE</td><td>Anexo B (480 mil ÷ 12)</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Saldos ociosos, rendimiento y diferencial cambiario</td><td>USD 600 mil; 3 %; 30 pb</td><td>Tesorería</td><td>Extractos bancarios y cotizaciones</td></tr>
+   <tr><td><span class="tag s">Supuesto</span></td><td>Reparto de los USD 100 mil y costos de transición</td><td>45 / 20 / 25 / 10</td><td>Modelo, Excel</td><td>Cotizaciones de proveedores</td></tr>
+  </tbody>
+ </table></div>
+ <div class="card">
+  <h3>Exposición cambiaria del presupuesto de 12 meses (cálculo del anexo)</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>País</th><th class="n">Presupuesto USD</th><th class="n">Al TC actual</th><th class="n">Dólar +10 %</th><th class="n">Dólar −10 %</th></tr></thead>
+   <tbody>
+    <tr><td>Costa Rica</td><td class="n">1.500.000</td><td class="n ok">+57.273</td><td class="n ok">+147.521</td><td class="n bad">−53.030</td></tr>
+    <tr><td>Colombia</td><td class="n">1.200.000</td><td class="n ok">+45.714</td><td class="n ok">+128.831</td><td class="n bad">−55.873</td></tr>
+    <tr class="k"><td>Total</td><td class="n">2.700.000</td><td class="n ok">+102.987</td><td class="n ok">+276.352</td><td class="n bad">−108.903</td></tr>
+   </tbody>
+  </table></div>
+  <p class="small mute">Positivo = ahorro frente al presupuesto. Escenarios sobre el tipo de cambio actual: apreciación del dólar = TC actual × 1,10 (cada dólar compra más moneda local); depreciación = TC actual × 0,90 (compra menos). Lo convertido ya se hizo al tipo presupuestado.</p>
+ </div>
+</section>
+
+<!-- A3 -->
+<section id="a3">
+ <h2>A3 ejecutivo</h2>
+ <p class="mute small">Una hoja con las cuatro preguntas del caso y su respuesta. Usa “Imprimir A3” para sacarla en A3 horizontal o guardarla como PDF. Las cifras de la brecha siguen el escenario activo.</p>
+ <div class="a3">
+  <div class="hd">
+   <div><span class="eyebrow">Fundación Ecosistemas Vivos · Propuesta del CFO</span><b>Plan Estratégico de Sostenibilidad Financiera 2027–2029 · Resumen ejecutivo</b></div>
+   <div style="text-align:right;white-space:nowrap"><span class="mute">Brecha 2029 sin medidas</span><br><b id="a3gap" style="color:var(--coral)">—</b></div>
+  </div>
+  <div class="q4">
+   <div class="q"><div class="qq"><span>1</span>¿Cómo interpreto la situación y qué riesgos priorizo?</div>
+    <ul><li>El aporte irrestricto del fundador cubre casi todo el costo institucional y desaparece: los desvíos que absorbía pasan directo al resultado.</li>
+    <li><b>Prioridad alta:</b> liquidez irrestricta, información tardía (cierres de 12 a 35 días, sin flujo de caja regional), tipo de cambio sin política y contingencia laboral.</li>
+    <li><b>Media:</b> elegibilidad ante donantes y capacidad del equipo (75 % transaccional).</li>
+    <li><b>Pediría:</b> calendario del recorte del fundador, cartera de convenios con cláusulas cambiarias, caja por moneda y restricción, perfil de los 12 cargos y opinión legal por país.</li></ul></div>
+   <div class="q"><div class="qq"><span>2</span>¿Cuál es la exposición cambiaria y cómo la gestiono?</div>
+    <table><thead><tr><th>USD</th><th class="n">TC actual</th><th class="n">Dólar +10 %</th><th class="n">Dólar −10 %</th></tr></thead><tbody>
+    <tr><td>Costa Rica</td><td class="n ok">+57.273</td><td class="n ok">+147.521</td><td class="n bad">−53.030</td></tr>
+    <tr><td>Colombia</td><td class="n ok">+45.714</td><td class="n ok">+128.831</td><td class="n bad">−55.873</td></tr>
+    <tr class="k"><td>Total</td><td class="n ok">+102.987</td><td class="n ok">+276.352</td><td class="n bad">−108.903</td></tr></tbody></table>
+    <ul><li>USD 2,01 M de gasto local sin convertir; euros (~20 % del financiamiento) ≈ USD 120 mil por cada 10 %.</li>
+    <li>Política regional: cobertura natural, conversiones escalonadas según el flujo de caja, TC presupuestario prudente y forwards solo si se justifican.</li>
+    <li>Primero el convenio: la ganancia cambiaria en fondos restringidos suele ser del proyecto.</li></ul></div>
+   <div class="q"><div class="qq"><span>3</span>¿Apruebo pasar 12 personas a servicios profesionales?</div>
+    <ul><li><b>No, como está planteado.</b> Ahorro bruto de USD 120 mil al año y recuperación en 6 meses, pero sobre funciones permanentes con horario y supervisión.</li>
+    <li>Con una probabilidad de recaracterización como relación laboral cercana al 60 %, el ahorro a tres años desaparece, sin contar reputación ni donantes (ver <a href="#laboral">Riesgo laboral</a>).</li>
+    <li><b>Condiciones:</b> opinión legal por país y por cargo, autonomía real, aceptación voluntaria y revisión de convenios.</li>
+    <li><b>Alternativa preferida:</b> tercerizar lo transaccional con un proveedor regional en dólares desde Panamá y reasignar a las 12 personas a control de convenios y análisis, cargando parte de su costo a proyectos.</li></ul></div>
+   <div class="q"><div class="qq"><span>4</span>¿Cómo fortalezco el modelo de gestión financiera?</div>
+    <ul><li><b>Cierre homologado:</b> a más tardar el día hábil +3, con pre-cierre en el día hábil −3, y seguimiento mensual del presupuesto anual por país y proyecto.</li>
+    <li><b>Tesorería regional:</b> flujo de caja a 13 semanas, política cambiaria y reserva mínima.</li>
+    <li><b>Finanzas de proyectos:</b> costo total, semáforo de propuestas, meta de indirectos y automatización.</li>
+    <li>USD 100 mil: 45 cierre y reportes · 20 tesorería · 25 proyectos y automatización · 10 contingencia.</li>
+    <li>Regional: políticas, tesorería, consolidación y riesgos. Local: registro, pagos, nómina e impuestos.</li></ul></div>
+  </div>
+  <div class="ft">
+   <div><h4>Cierre de la brecha a 2029</h4><div id="a3lev" class="small"></div></div>
+   <div><h4>Decisiones para la Dirección</h4><ul class="small"><li>Política cambiaria y límites</li><li>Reserva mínima de 3 meses</li><li>Indirectos de 12 % en propuestas</li><li>USD 100 mil para la función financiera</li></ul></div>
+   <div><h4>Reporte mensual</h4><ul class="small"><li>Meses de reserva y caja a 13 semanas</li><li>Ejecución vs. presupuesto por país</li><li>Posición y resultado cambiario</li><li>Indirectos recuperados y pipeline</li><li>Días de cierre y riesgos con dueño</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- CONSEJO -->
+<section id="consejo">
+ <h2>Memo al Consejo y borrador de acta</h2>
+ <p class="mute small">Borradores para formalizar las decisiones del plan. Los campos resaltados se completan antes de circular. Las cifras de la brecha siguen el escenario activo.</p>
+ <div class="memo">
+  <div class="mh"><b>Para</b><span>Consejo Fundacional y Comité de Finanzas</span><b>De</b><span>Chief Financial Officer</span><b>CC</b><span>Dirección Ejecutiva</span><b>Fecha</b><span class="ph">[fecha]</span><b>Asunto</b><span><b>Plan Estratégico de Sostenibilidad Financiera 2027–2029: decisiones solicitadas</b></span></div>
+  <h3>Propósito</h3>
+  <p>Solicitar al Consejo cinco decisiones que permiten a la Fundación sostener su estructura institucional ante la reducción programada del aporte irrestricto del fundador, sin comprometer obligaciones legales, contractuales ni laborales, ni la continuidad de los programas.</p>
+  <h3>Situación</h3>
+  <ul>
+   <li>El aporte irrestricto del fundador cubre hoy la mayor parte del costo institucional. Sin medidas, la brecha estructural alcanzaría <b id="mGap">—</b> en 2029.</li>
+   <li>La información financiera llega tarde: cierres de 12, 25 y 35 días, seguimiento trimestral en dos países y sin flujo de caja consolidado.</li>
+   <li>Unos USD 2,01 M de gasto en moneda local siguen sin convertir y no existe política cambiaria. Una depreciación del dólar del 10 % costaría unos USD 109 mil frente al presupuesto.</li>
+   <li>Está en evaluación pasar 12 colaboradores a servicios profesionales, con riesgo laboral alto para funciones permanentes con horario y supervisión.</li>
+  </ul>
+  <h3>Decisiones solicitadas</h3>
+  <ol>
+   <li><b>Política cambiaria y de conversiones.</b> Aprobar la <a href="#politica">política regional</a> con límites de posición abierta por moneda, conversiones escalonadas según el flujo de caja y uso de coberturas solo con aprobación previa del Comité de Finanzas.</li>
+   <li><b>Reserva mínima irrestricta.</b> Fijar una reserva mínima de tres meses de costo institucional y una regla de uso: solo para cubrir brechas temporales con un plan de reposición aprobado.</li>
+   <li><b>Recuperación de costos indirectos.</b> Establecer como política que toda propuesta nueva incluya costo total y una tasa indirecta objetivo de 12 % de los costos directos, con excepciones aprobadas por la Dirección Ejecutiva.</li>
+   <li><b>Inversión en la función financiera.</b> Asignar hasta USD 100.000 en 2027 para cierre homologado (pre-cierre el día hábil −3 y cierre a más tardar el día hábil +3), tesorería regional y finanzas de proyectos.</li>
+   <li><b>Modalidades contractuales.</b> No aprobar el cambio masivo a servicios profesionales y autorizar la evaluación de un proveedor regional de servicios transaccionales con sede en Panamá, contratado en dólares, reasignando al personal actual, sujeto a opinión legal en cada país.</li>
+  </ol>
+  <h3>Efecto esperado</h3>
+  <p>Con el plan, el resultado institucional de 2029 sería <b id="mRes">—</b> y la reserva cerraría en <b id="mMon">—</b> meses de costo institucional. La información de cierre llegaría a la Dirección en los primeros tres días hábiles de cada mes.</p>
+  <h3>Riesgos de no decidir</h3>
+  <p>Consumo acelerado de la reserva, decisiones con información de uno o dos meses de atraso, pérdidas cambiarias no presupuestadas y contingencias laborales que afectarían la relación con los donantes.</p>
+  <h3>Anexos</h3>
+  <p>Política de gestión cambiaria y de conversiones · Benchmark con fundaciones similares · Matriz de riesgos y mitigación · Hoja de ruta 2027–2028 · Matriz RACI · Escenarios de sensibilidad · Análisis cambiario (Excel).</p>
+ </div>
+
+ <h2>Borrador de acta de sesión del Consejo Fundacional</h2>
+ <div class="memo">
+  <p style="text-align:center;margin:0"><b>FUNDACIÓN ECOSISTEMAS VIVOS</b><br>Acta de la sesión <span class="ph">[ordinaria / extraordinaria]</span> del Consejo Fundacional N.º <span class="ph">[número]</span></p>
+  <h3>1. Datos de la sesión</h3>
+  <p>En <span class="ph">[ciudad]</span>, el <span class="ph">[fecha]</span>, a las <span class="ph">[hora]</span>, se reunió <span class="ph">[presencialmente / por videoconferencia]</span> el Consejo Fundacional, con la asistencia de <span class="ph">[nombres y cargos]</span>, lo que constituye el quórum requerido por los estatutos. Asistieron como invitados la Dirección Ejecutiva y el Chief Financial Officer. Presidió <span class="ph">[nombre]</span> y actuó como secretario <span class="ph">[nombre]</span>.</p>
+  <h3>2. Orden del día</h3>
+  <ol><li>Verificación del quórum y aprobación del orden del día.</li><li>Presentación del Plan Estratégico de Sostenibilidad Financiera 2027–2029.</li><li>Deliberación y votación de las resoluciones propuestas.</li><li>Asuntos varios y cierre.</li></ol>
+  <h3>3. Presentación y deliberación</h3>
+  <p>El CFO presentó el diagnóstico, la exposición cambiaria, la evaluación de modalidades contractuales, el plan de cierre de brechas y los escenarios de sensibilidad. Los consejeros formularon preguntas sobre <span class="ph">[temas]</span>, que fueron respondidas por la Dirección Ejecutiva y el CFO.</p>
+  <h3>4. Resoluciones</h3>
+  <div class="res"><p><b>Resolución 1. Política cambiaria y de conversiones.</b> Se aprueba la Política de Gestión Cambiaria y de Conversiones (FIN-POL-01) presentada, con los límites de posición abierta por moneda allí establecidos. El uso de instrumentos de cobertura requerirá aprobación previa del Comité de Finanzas.</p><p class="small mute">Votación: <span class="ph">[a favor / en contra / abstenciones]</span></p></div>
+  <div class="res"><p><b>Resolución 2. Reserva mínima irrestricta.</b> Se establece una reserva mínima equivalente a tres meses de costo institucional. Su uso por debajo de ese nivel requerirá un plan de reposición aprobado por el Consejo.</p><p class="small mute">Votación: <span class="ph">[…]</span></p></div>
+  <div class="res"><p><b>Resolución 3. Recuperación de costos indirectos.</b> Toda propuesta de financiamiento nueva incluirá su costo total y una tasa de costos indirectos objetivo de 12 % de los costos directos. Las excepciones serán aprobadas por la Dirección Ejecutiva e informadas al Comité de Finanzas.</p><p class="small mute">Votación: <span class="ph">[…]</span></p></div>
+  <div class="res"><p><b>Resolución 4. Inversión en la función financiera.</b> Se autoriza un presupuesto de hasta USD 100.000 para 2027 destinado a homologar el cierre contable (pre-cierre el día hábil −3 y cierre a más tardar el día hábil +3), la tesorería regional y la gestión financiera de proyectos. El CFO informará su avance trimestralmente.</p><p class="small mute">Votación: <span class="ph">[…]</span></p></div>
+  <div class="res"><p><b>Resolución 5. Modalidades contractuales.</b> No se aprueba la conversión masiva de contratos laborales a servicios profesionales. Se autoriza a la Dirección Ejecutiva a evaluar la contratación de un proveedor regional de servicios transaccionales con sede en Panamá, en dólares, con reasignación del personal actual, condicionada a la opinión legal de cada país. La decisión final se someterá al Consejo.</p><p class="small mute">Votación: <span class="ph">[…]</span></p></div>
+  <div class="res"><p><b>Resolución 6. Seguimiento.</b> Se incorpora el reporte ejecutivo mensual de una página y la matriz de riesgos como punto permanente del orden del día del Comité de Finanzas.</p><p class="small mute">Votación: <span class="ph">[…]</span></p></div>
+  <h3>5. Cierre</h3>
+  <p>No habiendo otros asuntos, se levantó la sesión a las <span class="ph">[hora]</span>. Se faculta al secretario para expedir copias de la presente acta.</p>
+  <div class="sig"><div>Presidente del Consejo<br><span class="ph">[nombre]</span></div><div>Secretario<br><span class="ph">[nombre]</span></div></div>
+ </div>
+</section>
+
+<!-- POLITICA -->
+<section id="politica">
+ <h2>Política de gestión cambiaria y de conversiones</h2>
+ <p class="mute small">Borrador para aprobación del Consejo (decisión 1 del memo). Los montos y porcentajes son una propuesta inicial; los campos resaltados se completan al aprobarla.</p>
+ <div class="memo">
+  <p style="text-align:center;margin:0"><b>FUNDACIÓN ECOSISTEMAS VIVOS</b><br>Política de Gestión Cambiaria y de Conversiones</p>
+  <div class="meta"><div><b>Código</b>FIN-POL-01</div><div><b>Versión</b>1.0 (borrador)</div><div><b>Aprueba</b>Consejo Fundacional</div><div><b>Responsable</b>Chief Financial Officer</div><div><b>Vigencia</b>Desde <span class="ph">[fecha de aprobación]</span></div><div><b>Revisión</b>Anual o ante cambios relevantes</div></div>
+
+  <h3>1. Propósito</h3>
+  <p>Proteger el presupuesto, los programas y la reserva de la Fundación frente a las variaciones de tipo de cambio, con reglas claras para medir la exposición, convertir divisas, usar coberturas y tratar las diferencias cambiarias.</p>
+
+  <h3>2. Alcance</h3>
+  <p>Aplica a las oficinas de Costa Rica, Panamá y Colombia, a los fondos restringidos e irrestrictos y a todas las monedas en que la Fundación recibe o gasta recursos: dólar estadounidense (USD, moneda funcional de referencia), euro (EUR), colón costarricense (CRC) y peso colombiano (COP).</p>
+
+  <h3>3. Principios</h3>
+  <ol class="num">
+   <li><b>Proteger, no especular.</b> Las conversiones y coberturas responden a necesidades reales de gasto. Nunca se toman posiciones para obtener ganancias cambiarias.</li>
+   <li><b>Cobertura natural primero.</b> Se busca calzar la moneda de los ingresos con la del gasto antes de convertir o contratar instrumentos.</li>
+   <li><b>El convenio manda.</b> Las condiciones cambiarias de cada convenio prevalecen sobre esta política.</li>
+   <li><b>Prudencia presupuestaria.</b> Los presupuestos y las propuestas a donantes usan tipos de cambio prudentes.</li>
+   <li><b>Trazabilidad.</b> Cada conversión queda registrada y asignada al fondo o convenio que la origina.</li>
+  </ol>
+
+  <h3>4. Definiciones</h3>
+  <ul>
+   <li><b>Exposición cambiaria:</b> gasto o ingreso futuro en una moneda distinta a la de los recursos que lo financian.</li>
+   <li><b>Posición abierta:</b> parte del gasto en moneda local de los próximos 12 meses que todavía no está convertida ni cubierta.</li>
+   <li><b>Cobertura natural:</b> ingreso y gasto en la misma moneda, sin necesidad de convertir.</li>
+   <li><b>Conversión escalonada:</b> compra periódica de moneda local según el calendario de gasto, en lugar de una sola operación.</li>
+   <li><b>Tipo de cambio presupuestario:</b> tasa fijada al aprobar el presupuesto para valorar el gasto en moneda local.</li>
+   <li><b>Forward / NDF:</b> contrato con un banco para fijar hoy la tasa de una conversión futura; el NDF se liquida por diferencias.</li>
+  </ul>
+
+  <h3>5. Roles y responsabilidades</h3>
+  <ul>
+   <li><b>Consejo Fundacional:</b> aprueba la política, sus límites y sus cambios.</li>
+   <li><b>Comité de Finanzas:</b> aprueba el uso de instrumentos de cobertura y las excepciones de mayor cuantía; revisa el reporte trimestral.</li>
+   <li><b>Dirección Ejecutiva:</b> vela por el cumplimiento y aprueba excepciones intermedias.</li>
+   <li><b>CFO:</b> dueño de la política; aprueba el plan de conversiones y las tasas presupuestarias; informa a la Dirección y al Comité.</li>
+   <li><b>Tesorería regional:</b> mide la exposición, ejecuta las conversiones, cotiza con los bancos y prepara el reporte.</li>
+   <li><b>Contralor regional:</b> registra las operaciones y las diferencias cambiarias y concilia por convenio.</li>
+   <li><b>Finanzas local:</b> proyecta las necesidades de pago en moneda local de su país.</li>
+   <li><b>Programas:</b> informa las cláusulas cambiarias de cada convenio y participa en los ajustes de alcance.</li>
+  </ul>
+
+  <h3>6. Medición de la exposición</h3>
+  <ol class="num">
+   <li>Tesorería calcula cada mes la exposición por moneda, país y convenio a partir del flujo de caja a 13 semanas y de la proyección a 12 meses.</li>
+   <li>La posición abierta en moneda local se expresa en USD y como porcentaje del gasto local proyectado a 12 meses.</li>
+   <li>La exposición en euros es la diferencia entre los desembolsos pendientes de convenios en EUR y los gastos comprometidos en EUR.</li>
+   <li>Se calcula el efecto de un movimiento de ±10 % sobre el tipo de cambio actual, como en el análisis del plan.</li>
+  </ol>
+
+  <h3>7. Tipo de cambio presupuestario</h3>
+  <ol class="num">
+   <li>Lo propone el CFO para cada moneda al preparar el presupuesto anual: tasa de referencia del mercado con un margen de prudencia de <span class="ph">[3 a 5 %]</span> en contra de la Fundación.</li>
+   <li>Las propuestas a donantes usan la misma tasa e incluyen una línea de contingencia cambiaria cuando el donante lo admite.</li>
+   <li>Se revisa a mitad de año si la tasa de mercado se aleja más de 5 % de la presupuestada.</li>
+  </ol>
+
+  <h3>8. Reglas de conversión</h3>
+  <h4>8.1 Monedas locales (CRC y COP)</h4>
+  <ol class="num">
+   <li>Se mantiene convertido, en todo momento, entre <b>3 y 6 meses</b> del gasto local proyectado de cada país.</li>
+   <li>Las conversiones se hacen de forma escalonada, al menos una vez al mes, según el plan aprobado por el CFO.</li>
+   <li>Convertir más de 6 meses de gasto requiere aprobación de la Dirección Ejecutiva.</li>
+  </ol>
+  <h4>8.2 Euros</h4>
+  <ol class="num">
+   <li>Los desembolsos en EUR se convierten a USD al recibirse, salvo la parte necesaria para gastos en EUR de los próximos 90 días.</li>
+   <li>Cuando el convenio reporta en EUR, la conversión se registra con la tasa y el método que exige el donante.</li>
+  </ol>
+  <h4>8.3 Ejecución</h4>
+  <ol class="num">
+   <li>Para conversiones de más de <b>USD 50.000</b> se piden al menos dos cotizaciones bancarias y se registra el diferencial frente a la tasa de referencia.</li>
+   <li>Solo se opera con bancos autorizados por el CFO y con cuentas a nombre de la Fundación.</li>
+   <li>Cada operación se asigna al fondo o convenio correspondiente en el momento de ejecutarla.</li>
+  </ol>
+
+  <h3>9. Límites</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Límite</th><th>2027</th><th>Desde 2028</th></tr></thead>
+   <tbody>
+    <tr><td>Posición abierta sin cubrir (gasto local a 12 meses)</td><td>≤ 60 %</td><td>≤ 40 %</td></tr>
+    <tr><td>Gasto local convertido por adelantado</td><td>3 a 6 meses</td><td>3 a 6 meses</td></tr>
+    <tr><td>Liquidez mínima en moneda local por país</td><td>1 mes de nómina y proveedores</td><td>1 mes de nómina y proveedores</td></tr>
+    <tr><td>Saldo en EUR sin compromiso de gasto</td><td>≤ 90 días de gasto en EUR</td><td>≤ 90 días de gasto en EUR</td></tr>
+    <tr><td>Cobertura con instrumentos, por exposición identificada</td><td>≤ 75 %</td><td>≤ 75 %</td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>10. Instrumentos de cobertura</h3>
+  <ol class="num">
+   <li><b>Permitidos:</b> forwards y NDF con bancos autorizados, solo sobre exposiciones reales identificadas, con plazo de hasta 12 meses.</li>
+   <li><b>Prohibidos:</b> instrumentos apalancados, venta de opciones y cualquier operación sin una exposición subyacente.</li>
+   <li>Todo uso de instrumentos requiere aprobación previa del Comité de Finanzas, con análisis de costo y contraparte.</li>
+  </ol>
+
+  <h3>11. Diferencias cambiarias</h3>
+  <ol class="num">
+   <li><b>Fondos restringidos:</b> se tratan según el convenio. Si el convenio no lo regula, las ganancias se destinan al proyecto, informando al donante, y las pérdidas se gestionan primero ajustando el alcance con el donante.</li>
+   <li>Las pérdidas en proyectos que no puedan trasladarse se cubren con una <b>reserva de contingencia cambiaria</b> irrestricta de <span class="ph">[1 a 2 %]</span> del gasto local anual.</li>
+   <li><b>Fondos irrestrictos:</b> las diferencias forman parte del resultado del período.</li>
+   <li>Las diferencias realizadas y no realizadas se registran según las normas contables aplicables y se informan por separado.</li>
+  </ol>
+
+  <h3>12. Seguimiento y reporte</h3>
+  <ol class="num">
+   <li><b>Mensual</b>, en el reporte ejecutivo: posición abierta por moneda, resultado cambiario frente al tipo presupuestario y cumplimiento de límites.</li>
+   <li><b>Trimestral</b>, al Comité de Finanzas: análisis de sensibilidad, costo de las conversiones y coberturas vigentes.</li>
+   <li><b>Anual</b>: revisión de la política y de los límites.</li>
+  </ol>
+
+  <h3>13. Disparadores y escalamiento</h3>
+  <ul>
+   <li>Movimiento mayor a 5 % frente al tipo presupuestario en un mes.</li>
+   <li>Posición abierta por encima del límite.</li>
+   <li>Pérdida cambiaria acumulada mayor a <span class="ph">[USD 50.000]</span> en el año.</li>
+  </ul>
+  <p>Ante cualquiera de ellos, el CFO informa a la Dirección Ejecutiva en 48 horas con un plan de acción. Si afecta a fondos restringidos, se informa al donante según el convenio.</p>
+
+  <h3>14. Niveles de autorización</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>Operación</th><th>Autoriza</th></tr></thead>
+   <tbody>
+    <tr><td>Conversiones dentro del plan mensual aprobado</td><td>Tesorería, con doble firma del CFO</td></tr>
+    <tr><td>Conversiones fuera del plan hasta USD 250.000</td><td>CFO</td></tr>
+    <tr><td>Conversiones fuera del plan por más de USD 250.000 o más de 6 meses de gasto</td><td>Dirección Ejecutiva</td></tr>
+    <tr><td>Instrumentos de cobertura</td><td>Comité de Finanzas</td></tr>
+    <tr><td>Excepciones a los límites</td><td>Dirección Ejecutiva hasta 90 días; Comité de Finanzas por plazos mayores</td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>15. Excepciones e incumplimientos</h3>
+  <p>Toda excepción se documenta por escrito con su justificación, plazo y responsable, y se informa en el siguiente reporte trimestral. Los incumplimientos se registran en la matriz de riesgos con su plan de corrección.</p>
+
+  <h3>16. Vigencia</h3>
+  <p>Esta política rige desde su aprobación por el Consejo Fundacional y se revisa al menos una vez al año.</p>
+  <div class="sig"><div>Aprobada por el Consejo Fundacional<br>Resolución N.º <span class="ph">[número]</span> · <span class="ph">[fecha]</span></div><div>Responsable<br>Chief Financial Officer</div></div>
+ </div>
+</section>
+
+
+<!-- ENTREGABLES -->
+<section id="entregables">
+ <h2>Entregables: presentación y Excel</h2>
+ <p class="mute small">Vista previa de los archivos que se descargan arriba, con el escenario activo. La presentación tiene las seis diapositivas que pide el caso; el Excel muestra los valores y, si quieres, las fórmulas.</p>
+ <div class="seg" id="vSeg"><button data-v="ppt" class="on">Presentación (6 diapositivas)</button><button data-v="xls">Excel (8 hojas)</button></div>
+ <div id="vPptWrap"><div id="vPpt"></div></div>
+ <div id="vXlsWrap" hidden>
+  <label class="small" style="display:inline-flex;gap:6px;align-items:center;margin:0 0 8px"><input type="checkbox" id="vXlsF"> Mostrar fórmulas</label>
+  <div class="xltabs" id="vXlsTabs"></div>
+  <div class="xlbox" id="vXlsGrid"></div>
+  <p class="small mute">Las celdas en verde tienen fórmula; pasa el cursor para verla.</p>
+ </div>
+</section>
+
+<!-- METODOLOGIA -->
+<section id="metodologia">
+ <h2>Metodología técnica</h2>
+ <p>Cómo se preparó este sitio y cómo se publica. Análisis, supuestos y recomendaciones del autor.</p>
+ <div class="card"><ol class="steps">
+  <li><span><b>Fuente y alcance.</b> Los datos vienen del anexo del caso (organización y cifras ficticias). Donde el caso no da un dato, se fijó un supuesto propio, marcado en la pestaña Supuestos y editable en Escenarios.</span></li>
+  <li><span><b>Modelo financiero.</b> Proyección anual 2026–2029 del resultado institucional: costo institucional menos recuperación de indirectos, aporte del fundador y palancas. La tasa indirecta nueva entra según la renovación de la cartera; la eficiencia madura en dos años; los fondos irrestrictos crecen en línea recta. El tipo de cambio se trata de forma asimétrica y prudente: las pérdidas en proyectos se absorben en la parte indicada y las ganancias no se cuentan. El cambio contractual se valora ajustado por la probabilidad de recaracterización como relación laboral.</span></li>
+  <li><span><b>Validación.</b> La exposición cambiaria se recalculó de forma independiente (costo USD = convertido al TC presupuestado + pendiente al TC del escenario) y cuadra con la tabla del anexo. El Excel exportado reproduce esos cálculos con fórmulas visibles. El sitio se revisó en escritorio y móvil.</span></li>
+  <li><span><b>Construcción.</b> Una sola página HTML, CSS y JavaScript sin framework ni servidor. Gráficos SVG propios. Los exportadores cargan bajo demanda SheetJS (Excel) y PptxGenJS (PowerPoint) desde jsDelivr. El A3 usa CSS de impresión con página A3 horizontal.</span></li>
+  <li><span><b>Publicación en GitHub.</b> El archivo vive en la carpeta <code>ecosistemas/</code> del repositorio del sitio, servido por GitHub Pages con el dominio propio.</span></li>
+ </ol>
+ <pre>git clone https://github.com/&lt;usuario&gt;/&lt;repo-del-sitio&gt;.git
+cd &lt;repo-del-sitio&gt;
+mkdir -p ecosistemas &amp;&amp; cp ~/Descargas/index.html ecosistemas/index.html
+git add ecosistemas/index.html
+git commit -m "Ecosistemas Vivos: plan financiero estratégico y táctico"
+git push origin main
+# GitHub Pages: Settings → Pages → rama main, carpeta raíz;
+# dominio propio en el archivo CNAME (abaxgrid.com).
+# Resultado: https://abaxgrid.com/ecosistemas/</pre>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>Autoría</h3><p>Análisis, estructura del modelo, supuestos y recomendaciones: <b>Danilo Peña Segovia</b>. Herramientas de apoyo: IA generativa para programación y revisión de redacción; el criterio y las decisiones son del autor.</p></div>
+  <div class="card"><h3>Versión</h3><p>v1.0 · 14 de diciembre de 2026. Caso ficticio con fines de análisis.</p></div>
+ </div>
+</section>
+
+</main></div>
+<footer>
+ Caso ficticio con fines de análisis; nombres y cifras no corresponden a una organización real. Supuestos propios marcados.<br>
+ Preparado por Danilo Peña Segovia · <a href="https://abaxgrid.com">AbaxGrid</a>
+</footer>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const nf=(x,d=0)=>(+x).toLocaleString("es",{minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:"always"});
+const K=x=>(x<0?"−":"")+nf(Math.abs(x)/1000);
+const KS=x=>(x>0?"+":x<0?"−":"")+nf(Math.abs(x)/1000);
+const YRS=[2026,2027,2028,2029];
+
+/* ---------- parameters ---------- */
+const LV=[
+ {g:"Fundador",k:"cut",l:"Reducción del aporte del fundador a 2029",min:50,max:100,st:5,u:"%",d:100,bad:"+",sd:20,h:"Trayectoria: 40 % del recorte en 2027, 70 % en 2028 y 100 % en 2029."},
+ {g:"Fundador",k:"U0",l:"Aporte del fundador en 2026",min:500,max:1300,st:50,u:"k",d:900},
+ {g:"Ingresos",k:"rT",l:"Meta de recuperación de indirectos",min:6,max:18,st:.5,u:"% de directos",d:12,bad:"-",sd:3},
+ {g:"Ingresos",k:"ren",l:"Cartera renovada por año",min:15,max:60,st:5,u:"%",d:35,bad:"-",sd:10,h:"Velocidad a la que las tasas nuevas reemplazan a los convenios viejos."},
+ {g:"Ingresos",k:"F",l:"Fondos irrestrictos nuevos a 2029",min:0,max:800,st:25,u:"k",d:300,bad:"-",sd:150},
+ {g:"Ingresos",k:"A",l:"Tiempo de personal cargado a proyectos",min:0,max:300,st:10,u:"k",d:150,bad:"-",sd:75,h:"Personal institucional que trabaja en proyectos y hoy no se carga."},
+ {g:"Costos",k:"eff",l:"Eficiencia en costo institucional",min:0,max:20,st:1,u:"%",d:8,bad:"-",sd:4,h:"Servicios compartidos y automatización; plena en 2028."},
+ {g:"Costos",k:"inf",l:"Crecimiento anual de costos",min:0,max:8,st:.5,u:"%",d:3,bad:"+",sd:2},
+ {g:"Tipo de cambio",k:"fx",l:"Movimiento del dólar vs. monedas locales",min:-20,max:20,st:1,u:"%",d:0,bad:"-",sd:10,h:"Positivo: el dólar se aprecia (favorable). Se aplica desde 2027."},
+ {g:"Tipo de cambio",k:"hed",l:"Exposición local cubierta por la política",min:0,max:80,st:5,u:"%",d:40,bad:"-",sd:20},
+ {g:"Tipo de cambio",k:"eur",l:"Movimiento del euro vs. dólar",min:-20,max:20,st:1,u:"%",d:0,bad:"-",sd:10},
+ {g:"Tipo de cambio",k:"abs",l:"Pérdidas en proyectos que absorbe la Fundación",min:0,max:100,st:10,u:"%",d:50},
+ {g:"Reserva",k:"R0",l:"Reserva irrestricta inicial",min:0,max:2500,st:100,u:"k",d:1000},
+ {g:"Contratos",k:"con",l:"Aplicar cambio a servicios profesionales",min:0,max:1,st:1,u:"",d:0,tog:1},
+ {g:"Contratos",k:"pr",l:"Probabilidad de recaracterización como relación laboral",min:0,max:100,st:5,u:"%",d:60},
+ {g:"Tercerización regional",k:"out",l:"Tercerizar lo transaccional con un proveedor regional en USD (Panamá)",min:0,max:1,st:1,u:"",d:0,tog:1},
+ {g:"Tercerización regional",k:"fee",l:"Honorario anual del proveedor",min:120,max:480,st:10,u:"k",d:240,h:"Contabilidad, pagos y nómina procesados desde Panamá, facturados en dólares."},
+ {g:"Tercerización regional",k:"ch",l:"Costo del grupo reasignado y cargado a proyectos",min:0,max:100,st:5,u:"%",d:65,h:"Las 12 personas siguen en la Fundación con nuevas funciones (control de convenios, análisis, apoyo a programas); esta parte de su costo pasa a presupuestos de proyectos."}
+];
+const S={};LV.forEach(v=>S[v.k]=v.d);
+const PRE={
+ "Plan base":{},
+ "Sin medidas":{rT:6,F:0,A:0,eff:0,hed:0},
+ "Estrés":{fx:-10,eur:-10,inf:5,ren:20,F:150},
+ "Optimista":{fx:5,rT:14,F:500,ren:45},
+ "Fundador parcial":{cut:60},
+ "Tercerización regional":{out:1}
+};
+
+/* ---------- model ---------- */
+function model(p){
+ const D0=4800000,I0=1200000,r0=.06,loc=.45,cutPath=[0,.4,.7,1];
+ let res=p.R0*1000;const out=[];
+ YRS.forEach((y,t)=>{
+  const g=Math.pow(1+p.inf/100,t),D=D0*g,Ibase=I0*g;
+  const eff=p.eff/100*Math.min(t/2,1),I=Ibase*(1-eff);
+  const U=p.U0*1000*(1-p.cut/100*cutPath[t]);
+  const share=Math.min(1,p.ren/100*t),r=r0+(p.rT/100-r0)*share;
+  const recBase=r0*D,recUp=(r-r0)*D;
+  const A=p.A*1000*Math.min(t/2,1),F=p.F*1000*t/3;
+  let fxI=0,fxD=0,eu=0;
+  if(t>0){const open=1-p.hed/100,f=p.fx/100,ef=-f/(1+f);
+   fxI=-ef*I*loc*open*-1; fxI=(f/(1+f))*I*loc*open; // gain if dollar appreciates
+   const dEff=(f/(1+f))*D*loc*open;fxD=dEff<0?dEff*p.abs/100:0;
+   const e=p.eur/100,eurFund=.2*(D+I);eu=e<0?e*eurFund*p.abs/100:0;}
+  let ot=0;if(p.out&&t>0){ot=p.ch/100*480000*g-p.fee*1000*g-(t===1?40000:0)}
+  let ct=0;if(p.con&&t>0){ct=120000-(t===1?60000:0)-p.pr/100*120000*1.3-(t===1?p.pr/100*30000:0)}
+  const noMeasures=recBase+U-Ibase; // sin medidas ni variaciones cambiarias
+  const result=recBase+recUp+U+A+F-I+fxI+fxD+eu+ct+ot;
+  res+=t>0?result:0;
+  out.push({y,D,I,Ibase,U,recBase,recUp,A,F,effSave:Ibase-I,fx:fxI+fxD+eu,ct,ot,noMeasures,result,res,resM:res/(I/12)});
+ });
+ return out;
+}
+
+/* ---------- levers UI ---------- */
+function fmtV(v){const x=S[v.k];if(v.tog)return x?"Sí":"No";if(v.u==="k")return "USD "+nf(x)+" mil";return(["fx","eur"].includes(v.k)&&x>0?"+":"")+nf(x,v.st<1?1:0)+" "+v.u}
+function buildLevers(){let h="<h3>Variables</h3>",g="";
+ LV.forEach((v,i)=>{if(v.g!==g){if(g)h+="</details>";g=v.g;h+=`<details ${i<9?"open":""}><summary>${g}</summary>`}
+  h+=`<div class="lv"><label>${v.l}<output id="o_${v.k}"></output></label><input type="range" data-k="${v.k}" min="${v.min}" max="${v.max}" step="${v.st}" value="${S[v.k]}">${v.h?`<div class="h">${v.h}</div>`:""}</div>`});
+ $("levers").innerHTML=h+"</details>";
+ $("levers").addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;S[k]=+e.target.value;mark("");render()});
+ $("presets").innerHTML=Object.keys(PRE).map(n=>`<button data-p="${n}">${n}</button>`).join("");
+ $("presets").addEventListener("click",e=>{const n=e.target.dataset.p;if(!n)return;LV.forEach(v=>S[v.k]=v.d);Object.assign(S,PRE[n]);document.querySelectorAll("#levers input").forEach(i=>i.value=S[i.dataset.k]);mark(n);render()});
+}
+function mark(n){document.querySelectorAll("#presets button").forEach(b=>b.classList.toggle("on",b.dataset.p===n))}
+
+/* ---------- charts ---------- */
+function niceStep(x){const p=Math.pow(10,Math.floor(Math.log10(x||1)));const f=x/p;return(f<1.5?1:f<3?2:f<7?5:10)*p}
+function bars(el,cats,series,opt={}){
+ const W=opt.w||760,H=opt.h||260,L=56,R=10,T=14,B=28;
+ const vals=series.flatMap(s=>s.v).concat(0);let lo=Math.min(...vals),hi=Math.max(...vals);const pad=(hi-lo)*.12||1;lo=lo<0?lo-pad:0;hi=hi>0?hi+pad:0;
+ const y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo)),gw=(W-L-R)/cats.length,bw=gw*.7/series.length;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${opt.aria||""}">`;
+ const st=niceStep((hi-lo)/5);for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${Math.abs(v)<1e-6?"":'stroke-dasharray="3 4"'}/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${opt.fmt?opt.fmt(v):K(v)}</text>`;
+ cats.forEach((c,i)=>{series.forEach((se,j)=>{const v=se.v[i],x=L+i*gw+gw*.15+j*bw;s+=`<rect x="${x}" y="${Math.min(y(v),y(0))}" width="${bw-3}" height="${Math.max(1,Math.abs(y(v)-y(0)))}" rx="3" fill="${se.c}"><title>${se.n} ${c}: ${opt.fmt?opt.fmt(v):K(v)}</title></rect><text x="${x+(bw-3)/2}" y="${v>=0?y(v)-5:y(v)+14}" text-anchor="middle" style="fill:var(--ink);font-weight:600;font-size:11.5px">${opt.fmt?opt.fmt(v):K(v)}</text>`});s+=`<text x="${L+i*gw+gw/2}" y="${H-8}" text-anchor="middle">${c}</text>`});
+ el.innerHTML=s+"</svg>";
+}
+function waterfall(el,steps){
+ const W=820,H=300,L=56,R=10,T=18,B=48;let acc=0;steps.forEach(s=>{if(s.t){s.a=0;s.b=s.v;acc=s.v}else{s.a=acc;s.b=acc+s.v;acc=s.b}});
+ const ext=steps.flatMap(s=>[s.a,s.b]).concat(0);let lo=Math.min(...ext),hi=Math.max(...ext);const pad=(hi-lo)*.1;lo-=pad;hi+=pad;
+ const y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo)),gw=(W-L-R)/steps.length,bw=gw*.66;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cascada de cierre de brecha 2029">`;
+ const st=niceStep((hi-lo)/5);for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${Math.abs(v)<1e-6?"":'stroke-dasharray="3 4"'}/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${K(v)}</text>`;
+ steps.forEach((st2,i)=>{const x=L+i*gw+(gw-bw)/2,c=st2.t?(st2.v<0?"var(--coral)":"var(--sea)"):(st2.v>=0?"var(--ok)":"var(--bad)");
+  s+=`<rect x="${x}" y="${y(Math.max(st2.a,st2.b))}" width="${bw}" height="${Math.max(1,Math.abs(y(st2.a)-y(st2.b)))}" rx="3" fill="${c}"><title>${st2.l}: ${KS(st2.v)} mil</title></rect>`;
+  if(i<steps.length-1&&!steps[i+1].t)s+=`<line x1="${x+bw}" x2="${x+gw}" y1="${y(st2.b)}" y2="${y(st2.b)}" stroke="var(--mute)" stroke-dasharray="2 2"/>`;
+  s+=`<text x="${x+bw/2}" y="${y(Math.max(st2.a,st2.b))-5}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${st2.t?K(st2.v):KS(st2.v)}</text>`;
+  const w=st2.s.split(" ");s+=`<text x="${x+bw/2}" y="${H-B+16}" text-anchor="middle">${w[0]}</text>`;if(w.length>1)s+=`<text x="${x+bw/2}" y="${H-B+30}" text-anchor="middle">${w.slice(1).join(" ")}</text>`});
+ el.innerHTML=s+"</svg>";
+}
+function line(el,cats,vals,ref,fmt){
+ const W=420,H=200,L=40,R=12,T=16,B=26;const lo=Math.min(0,...vals,ref),hi=Math.max(...vals,ref)*1.15||1;
+ const x=i=>L+(W-L-R)*i/(cats.length-1),y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Reserva en meses de costo institucional">`;
+ const st=niceStep((hi-lo)/4);for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="3 4"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${nf(v)}</text>`;
+ s+=`<line x1="${L}" x2="${W-R}" y1="${y(ref)}" y2="${y(ref)}" stroke="var(--coral)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${W-R}" y="${y(ref)-5}" text-anchor="end" style="fill:var(--coral)">mínimo ${ref} meses</text>`;
+ s+=`<polyline points="${vals.map((v,i)=>`${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="var(--sea)" stroke-width="2.5"/>`;
+ vals.forEach((v,i)=>s+=`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="var(--sea)"/><text x="${x(i)}" y="${y(v)-8}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${fmt(v)}</text><text x="${x(i)}" y="${H-8}" text-anchor="middle">${cats[i]}</text>`);
+ el.innerHTML=s+"</svg>";
+}
+
+/* ---------- static pieces ---------- */
+const RR=["Consejo / Comité de Finanzas","Dirección Ejecutiva","CFO","Contralor regional","Tesorería","FP&A","Finanzas local","Programas","RR. HH.","Asesores legales"];
+const RACI=[
+ ["Política cambiaria y de conversiones","A","C","R","C","R","","I","I","",""],
+ ["Ejecución de conversiones y liquidez","I","I","A","","R","C","C","","",""],
+ ["Flujo de caja regional a 13 semanas","","I","A","","R","C","C","C","",""],
+ ["Cierre mensual (pre-cierre DH−3, cierre DH+3)","","I","A","R","C","","R","C","",""],
+ ["Consolidación y estados financieros","I","I","A","R","","C","C","","",""],
+ ["Presupuesto anual","A","R","R","C","C","R","C","C","C",""],
+ ["Seguimiento presupuestario mensual","","I","A","C","","R","R","C","",""],
+ ["Formulación de propuestas (costo total e indirectos)","","A","C","","","R","C","R","",""],
+ ["Reportes financieros a donantes","","I","A","R","","C","R","C","",""],
+ ["Reserva mínima y uso del fondo","A","R","R","","C","C","","","",""],
+ ["Decisión contractual o tercerización","A","R","R","","","C","C","C","R","R"],
+ ["Matriz de riesgos y reporte ejecutivo","I","A","R","C","C","R","C","C","C","C"]];
+function riskReg(){const cl=v=>v>=15?"p1":v>=8?"p2":"p4";$("riskReg").innerHTML=`<thead><tr><th>#</th><th>Riesgo</th><th>Causa</th><th class="n">P</th><th class="n">I</th><th class="n">Puntaje</th><th>Medidas de mitigación</th><th>Dueño</th><th>Disparador</th><th class="n">Residual</th></tr></thead><tbody>${RISKS.map((r,i)=>{const m=RMIT[i],sc=r[1]*r[2],rs=m[4][0]*m[4][1];return`<tr><td>${i+1}</td><td><b>${r[0]}</b></td><td>${m[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n"><span class="pill ${cl(sc)}">${sc}</span></td><td>${m[1]}</td><td>${m[2]}</td><td>${m[3]}</td><td class="n"><span class="pill ${cl(rs)}">${rs}</span></td></tr>`}).join("")}</tbody>`}
+function raci(){$("raci").innerHTML=`<thead><tr><th>Actividad</th>${RR.map(r=>`<th>${r}</th>`).join("")}</tr></thead><tbody>${RACI.map(([a,...v])=>`<tr><td>${a}</td>${v.map(x=>`<td class="${x}">${x}</td>`).join("")}</tr>`).join("")}</tbody>`}
+const RISKS=[["Liquidez irrestricta",5,5],["Información tardía",4,4],["Cambiario USD/local",3,4],["Euros",3,3],["Laboral (contratos)",3,5],["Donantes / elegibilidad",2,4],["Capacidad del equipo",4,3]];
+const RMIT=[
+ ["Reducción del aporte del fundador sin fuentes que lo reemplacen","Reserva mínima de 3 meses; flujo de caja a 13 semanas; meta de indirectos de 12 %; plan de fondos irrestrictos; plan de contingencia aprobado","CFO / Dirección","Reserva < 3 meses o caja a 13 semanas < 1 mes de gasto",[3,4]],
+ ["Cierres de 12 a 35 días, tres sistemas y seguimiento trimestral","Calendario regional con pre-cierre DH−3 y cierre DH+3; plan de cuentas común; seguimiento mensual","Contralor regional","Cierre después del DH+3 en cualquier país",[2,3]],
+ ["USD 2,01 M sin convertir y sin política cambiaria","Política regional; conversiones escalonadas según el flujo de caja; TC presupuestario prudente; forwards o NDF si se justifican","Tesorería","Posición abierta sobre el límite; movimiento > 5 % frente al presupuesto",[2,3]],
+ ["~20 % del financiamiento en euros","Convertir al recibir salvo gasto en euros; cláusulas cambiarias en convenios nuevos; seguimiento mensual","Tesorería / Programas","Euro −5 % frente al tipo del convenio",[2,2]],
+ ["Funciones permanentes contratadas como servicios","No aprobar el cambio masivo; opinión legal por país y cargo; alternativa de tercerización regional con reasignación del personal","CFO / RR. HH. / Legal","Cualquier cambio contractual sin opinión legal",[1,3]],
+ ["Gastos no elegibles, reportes tardíos o reintegros","Control de elegibilidad antes del pago; calendario de reportes por convenio; revisión del CFO","Finanzas local / Contralor","Reporte vencido u observación del donante",[1,3]],
+ ["75 % del tiempo en tareas transaccionales","Automatización y tercerización de lo transaccional; roles claros; formación en finanzas de convenios","CFO","Tiempo transaccional > 60 % al cierre de 2027",[2,2]]];
+function heatmap(){const W=420,H=300,L=40,B=30,T=8,R=8,cw=(W-L-R)/5,ch=(H-T-B)/5;let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa de riesgos por probabilidad e impacto">`;
+ for(let i=0;i<5;i++)for(let j=0;j<5;j++){const sc=(i+1)*(j+1),c=sc>=15?"rgba(194,65,45,.28)":sc>=8?"rgba(201,154,46,.25)":"rgba(47,143,91,.18)";s+=`<rect x="${L+i*cw}" y="${T+(4-j)*ch}" width="${cw-2}" height="${ch-2}" rx="4" fill="${c}"/>`}
+ const used={};RISKS.forEach(([n,pr,im],i)=>{const key=pr+"-"+im;const k=used[key]=(used[key]||0)+1;const cx=L+(pr-.5)*cw+(k-1)*26-(k>1?13:0),cy=T+(5-im+.5)*ch;s+=`<circle cx="${cx}" cy="${cy}" r="11" fill="var(--ink)"/><text x="${cx}" y="${cy+4}" text-anchor="middle" style="fill:var(--card);font-weight:700">${i+1}</text>`});
+ s+=`<text x="${L+(W-L-R)/2}" y="${H-6}" text-anchor="middle">Probabilidad →</text><text transform="translate(14 ${T+(H-T-B)/2}) rotate(-90)" text-anchor="middle">Impacto →</text>`;
+ $("heatmap").innerHTML=s+"</svg>"+`<ol class="small" style="columns:2;margin:6px 0 0">${RISKS.map(r=>`<li>${r[0]}</li>`).join("")}</ol>`}
+const GANTT=[["Inventario de convenios y cláusulas",[1,0,0,0,0,0],"var(--sea)"],["Flujo de caja regional 13 semanas",[1,1,0,0,0,0],"var(--sea)"],["Política cambiaria y conversiones",[1,1,0,0,0,0],"var(--sea)"],["Cierre DH+3 con pre-cierre DH−3",[0,1,1,1,0,0],"var(--sand)"],["Seguimiento mensual del presupuesto por proyecto",[0,1,1,0,0,0],"var(--sand)"],["Costo total y semáforo de propuestas",[0,0,1,1,0,0],"var(--ok)"],["Automatización transaccional",[0,0,1,1,1,0],"var(--ok)"],["Reporte ejecutivo y matriz de riesgos",[0,1,1,1,1,1],"var(--coral)"],["Revisión legal de cargos",[1,1,0,0,0,0],"var(--coral)"],["Plataforma contable única (decisión)",[0,0,0,0,1,1],"var(--sand)"],["Estrategia de fondos irrestrictos",[0,0,1,1,1,1],"var(--ok)"]];
+function gantt(){const hd=["","T1 2027","T2 2027","T3 2027","T4 2027","S1 2028","S2 2028"];let h=hd.map(x=>`<div class="hd">${x}</div>`).join("");
+ GANTT.forEach(([n,a,c])=>{h+=`<div class="lb">${n}</div>`+a.map(v=>`<div class="b">${v?`<span style="background:${c}"></span>`:""}</div>`).join("")});$("gantt").innerHTML=h}
+
+/* ---------- render ---------- */
+function render(){
+ LV.forEach(v=>$("o_"+v.k).textContent=fmtV(v));
+ const p=Object.assign({},S),o=model(p),last=o[3];
+ const none=model(Object.assign({},p,{rT:6,F:0,A:0,eff:0,con:0,out:0}));
+ // exec KPIs
+ const minRes=Math.min(...o.map(x=>x.resM));
+ const kp=[[ "USD "+K(-last.noMeasures)+" mil","Brecha 2029 sin medidas",last.noMeasures<0?"bad":"ok"],["USD "+KS(last.result)+" mil","Resultado institucional 2029 con el plan",last.result>=0?"ok":last.result>-150000?"warn":"bad"],[nf(last.resM,1)+" meses","Reserva irrestricta al cierre de 2029",last.resM>=3?"ok":last.resM>=1.5?"warn":"bad"],["USD 2,01 M","Gasto local aún sin convertir",""],["−USD 109 mil","Efecto de un dólar −10 % en 12 meses","bad"]];
+ $("exKpis").innerHTML=kp.map(([b,s,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${s}</span></div>`).join("");
+ bars($("exChart"),YRS.map(String),[{n:"Sin medidas",v:none.map(x=>x.result),c:"var(--coral)"},{n:"Con el plan",v:o.map(x=>x.result),c:"var(--sea)"}],{aria:"Resultado institucional anual sin medidas y con el plan"});
+ // waterfall 2029
+ const L3=last,noShock=model(Object.assign({},p,{fx:0,eur:0}))[3];
+ const steps=[{l:"Brecha sin medidas",s:"Brecha sin medidas",v:L3.noMeasures,t:1},{l:"Recuperación de indirectos",s:"Costos indirectos",v:L3.recUp},{l:"Personal cargado a proyectos",s:"Personal a proyectos",v:L3.A},{l:"Eficiencia",s:"Eficiencia institucional",v:L3.effSave},{l:"Fondos irrestrictos",s:"Fondos irrestrictos",v:L3.F}];
+ if(Math.abs(L3.fx)>500)steps.push({l:"Tipo de cambio",s:"Tipo de cambio",v:L3.fx});
+ if(p.con)steps.push({l:"Cambio contractual (ajustado por riesgo)",s:"Contratos (riesgo)",v:L3.ct});
+ if(p.out)steps.push({l:"Tercerización regional neta",s:"Tercerización regional",v:L3.ot});
+ steps.push({l:"Resultado con el plan",s:"Resultado con plan",v:L3.result,t:1});
+ waterfall($("waterfall"),steps);
+ const tot=L3.recUp+L3.A+L3.effSave+L3.F;
+ $("levTbl").innerHTML=`<thead><tr><th>Palanca</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th><th>Cómo</th><th>Riesgo de ejecución</th></tr></thead><tbody>`+
+ [["Recuperación de costos indirectos","recUp","Tasa meta en propuestas nuevas y renegociación en renovaciones","<span class='pill p2'>Medio</span>"],["Personal cargado a proyectos","A","Registro de tiempo y presupuestos de propuestas con personal real","<span class='pill p4'>Bajo</span>"],["Eficiencia en costo institucional","effSave","Servicios compartidos, automatización y revisión de estructura","<span class='pill p2'>Medio</span>"],["Fondos irrestrictos nuevos","F","Individuos, empresas, fundaciones y eventos","<span class='pill p1'>Alto</span>"]].map(([n,k,h,r])=>`<tr><td><b>${n}</b></td>${o.slice(1).map(x=>`<td class="n">${K(x[k])}</td>`).join("")}<td>${h}</td><td>${r}</td></tr>`).join("")+
+ `<tr class="k"><td>Total palancas</td>${o.slice(1).map(x=>`<td class="n">${K(x.recUp+x.A+x.effSave+x.F)}</td>`).join("")}<td colspan="2"></td></tr><tr><td>Aporte del fundador que se pierde</td>${o.slice(1).map(x=>`<td class="n bad">−${K(p.U0*1000-x.U)}</td>`).join("")}<td colspan="2" class="small mute">USD miles</td></tr></tbody>`;
+ line($("resChart"),YRS.map(String),o.map(x=>x.resM),3,v=>nf(v,1));
+ $("resTxt").textContent=`Reserva irrestricta en meses de costo institucional. Con estos supuestos cierra 2029 en ${nf(last.resM,1)} meses (USD ${K(last.res)} mil). Las palancas cubren ${nf(Math.max(0,tot)/Math.max(1,-L3.noMeasures)*100)} % de la brecha de 2029.`;
+ // scenario KPIs and table
+ $("scKpis").innerHTML=[["USD "+KS(last.result)+" mil","Resultado 2029",last.result>=0?"ok":"bad"],[nf(last.resM,1)+" meses","Reserva 2029",last.resM>=3?"ok":last.resM>=1.5?"warn":"bad"],[nf(minRes,1)+" meses","Reserva mínima del período",minRes>=3?"ok":minRes>=1.5?"warn":"bad"],["USD "+KS(o.slice(1).reduce((a,x)=>a+x.fx,0))+" mil","Efecto cambiario acumulado",o.slice(1).reduce((a,x)=>a+x.fx,0)>=0?"ok":"bad"]].map(([b,s,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${s}</span></div>`).join("");
+ const rows=[["Costo institucional","I",-1],["Recuperación de indirectos","rec",1],["Aporte del fundador","U",1],["Personal a proyectos","A",1],["Fondos irrestrictos","F",1],["Tipo de cambio","fx",1],["Cambio contractual","ct",1],["Tercerización regional","ot",1]];
+ $("scTbl").innerHTML=`<thead><tr><th>USD miles</th>${YRS.map(y=>`<th class="n">${y}</th>`).join("")}</tr></thead><tbody>`+rows.filter(r=>(r[1]!=="ct"||p.con)&&(r[1]!=="ot"||p.out)).map(([n,k,sg])=>`<tr><td>${n}</td>${o.map(x=>{const v=k==="rec"?x.recBase+x.recUp:x[k];return`<td class="n">${sg<0?"−"+K(v):KS(v)}</td>`}).join("")}</tr>`).join("")+
+ `<tr class="k"><td>Resultado institucional</td>${o.map(x=>`<td class="n ${x.result<0?"bad":"ok"}">${KS(x.result)}</td>`).join("")}</tr><tr class="k"><td>Reserva al cierre</td>${o.map(x=>`<td class="n">${K(x.res)}</td>`).join("")}</tr><tr><td>Reserva en meses</td>${o.map(x=>`<td class="n">${nf(x.resM,1)}</td>`).join("")}</tr></tbody>`;
+ // tornado
+ const base=last.res,tr=LV.filter(v=>v.sd).map(v=>{const dn=v.bad==="+"?+1:-1;const worse=Object.assign({},p,{[v.k]:Math.max(v.min,Math.min(v.max,p[v.k]+dn*v.sd))}),better=Object.assign({},p,{[v.k]:Math.max(v.min,Math.min(v.max,p[v.k]-dn*v.sd))});
+  return{l:v.l,w:model(worse)[3].res-base,b:model(better)[3].res-base,sd:v.sd,u:v.u}}).map(r=>({...r,span:Math.max(Math.abs(r.w),Math.abs(r.b))})).filter(r=>r.span>1000).sort((a,b)=>b.span-a.span);
+ const W=620,rh=30,H=tr.length*rh+26,Lb=250,mid=Lb+(W-Lb-10)/2,mx=Math.max(...tr.map(r=>r.span),1),sc=(W-Lb-10)/2/mx;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Sensibilidad de la reserva 2029 por variable"><line x1="${mid}" x2="${mid}" y1="0" y2="${H-18}" stroke="var(--line)"/>`;
+ tr.forEach((r,i)=>{const yy=i*rh+4;[[r.w,"var(--coral)"],[r.b,"var(--sea)"]].forEach(([d,c])=>{s+=`<rect x="${d<0?mid+d*sc:mid}" y="${yy}" width="${Math.max(1,Math.abs(d)*sc)}" height="${rh-10}" rx="3" fill="${c}"><title>${r.l} (±${r.sd} ${r.u}): ${KS(d)} mil</title></rect>`});s+=`<text x="${Lb-8}" y="${yy+14}" text-anchor="end" style="fill:var(--ink)">${r.l.length>38?r.l.slice(0,37)+"…":r.l}</text>`});
+ s+=`<text x="${mid}" y="${H-4}" text-anchor="middle">← peor · mejor →</text></svg>`;$("tornado").innerHTML=s;
+ // heat 2D
+ const fxs=[-20,-10,0,10,20],cuts=[60,70,80,90,100];
+ let h=`<table class="heat"><thead><tr><th>Recorte fundador ↓ · Dólar →</th>${fxs.map(f=>`<th>${f>0?"+":""}${f} %</th>`).join("")}</tr></thead><tbody>`;
+ cuts.forEach(c=>{h+=`<tr><th>${c} %</th>`+fxs.map(f=>{const m=model(Object.assign({},p,{fx:f,cut:c}))[3].resM;const col=m>=3?"#2f8f5b":m>=1.5?"#b7800f":"#c2412d";return`<td style="background:${col}">${nf(m,1)}</td>`}).join("")+"</tr>"});
+ $("heat2").innerHTML=h+"</tbody></table>";
+ window.CUR={p,o,none,tot};
+ $("mGap").textContent="USD "+K(-last.noMeasures)+" mil";$("mRes").textContent="USD "+KS(last.result)+" mil";$("mMon").textContent=nf(last.resM,1);
+ $("a3gap").textContent="USD "+K(-last.noMeasures)+" mil";
+ $("a3lev").innerHTML=`<table><tbody><tr><td>Brecha sin medidas</td><td class="n bad">${KS(last.noMeasures)}</td></tr><tr><td>Indirectos</td><td class="n ok">${KS(last.recUp)}</td></tr><tr><td>Personal a proyectos</td><td class="n ok">${KS(last.A)}</td></tr><tr><td>Eficiencia</td><td class="n ok">${KS(last.effSave)}</td></tr><tr><td>Fondos irrestrictos</td><td class="n ok">${KS(last.F)}</td></tr><tr class="k"><td>Resultado con el plan · reserva ${nf(last.resM,1)} meses</td><td class="n">${KS(last.result)}</td></tr></tbody></table><span class="mute">USD miles, 2029</span>`;
+ if($("benchmark").classList.contains("on"))bench();
+ $("tRecT").textContent=nf(p.rT,p.rT%1?1:0)+" %";$("tRes0").textContent=nf(p.R0*1000/(1200000/12),0);
+}
+
+
+/* ---------- exporters ---------- */
+const libs={};
+function load(src,name){if(libs[name])return libs[name];libs[name]=new Promise((ok,ko)=>{const sc=document.createElement("script");sc.src=src;sc.onload=ok;sc.onerror=()=>{libs[name]=null;ko(new Error("No se pudo cargar "+name))};document.head.appendChild(sc)});return libs[name]}
+const msg=t=>$("expMsg").textContent=t;
+const C=(v,f,z)=>({v,f,z});
+/* ---- workbook spec (values computed here, formulas written to Excel) ---- */
+function bookSpec(){
+ const {p,o}=window.CUR;
+ const cr={lc:780e6,b:520,c:550,v:.3},co={lc:4.8e9,b:4000,c:4200,v:.2},sh=.1;
+ const k=(x)=>{const bud=x.lc/x.b,conv=x.lc*x.v/x.b,rem=x.lc*(1-x.v),up=x.c*(1+sh),dn=x.c*(1-sh),ca=conv+rem/x.c,cu=conv+rem/up,cd=conv+rem/dn;return{bud,conv,rem,up,dn,ca,cu,cd}};
+ const a=k(cr),b=k(co),N="#,##0",P="0%";
+ const fx=[["Exposición cambiaria · 12 meses","","","","Fundación Ecosistemas Vivos (caso ficticio)"],[],
+  ["Concepto","Costa Rica (CRC)","Colombia (COP)","Total USD"],
+  ["Gasto anual en moneda local",C(cr.lc,null,N),C(co.lc,null,N)],["TC presupuestado",cr.b,co.b],["TC actual",cr.c,co.c],
+  ["% ya convertido",C(cr.v,null,P),C(co.v,null,P)],["Variación del dólar sobre el TC actual",C(sh,null,P),C(sh,"B8",P)],[],
+  ["Presupuesto en USD",C(a.bud,"B4/B5",N),C(b.bud,"C4/C5",N),C(a.bud+b.bud,"B10+C10",N)],
+  ["Convertido (USD, TC presupuestado)",C(a.conv,"B4*B7/B5",N),C(b.conv,"C4*C7/C5",N),C(a.conv+b.conv,"B11+C11",N)],
+  ["Pendiente en moneda local",C(a.rem,"B4*(1-B7)",N),C(b.rem,"C4*(1-C7)",N)],
+  ["TC con apreciación del dólar (TC actual × (1 + variación))",C(a.up,"B6*(1+B8)","0.0"),C(b.up,"C6*(1+C8)","0.0")],["TC con depreciación del dólar (TC actual × (1 − variación))",C(a.dn,"B6*(1-B8)","0.0"),C(b.dn,"C6*(1-C8)","0.0")],[],
+  ["Costo USD al TC actual",C(a.ca,"B11+B12/B6",N),C(b.ca,"C11+C12/C6",N),C(a.ca+b.ca,"B16+C16",N)],
+  ["Costo USD con apreciación del dólar",C(a.cu,"B11+B12/B13",N),C(b.cu,"C11+C12/C13",N),C(a.cu+b.cu,"B17+C17",N)],
+  ["Costo USD con depreciación del dólar",C(a.cd,"B11+B12/B14",N),C(b.cd,"C11+C12/C14",N),C(a.cd+b.cd,"B18+C18",N)],[],
+  ["Efecto vs. presupuesto, TC actual",C(a.bud-a.ca,"B10-B16",N),C(b.bud-b.ca,"C10-C16",N),C(a.bud-a.ca+b.bud-b.ca,"B20+C20",N)],
+  ["Efecto vs. presupuesto, apreciación del dólar",C(a.bud-a.cu,"B10-B17",N),C(b.bud-b.cu,"C10-C17",N),C(a.bud-a.cu+b.bud-b.cu,"B21+C21",N)],
+  ["Efecto vs. presupuesto, depreciación del dólar",C(a.bud-a.cd,"B10-B18",N),C(b.bud-b.cd,"C10-C18",N),C(a.bud-a.cd+b.bud-b.cd,"B22+C22",N)],[],
+  ["Positivo = ahorro frente al presupuesto. Apreciación del dólar: cada dólar compra más moneda local (TC actual × 1,10), el gasto cuesta menos. Depreciación: compra menos (TC actual × 0,90), el gasto cuesta más."],[],
+  ["Euros (supuesto)"],["Financiamiento total USD",C(6e6,null,N)],["% en euros",C(.2,null,P)],["Movimiento del euro",C(.1,null,P)],["Efecto aproximado USD",C(120000,"B27*B28*B29",N)]];
+ const shs=[-.2,-.15,-.1,-.05,0,.05,.1,.15,.2];
+ const sens=[["Efecto total vs. presupuesto según movimiento del dólar sobre el TC actual"],["Movimiento del dólar","Costa Rica","Colombia","Total"],
+  ...shs.map((x,i)=>{const r=i+3,ea=a.bud-(a.conv+a.rem/(cr.c*(1+x))),eb=b.bud-(b.conv+b.rem/(co.c*(1+x)));return[C(x,null,P),C(ea,`Cambiario!B10-(Cambiario!B11+Cambiario!B12/(Cambiario!B6*(1+A${r})))`,N),C(eb,`Cambiario!C10-(Cambiario!C11+Cambiario!C12/(Cambiario!C6*(1+A${r})))`,N),C(ea+eb,`B${r}+C${r}`,N)]})];
+ const pr=p.pr/100,gross=300000,liab=120000*3*1.3+30000,ch=p.ch/100,fee=p.fee*1000,carg=480000*ch;
+ const con=[["Cambio de modalidad contractual (12 personas)"],[],["Costo laboral actual",C(480000,null,N)],["Costo propuesto",C(360000,null,N)],["Costo de transición",C(60000,null,N)],["Horizonte (años)",3],
+  ["Probabilidad de recaracterización como relación laboral",C(pr,null,P)],["Recargos sobre lo dejado de pagar",C(.3,null,P)],["Costos legales",C(30000,null,N)],[],
+  ["Ahorro anual bruto",C(120000,"B3-B4",N)],["Recuperación de la transición (meses)",C(6,"B5/B11*12","0.0")],["Beneficio a 3 años sin recaracterización como relación laboral",C(gross,"B11*B6-B5",N)],
+  ["Costo si se recaracteriza como relación laboral",C(liab,"B11*B6*(1+B8)+B9",N)],["Beneficio esperado ajustado por riesgo",C(gross-pr*liab,"B13-B7*B14",N)],["Probabilidad que anula el ahorro",C(gross/liab,"B13/B14",P)],[],
+  ["Supuestos propios para discusión; no constituyen opinión legal."],[],
+  ["Alternativa: proveedor regional en USD desde Panamá; las 12 personas se reasignan"],["Honorario anual del proveedor (USD)",C(fee,null,N)],["% del costo del grupo cargado a proyectos",C(ch,null,P)],["Costo de transición",C(40000,null,N)],
+  ["Costo cargado a proyectos",C(carg,"B3*B22",N)],["Efecto neto anual",C(carg-fee,"B24-B21",N)],["Efecto neto a 3 años",C((carg-fee)*3-40000,"B25*B6-B23",N)],[],
+  ["Alternativa: jornada parcial voluntaria"],["Reducción de jornada",C(.25,null,P)],["Colaboradores que aceptan",C(.7,null,P)],["Costo que no baja con la jornada",C(.1,null,P)],["Horas que vuelven como extra",C(.3,null,P)],["Parte cargada a proyectos",C(.3,null,P)],["Costo de transición",C(15000,null,N)],
+  ["Ahorro neto anual",C(480000*.7*.25*(.9-.3*1.5),"B3*B30*B29*((1-B31)-B32*1.5)",N)],["Ahorro institucional anual",C(480000*.7*.25*(.9-.45)*.7,"B36*(1-B33)",N)],["Efecto institucional a 3 años",C(480000*.7*.25*.45*.7*3-15000,"B37*B6-B34",N)]];
+ const yrs=o.map(x=>x.y),rowsM=[["Costo institucional","I",-1],["Recuperación de indirectos","rec",1],["Aporte del fundador","U",1],["Personal cargado a proyectos","A",1],["Fondos irrestrictos nuevos","F",1],["Tipo de cambio","fx",1],["Cambio contractual","ct",1],["Tercerización regional","ot",1]];
+ const val=(x,k2)=>k2==="rec"?x.recBase+x.recUp:x[k2];
+ const mod=[["Resultado institucional por año (USD) · escenario activo del sitio"],["Concepto",...yrs],
+  ...rowsM.map(([n,k2,sg])=>[n,...o.map(x=>C(Math.round(sg*val(x,k2)),null,N))]),
+  ["Resultado institucional",...o.map((x,i)=>{const c=String.fromCharCode(66+i);return C(Math.round(x.result),`SUM(${c}3:${c}10)`,N)})],
+  ["Reserva al cierre",...o.map(x=>C(Math.round(x.res),null,N))],["Reserva en meses de costo institucional",...o.map(x=>C(+x.resM.toFixed(2),null,"0.0"))],[],
+  ["Brecha sin medidas",...o.map(x=>C(Math.round(x.noMeasures),null,N))],[],["Supuestos del escenario"],...LV.map(v=>[v.l,S[v.k],v.u])];
+ const ini=[["Uso del presupuesto de mejora (USD)"],["Iniciativa","Monto","T1","T2","T3","T4"],
+  ["Cierre homologado (DH+3, pre-cierre DH−3) y reportes",C(45000,null,N),10000,15000,12000,8000],["Tesorería regional: flujo de caja y política cambiaria",C(20000,null,N),8000,8000,2000,2000],["Finanzas de proyectos y automatización",C(25000,null,N),0,8000,10000,7000],["Contingencia",C(10000,null,N),0,0,5000,5000],
+  ["Total",C(100000,"SUM(B3:B6)",N),C(18000,"SUM(C3:C6)",N),C(31000,"SUM(D3:D6)",N),C(29000,"SUM(E3:E6)",N),C(22000,"SUM(F3:F6)",N)]];
+ const rep=[["Reporte ejecutivo mensual (plantilla)"],["Bloque","Indicador","Valor del mes","Meta","Estado"],
+  ["Liquidez","Meses de reserva irrestricta","",">= 3",""],["Liquidez","Caja proyectada 13 semanas, punto más bajo","",">= 1 mes de gasto",""],["Presupuesto","Ejecución vs. presupuesto acumulado","","95%-105%",""],["Presupuesto","Costos institucionales no cubiertos","","<= meta",""],
+  ["Cambiario","Posición abierta en moneda local","","según política",""],["Cambiario","Resultado cambiario vs. presupuesto","",">= 0",""],["Proyectos","Tasa indirecta recuperada","",C(p.rT/100,null,P),""],["Proyectos","Pipeline ponderado 12 meses","","cubrir la brecha",""],
+  ["Operación","Días hábiles de cierre (CR/PA/CO)","","<= 3 (pre-cierre DH-3)",""],["Riesgos","Cinco riesgos con dueño y acción","","",""]];
+ const ri=[["Riesgo","Probabilidad (1-5)","Impacto (1-5)","Puntaje","Causa","Medidas de mitigación","Dueño","Disparador","P residual","I residual","Puntaje residual"],...RISKS.map((r,i)=>{const m=RMIT[i];return[r[0],r[1],r[2],C(r[1]*r[2],`B${i+2}*C${i+2}`),m[0],m[1],m[2],m[3],m[4][0],m[4][1],C(m[4][0]*m[4][1],`I${i+2}*J${i+2}`)]})];
+ const bm=[["Benchmark de pares (Form 990, promedio FY2021–FY2024)"],["Organización","Foco","Gasto último año (USD)","Margen operativo","Inversión / gasto","Activo neto (meses)"],...PEERS.map(x=>[x[0],x[1],C(x[2],null,N),C(x[3]/100,null,"0.0%"),C(x[4]/100,null,"0.0%"),C(x[5],null,"0.0")]),["Mediana","",C(med(PEERS.map(x=>x[2])),`MEDIAN(C3:C${PEERS.length+2})`,N),C(med(PEERS.map(x=>x[3]))/100,`MEDIAN(D3:D${PEERS.length+2})`,"0.0%"),C(med(PEERS.map(x=>x[4]))/100,`MEDIAN(E3:E${PEERS.length+2})`,"0.0%"),C(med(PEERS.map(x=>x[5])),`MEDIAN(F3:F${PEERS.length+2})`,"0.0")],[],["Fuente: ProPublica Nonprofit Explorer"]];
+ return[{n:"Cambiario",w:[58,20,20,16,30],r:fx},{n:"Sensibilidad",w:[22,16,16,16],r:sens},{n:"Contratos",w:[44,16],r:con},{n:"Modelo 2026-2029",w:[44,14,14,14,14],r:mod},{n:"Iniciativas año 1",w:[50,12,10,10,10,10],r:ini},{n:"Reporte ejecutivo",w:[14,44,14,22,10],r:rep},{n:"Riesgos",w:[28,10,10,9,40,60,22,36,10,10,10],r:ri},{n:"Benchmark",w:[36,44,18,14,14,16],r:bm}];
+}
+async function exportXlsx(){
+ await load("https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js","xlsx");
+ const wb=XLSX.utils.book_new();
+ bookSpec().forEach(sh=>{const aoa=sh.r.map(r=>r.map(c=>c&&typeof c==="object"?(()=>{const o={t:"n",v:c.v};if(c.f)o.f=c.f;if(c.z)o.z=c.z;return o})():c));const ws=XLSX.utils.aoa_to_sheet(aoa);ws["!cols"]=sh.w.map(w=>({wch:w}));XLSX.utils.book_append_sheet(wb,ws,sh.n)});
+ XLSX.writeFile(wb,"Ecosistemas_Vivos_analisis_CFO.xlsx");
+}
+/* ---- deck spec (rendered to PowerPoint and to the in-page viewer) ---- */
+const SEA="1D6A88",CORAL="D4573B",INK="10232B",MUTE="5B6E76";
+function deckSpec(){
+ const {p}=window.CUR;
+ const liab=360000*1.3+30000,be=Math.round(300000/liab*100);
+ return[
+ {t:"El riesgo central: perder el aporte irrestricto del fundador sin información para decidir a tiempo",s:"1 · Diagnóstico y riesgos priorizados",b:[
+  {k:"table",x:.5,y:1.6,w:7.4,cw:[2.6,3.6,1.2],fs:13,rows:[["Riesgo","Por qué","Prioridad"],["Liquidez irrestricta","Se reduce el aporte que absorbía los desvíos","Alta"],["Información tardía","Cierres de 12 a 35 días; sin caja regional","Alta"],["Tipo de cambio","USD 2,01 M sin convertir y sin política","Alta"],["Contingencia laboral","Funciones permanentes como servicios","Alta"],["Capacidad del equipo","75 % del tiempo en transacciones","Media"]]},
+  {k:"text",x:8.4,y:1.6,w:4.5,h:.4,fs:15,bold:1,c:SEA,tx:"Información que pediría"},
+  {k:"bul",x:8.4,y:2.05,w:4.5,h:3.4,fs:13,items:["Calendario del recorte del fundador","Convenios: moneda, desembolsos y cláusulas cambiarias","Caja por moneda, país y restricción","Perfil de los 12 cargos y opinión legal por país"]},
+  {k:"text",x:.5,y:6.2,w:12.3,h:.6,fs:15,bold:1,c:CORAL,tx:"Mi prioridad: primero visibilidad y reglas; después, cerrar la brecha con ingresos y eficiencia."}]},
+ {t:"Sin política cambiaria, un dólar 10 % más débil cuesta USD 109 mil",s:"2 · Exposición cambiaria a 12 meses (dólar 10 % más fuerte o 10 % más débil que el tipo de cambio actual)",b:[
+  {k:"chart",x:.5,y:1.5,w:6.6,h:4.5,cats:["TC actual","Dólar se aprecia 10 %","Dólar se deprecia 10 %"],ser:[{n:"Costa Rica",v:[57273,147521,-53030],c:SEA},{n:"Colombia",v:[45714,128831,-55873],c:"C99A2E"},{n:"Total",v:[102987,276352,-108903],c:INK}]},
+  {k:"bul",x:7.4,y:1.6,w:5.5,h:3.6,fs:14,items:["Al tipo de cambio actual hay un margen favorable de USD 103 mil, no asegurado","Política: cobertura natural y conversiones escalonadas de 3 a 6 meses de gasto","Euros: convertir al recibir, salvo gasto en euros","Primero el convenio: la ganancia en fondos restringidos suele ser del proyecto"]},
+  {k:"text",x:7.4,y:5.4,w:5.5,h:.8,fs:12,c:MUTE,tx:"En Mercan administré fideicomisos con trazabilidad de cada aporte a su destino: el mismo criterio aplica a los fondos de donantes."}]},
+ {t:`No aprobaría el cambio contractual: el ahorro desaparece con ${be} % de probabilidad de que se declare relación de dependencia`,s:"3 · Modalidades contractuales (12 personas)",b:[
+  {k:"table",x:.5,y:1.6,w:5.6,cw:[3.8,1.8],fs:14,rows:[["Concepto","USD"],["Ahorro a 3 años sin reclamo","300.000"],["Costo si hay relación de dependencia",nf(liab)],["Punto de equilibrio",be+" %"]]},
+  {k:"bul",x:6.6,y:1.6,w:6.3,h:4.4,fs:14,items:["Funciones permanentes, con horario y supervisión: indicios de relación laboral","Solo la respaldaría cargo por cargo, con opinión legal, autonomía real y aceptación voluntaria","Alternativa preferida: proveedor regional en dólares para lo transaccional, reasignando a las 12 personas","Coordinación: Dirección fija el objetivo, RR. HH. y asesores legales validan, los responsables locales miden el impacto"]}]},
+ {t:"Tres iniciativas con USD 100 mil: ver, decidir con reglas y liberar capacidad",s:"4 · Modelo de gestión financiera, año 1",b:[
+  {k:"table",x:.5,y:1.6,w:7.6,cw:[2.1,4.4,1.1],fs:13,rows:[["Iniciativa","Qué","USD"],["Cierre homologado","Pre-cierre DH−3, cierre a más tardar DH+3; seguimiento mensual del presupuesto anual por país y proyecto","45.000"],["Tesorería regional","Caja a 13 semanas, política cambiaria, reserva mínima","20.000"],["Finanzas de proyectos","Costo total, meta de indirectos, automatización","25.000"],["Contingencia","","10.000"]]},
+  {k:"table",x:8.5,y:1.6,w:4.4,cw:[2.2,2.2],fs:13,rows:[["Regional","Local"],["Políticas y tesorería","Registro y pagos"],["Presupuesto y consolidación","Nómina e impuestos"],["Estándares para donantes","Soportes de gastos"]]},
+  {k:"text",x:.5,y:6.0,w:12.3,h:.7,fs:12,c:MUTE,tx:"En 3M lideré un equipo regional de más de 30 personas en cinco subregiones durante una reestructuración: centralizar políticas y dejar el cumplimiento en cada país."}]},
+ {t:"Riesgos priorizados y cómo los mitigo",s:"5 · Matriz de riesgos (probabilidad × impacto, escala 1 a 5)",b:[
+  {k:"table",x:.5,y:1.55,w:12.3,cw:[2.6,1,6.3,2.4],fs:12,rows:[["Riesgo","Puntaje","Medida principal","Dueño"],...RISKS.map((r,i)=>[r[0],r[1]*r[2],RMIT[i][1].split(";")[0],RMIT[i][2]]).sort((x,y)=>y[1]-x[1]).map(r=>[r[0],String(r[1]),r[2],r[3]])]}]},
+ {t:"Un reporte de una página y cuatro decisiones para la Dirección",s:"6 · Reporte ejecutivo mensual y próximos pasos",b:[
+  {k:"table",x:.5,y:1.55,w:7.4,cw:[2,3.4,2],fs:12,rows:[["Bloque","Indicador","Meta"],["Liquidez","Meses de reserva; caja a 13 semanas","≥ 3 meses"],["Presupuesto","Ejecución vs. presupuesto anual","95–105 %"],["Cambiario","Posición abierta y resultado","Según política"],["Proyectos","Indirectos recuperados","12 %"],["Operación","Días hábiles de cierre","≤ 3"],["Riesgos","Top 5 con dueño y acción","Mensual"]]},
+  {k:"text",x:8.3,y:1.55,w:4.6,h:.4,fs:14,bold:1,c:SEA,tx:"Lo que haría primero"},
+  {k:"bul",x:8.3,y:1.95,w:4.6,h:1.6,fs:12.5,items:["Caja a 13 semanas y política cambiaria en 60 días","Decisiones al Consejo en el día 90"]},
+  {k:"text",x:8.3,y:3.55,w:4.6,h:.4,fs:14,bold:1,c:CORAL,tx:"Lo que dejé fuera a propósito"},
+  {k:"bul",x:8.3,y:3.95,w:4.6,h:2.2,fs:12.5,items:["Cambio masivo de contratos","Derivados en el año 1","ERP único antes de ordenar procesos"]},
+  {k:"text",x:.5,y:6.25,w:12.3,h:.5,fs:13,bold:1,c:SEA,tx:"Decisiones: política cambiaria · reserva mínima de 3 meses · indirectos de 12 % · USD 100 mil para la función financiera"}]}
+ ];
+}
+async function exportPptx(){
+ await load("https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js","pptx");
+ const pp=new PptxGenJS();pp.layout="LAYOUT_WIDE";pp.title="Fundación Ecosistemas Vivos · Plan Estratégico de Sostenibilidad Financiera";
+ const tbl=rows=>rows.map((r,i)=>r.map(c=>({text:String(c),options:{bold:i===0,color:i===0?"FFFFFF":INK,fill:{color:i===0?SEA:(i%2?"F2F6F7":"FFFFFF")}}})));
+ deckSpec().forEach((d,i)=>{const sl=pp.addSlide();
+  sl.addShape(pp.ShapeType.rect,{x:0,y:0,w:13.33,h:.12,fill:{color:SEA}});sl.addText(`${i+1}/6`,{x:12.2,y:.25,w:.9,h:.3,fontSize:11,color:MUTE,align:"right"});
+  sl.addText(d.t,{x:.5,y:.25,w:11.6,h:.85,fontSize:20,bold:true,color:INK,fontFace:"Calibri",valign:"top"});sl.addText(d.s,{x:.5,y:1.08,w:12.3,h:.35,fontSize:12,color:MUTE});
+  sl.addText("Fundación Ecosistemas Vivos · caso ficticio · D. Peña Segovia",{x:.5,y:7.05,w:8,h:.3,fontSize:9,color:MUTE});
+  d.b.forEach(b=>{
+   if(b.k==="table")sl.addTable(tbl(b.rows),{x:b.x,y:b.y,w:b.w,colW:b.cw,fontSize:b.fs,border:{type:"solid",color:"D9E3E6",pt:.5}});
+   else if(b.k==="bul")sl.addText(b.items.map(t=>({text:t,options:{bullet:true,breakLine:true}})),{x:b.x,y:b.y,w:b.w,h:b.h,fontSize:b.fs,color:INK,valign:"top",paraSpaceAfter:4});
+   else if(b.k==="text")sl.addText(b.tx,{x:b.x,y:b.y,w:b.w,h:b.h,fontSize:b.fs,bold:!!b.bold,color:b.c||INK});
+   else if(b.k==="chart")sl.addChart(pp.ChartType.bar,b.ser.map(se=>({name:se.n,labels:b.cats,values:se.v})),{x:b.x,y:b.y,w:b.w,h:b.h,barGrouping:"clustered",chartColors:b.ser.map(se=>se.c),showLegend:true,legendPos:"b",valAxisLabelFormatCode:"#,##0",showValue:true,dataLabelFormatCode:"#,##0",dataLabelFontSize:9,catAxisLabelFontSize:11,valAxisLabelFontSize:10});
+  })});
+ await pp.writeFile({fileName:"Ecosistemas_Vivos_propuesta_CFO.pptx"});
+}
+/* ---- in-page viewers ---- */
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function slideChart(b){const W=b.w*72,H=b.h*72,L=46,R=6,T=8,B=40,vals=b.ser.flatMap(s=>s.v).concat(0);let lo=Math.min(...vals),hi=Math.max(...vals);const pd=(hi-lo)*.12;lo=lo<0?lo-pd:0;hi+=pd;
+ const y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo)),gw=(W-L-R)/b.cats.length,bw=gw*.75/b.ser.length;let s=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:100%">`;
+ const st=niceStep((hi-lo)/5);for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#d9e3e6"/><text x="${L-4}" y="${y(v)+3}" text-anchor="end" style="font-size:8px;fill:#5b6e76">${nf(v)}</text>`;
+ b.cats.forEach((c,i)=>{b.ser.forEach((se,j)=>{const v=se.v[i],x=L+i*gw+gw*.125+j*bw;s+=`<rect x="${x}" y="${Math.min(y(v),y(0))}" width="${bw-2}" height="${Math.max(1,Math.abs(y(v)-y(0)))}" fill="#${se.c}"/><text x="${x+bw/2}" y="${v>=0?y(v)-3:y(v)+9}" text-anchor="middle" style="font-size:6.5px;fill:#10232b">${nf(v)}</text>`});s+=`<text x="${L+i*gw+gw/2}" y="${H-B+12}" text-anchor="middle" style="font-size:9px;fill:#10232b">${esc(c)}</text>`});
+ s+=b.ser.map((se,j)=>`<rect x="${L+j*80}" y="${H-14}" width="8" height="8" fill="#${se.c}"/><text x="${L+j*80+11}" y="${H-7}" style="font-size:8px;fill:#10232b">${esc(se.n)}</text>`).join("");return s+"</svg>"}
+function renderDeck(){if(!window.CUR)return;const pos=(b)=>`left:${b.x/13.333*100}%;top:${b.y/7.5*100}%;width:${b.w/13.333*100}%;${b.h?`height:${b.h/7.5*100}%;`:""}`;
+ $("vPpt").innerHTML=deckSpec().map((d,i)=>`<div class="sl"><div class="sl-bar"></div><div class="sl-n">${i+1}/6</div><div class="sl-t">${esc(d.t)}</div><div class="sl-s">${esc(d.s)}</div>`+
+  d.b.map(b=>{const fs=`font-size:${b.fs*.1042}cqw;`;
+   if(b.k==="table")return`<div class="sl-b" style="${pos(b)}"><table style="${fs}"><colgroup>${b.cw.map(w=>`<col style="width:${w/b.w*100}%">`).join("")}</colgroup>${b.rows.map((r,ri)=>`<tr>${r.map(c=>ri?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join("")}</tr>`).join("")}</table></div>`;
+   if(b.k==="bul")return`<div class="sl-b" style="${pos(b)}${fs}"><ul>${b.items.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`;
+   if(b.k==="text")return`<div class="sl-b" style="${pos(b)}${fs}color:#${b.c||INK};font-weight:${b.bold?700:400}">${esc(b.tx)}</div>`;
+   if(b.k==="chart")return`<div class="sl-b" style="${pos(b)}">${slideChart(b)}</div>`}).join("")+`<div class="sl-f">Fundación Ecosistemas Vivos · caso ficticio · D. Peña Segovia</div></div>`).join("")}
+let xlsSheet=0,xlsF=false;
+function renderBook(){if(!window.CUR)return;const bk=bookSpec(),sh=bk[xlsSheet];
+ const fmt=c=>{if(c==null||c==="")return"";if(typeof c!=="object")return typeof c==="number"?nf(c,c%1?2:0):esc(c);if(xlsF&&c.f)return`<code>=${esc(c.f)}</code>`;return (c.z==="0%"||c.z==="0.0%")?nf(c.v*100,1)+" %":c.z==="0.0"?nf(c.v,1):nf(c.v,Math.abs(c.v)<10&&c.v%1?2:0)};
+ const nc=Math.max(...sh.r.map(r=>r.length),1),col=i=>String.fromCharCode(65+i);
+ $("vXlsTabs").innerHTML=bk.map((s,i)=>`<button data-i="${i}" class="${i===xlsSheet?"on":""}">${esc(s.n)}</button>`).join("");
+ $("vXlsGrid").innerHTML=`<table class="xl"><thead><tr><th></th>${Array.from({length:nc},(_,i)=>`<th>${col(i)}</th>`).join("")}</tr></thead><tbody>${sh.r.map((r,ri)=>`<tr><th>${ri+1}</th>${Array.from({length:nc},(_,i)=>{const c=r[i];const isF=c&&typeof c==="object"&&c.f;const num=c!=null&&(typeof c==="number"||typeof c==="object");return`<td class="${num?"n":""} ${isF?"f":""}" title="${isF?"="+esc(c.f):""}">${fmt(c)}</td>`}).join("")}</tr>`).join("")}</tbody></table>`}
+function renderViewers(){renderDeck();renderBook()}
+async function exportPdf(){document.body.classList.add("pdf");const prev=document.documentElement.style.colorScheme;document.documentElement.style.colorScheme="light";renderViewers();msg("En el diálogo, elige “Guardar como PDF”.");
+ await new Promise(r=>setTimeout(r,150));window.print();setTimeout(()=>{document.body.classList.remove("pdf");document.documentElement.style.colorScheme=prev},600)}
+async function run(btn,fn){btn.disabled=true;msg("Preparando…");try{await fn();msg("Descargado.")}catch(e){msg("No se pudo generar el archivo: "+e.message)}btn.disabled=false}
+$("bXls").addEventListener("click",e=>run(e.target,exportXlsx));
+$("bPpt").addEventListener("click",e=>run(e.target,exportPptx));
+$("bPdf").addEventListener("click",()=>exportPdf());
+$("bA3").addEventListener("click",()=>{location.hash="#a3";document.body.classList.add("pa3");setTimeout(()=>{window.print();setTimeout(()=>document.body.classList.remove("pa3"),500)},150)});
+$("vSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll("#vSeg button").forEach(x=>x.classList.toggle("on",x===b));$("vPptWrap").hidden=b.dataset.v!=="ppt";$("vXlsWrap").hidden=b.dataset.v!=="xls"});
+$("vXlsTabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;xlsSheet=+b.dataset.i;renderBook()});
+$("vXlsF").addEventListener("change",e=>{xlsF=e.target.checked;renderBook()});
+
+
+
+
+/* ---------- mercado cambiario ---------- */
+const FXS={hist:null,at:0,loading:null};
+const fxUrl=(tag)=>[`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@${tag}/v1/currencies/usd.min.json`,`https://${tag}.currency-api.pages.dev/v1/currencies/usd.min.json`];
+async function fxGet(tag){for(const u of fxUrl(tag)){try{const r=await fetch(u,{cache:"no-store"});if(r.ok){const d=await r.json();return{date:d.date,crc:d.usd.crc,cop:d.usd.cop,eurusd:1/d.usd.eur}}}catch(e){}}return null}
+const isoD=d=>d.toISOString().slice(0,10);
+async function fxLoad(force){
+ if(FXS.loading)return FXS.loading;
+ if(!force&&FXS.hist&&Date.now()-FXS.at<30*60*1000){fxRender();return}
+ $("fxStatus").textContent="Consultando tasas…";
+ FXS.loading=(async()=>{
+  const now=new Date(),tags=[];for(let w=13;w>=1;w--){const d=new Date(now);d.setUTCDate(d.getUTCDate()-7*w);tags.push(isoD(d))}
+  const res=await Promise.all([...tags.map(fxGet),fxGet("latest")]);
+  const pts=res.filter(Boolean);const seen={};FXS.hist=pts.filter(p=>!seen[p.date]&&(seen[p.date]=1)).sort((a,b)=>a.date<b.date?-1:1);
+  FXS.at=Date.now();FXS.loading=null;
+  if(!FXS.hist.length){$("fxStatus").textContent="No se pudieron obtener tasas en este momento. Intenta de nuevo más tarde.";return}
+  fxRender();
+ })();return FXS.loading;
+}
+function fxLine(vals,dates,ref,fmt,color){const W=360,H=170,L=46,R=8,T=12,B=22;const all=vals.concat(ref!=null?[ref]:[]),lo=Math.min(...all),hi=Math.max(...all),pd=(hi-lo)*.12||hi*.01;const y0=lo-pd,y1=hi+pd;
+ const x=i=>L+(W-L-R)*i/Math.max(1,vals.length-1),y=v=>T+(H-T-B)*(1-(v-y0)/(y1-y0));
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Serie de 90 días">`;
+ [y0+(y1-y0)*.15,(y0+y1)/2,y1-(y1-y0)*.15].forEach(v=>s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="3 4"/><text x="${L-5}" y="${y(v)+4}" text-anchor="end" style="font-size:10.5px">${fmt(v)}</text>`);
+ if(ref!=null)s+=`<line x1="${L}" x2="${W-R}" y1="${y(ref)}" y2="${y(ref)}" stroke="var(--coral)" stroke-dasharray="6 4"/><text x="${W-R}" y="${y(ref)-4}" text-anchor="end" style="fill:var(--coral);font-size:10.5px">presupuesto</text>`;
+ s+=`<polyline points="${vals.map((v,i)=>`${x(i)},${y(v)}`).join(" ")}" fill="none" stroke="${color}" stroke-width="2.2"/><circle cx="${x(vals.length-1)}" cy="${y(vals[vals.length-1])}" r="3.5" fill="${color}"/>`;
+ s+=`<text x="${L}" y="${H-6}" style="font-size:10.5px">${dates[0]}</text><text x="${W-R}" y="${H-6}" text-anchor="end" style="font-size:10.5px">${dates[dates.length-1]}</text>`;
+ return s+"</svg>"}
+function fxRender(){
+ const h=FXS.hist;if(!h||!h.length)return;
+ const last=h[h.length-1],first=h[0],d30=h[Math.max(0,h.length-5)];
+ const refCRC=+$("refCRC").value||520,refCOP=+$("refCOP").value||4000,thr=(+$("refThr").value||5)/100;
+ const pct=(a,b)=>a/b-1,sg=v=>(v>=0?"+":"−")+nf(Math.abs(v)*100,1)+" %";
+ // for USD/local, a higher number = stronger dollar (favorable); for EUR/USD higher = stronger euro (favorable to EUR income)
+ const pairs=[
+  {k:"crc",n:"USD / CRC",v:last.crc,ref:refCRC,r30:d30.crc,f:x=>nf(x,1),c:"var(--sea)",fav:1},
+  {k:"cop",n:"USD / COP",v:last.cop,ref:refCOP,r30:d30.cop,f:x=>nf(x,0),c:"#c99a2e",fav:1},
+  {k:"eurusd",n:"EUR / USD",v:last.eurusd,ref:first.eurusd,r30:d30.eurusd,f:x=>nf(x,4),c:"var(--ink)",fav:1,refLab:"hace 90 días"}];
+ $("fxCards").innerHTML=pairs.map(p=>{const vb=pct(p.v,p.ref),v3=pct(p.v,p.r30),bad=vb*p.fav<-thr||v3*p.fav<-thr;const cl=bad?"bad":(vb*p.fav<0?"warn":"ok");
+  return`<div class="kpi"><b class="${cl}">${p.f(p.v)}</b><span>${p.n} · ${last.date}</span><span>Vs. ${p.refLab||"presupuesto"}: <b class="${vb*p.fav<0?"bad":"ok"}" style="display:inline;font-size:13px">${sg(vb)}</b> · 30 días: ${sg(v3)}</span></div>`}).join("")+
+  `<div class="kpi"><b>${h.length}</b><span>Observaciones en 90 días</span><span>Actualizado ${new Date(FXS.at).toLocaleTimeString("es",{hour:"2-digit",minute:"2-digit"})}</span></div>`;
+ const al=[];
+ pairs.forEach(p=>{const vb=pct(p.v,p.ref),v3=pct(p.v,p.r30);
+  if(p.k!=="eurusd"&&vb<-thr)al.push(`<li><span class="pill p1">Alerta</span> ${p.n}: el dólar está ${nf(Math.abs(vb)*100,1)} % por debajo del tipo presupuestado. Revisar el tipo presupuestario (política, 7.3) e informar a la Dirección en 48 horas (13).</li>`);
+  else if(p.k!=="eurusd"&&vb<0)al.push(`<li><span class="pill p2">Atención</span> ${p.n}: el dólar está ${nf(Math.abs(vb)*100,1)} % por debajo del presupuesto, dentro del umbral. Mantener conversiones escalonadas.</li>`);
+  else if(p.k!=="eurusd")al.push(`<li><span class="pill p4">En rango</span> ${p.n}: el dólar está ${nf(vb*100,1)} % por encima del presupuesto. Ganancia no realizada: en fondos restringidos suele pertenecer al proyecto.</li>`);
+  if(Math.abs(v3)>thr)al.push(`<li><span class="pill p1">Alerta</span> ${p.n}: movimiento de ${sg(v3)} en 30 días, por encima del umbral de ${nf(thr*100,1)} %.</li>`);
+  if(p.k==="eurusd"&&vb<-thr)al.push(`<li><span class="pill p1">Alerta</span> EUR/USD: el euro cayó ${nf(Math.abs(vb)*100,1)} % en 90 días. Revisar convenios en euros y convertir desembolsos al recibirlos (8.2).</li>`);
+  else if(p.k==="eurusd")al.push(`<li><span class="pill ${vb<0?"p2":"p4"}">${vb<0?"Atención":"En rango"}</span> EUR/USD: ${sg(vb)} en 90 días.</li>`)});
+ $("fxAlerts").innerHTML=al.join("");
+ $("fxCharts").innerHTML=pairs.map(p=>`<div class="card"><h3>${p.n}</h3>${fxLine(h.map(x=>x[p.k]),h.map(x=>x.date),p.k==="eurusd"?null:p.ref,p.f,p.c)}</div>`).join("");
+ const remCR=780e6*.7,remCO=4.8e9*.8,bCR=remCR/refCRC,mCR=remCR/last.crc,bCO=remCO/refCOP,mCO=remCO/last.cop;
+ $("fxImpact").innerHTML=`<thead><tr><th>País</th><th class="n">A tasa presupuestada</th><th class="n">A tasa de mercado</th><th class="n">Efecto</th></tr></thead><tbody>
+  <tr><td>Costa Rica</td><td class="n">${nf(bCR)}</td><td class="n">${nf(mCR)}</td><td class="n ${bCR-mCR>=0?"ok":"bad"}">${KS(bCR-mCR).replace(/^/,"")} mil</td></tr>
+  <tr><td>Colombia</td><td class="n">${nf(bCO)}</td><td class="n">${nf(mCO)}</td><td class="n ${bCO-mCO>=0?"ok":"bad"}">${KS(bCO-mCO)} mil</td></tr>
+  <tr class="k"><td>Total USD</td><td class="n">${nf(bCR+bCO)}</td><td class="n">${nf(mCR+mCO)}</td><td class="n ${bCR+bCO-mCR-mCO>=0?"ok":"bad"}">${KS(bCR+bCO-mCR-mCO)} mil</td></tr></tbody>`;
+ $("fxStatus").textContent=`Tasas del ${last.date}. Próxima actualización automática en 30 minutos.`;
+}
+$("fxRefresh").addEventListener("click",()=>fxLoad(true));
+["refCRC","refCOP","refThr"].forEach(i=>$(i).addEventListener("input",fxRender));
+setInterval(()=>{if($("mercado").classList.contains("on"))fxLoad(true)},30*60*1000);
+
+
+function pt(){
+ const r=+$("ptr").value/100,a=+$("pta").value/100,nn=+$("ptn").value/100,ot=+$("pto").value/100,pp=+$("ptp").value/100,n=+$("ln").value||3;
+ $("o_ptr").textContent=nf(r*100)+" %";$("o_pta").textContent=nf(a*100)+" %";$("o_ptn").textContent=nf(nn*100)+" %";$("o_pto").textContent=nf(ot*100)+" %";$("o_ptp").textContent=nf(pp*100)+" %";
+ const base=480000,aff=base*a,hoursCut=aff*r,gross=hoursCut*(1-nn),otc=hoursCut*ot*1.5,net=Math.max(0,gross-otc),inst=net*(1-pp),fte=12*a*r*(1-ot),tr=15000,three=inst*n-tr;
+ $("ptK").innerHTML=[["USD "+K(net)+" mil","Ahorro neto anual",net>0?"ok":"bad"],["USD "+K(inst)+" mil","De eso, costo institucional",inst>0?"ok":"bad"],["−"+nf(fte,1)+" FTE","Capacidad que se pierde",fte>1.5?"bad":"warn"],["USD "+KS(three)+" mil","Efecto institucional a "+n+" años",three>=0?"ok":"bad"]].map(([b,t,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${t}</span></div>`).join("");
+ $("ptTbl").innerHTML=`<thead><tr><th>Paso</th><th class="n">USD</th><th>Cómo se calcula</th></tr></thead><tbody>
+  <tr><td>Costo laboral de los 12</td><td class="n">${nf(base)}</td><td>Dato del caso</td></tr>
+  <tr><td>Costo de quienes aceptan</td><td class="n">${nf(aff)}</td><td>${nf(a*100)} % del grupo</td></tr>
+  <tr><td>Horas que se reducen</td><td class="n">${nf(hoursCut)}</td><td>${nf(r*100)} % de jornada</td></tr>
+  <tr><td>Menos costo que no baja</td><td class="n">−${nf(hoursCut*nn)}</td><td>${nf(nn*100)} % no proporcional</td></tr>
+  <tr><td>Menos horas extra</td><td class="n">−${nf(otc)}</td><td>${nf(ot*100)} % de las horas a 1,5×</td></tr>
+  <tr class="k"><td>Ahorro neto anual</td><td class="n">${nf(net)}</td><td></td></tr>
+  <tr><td>Parte que es costo institucional</td><td class="n">${nf(inst)}</td><td>Excluye ${nf(pp*100)} % cargado a proyectos</td></tr>
+  <tr><td>Transición (asesoría legal, adendas)</td><td class="n">−${nf(tr)}</td><td>Supuesto</td></tr>
+  <tr class="k"><td>Efecto institucional a ${n} años</td><td class="n ${three>=0?"ok":"bad"}">${three<0?"−":""}${nf(Math.abs(three))}</td><td></td></tr></tbody>`;
+ const p=+$("lp").value/100,m=+$("lm").value/100,l=+$("ll").value*1000,g2=120000*n-60000,ev=g2-p*(120000*n*(1+m)+l);
+ const fee=S.fee*1000,carg=480000*S.ch/100,os=(carg-fee)*n-40000;
+ const R=[["Mantener contratos actuales",0,"Ninguno","Sin cambio","Sin cambio","No resuelve la brecha"],
+  ["Servicios profesionales (propuesta)",ev,"Alto: relación de dependencia","Igual o menor","Igual","No recomendada"],
+  ["Jornada parcial voluntaria",three,"Bajo si es voluntaria; alto si se impone","−"+nf(fte,1)+" FTE","Sin cambio","Complemento, por cargo"],
+  ["Tercerización regional desde Panamá",os,"Bajo: siguen contratados","Mayor: personal reasignado","Costo en dólares","Preferida"],
+  ["Tercerización + jornada parcial voluntaria",os+Math.max(0,three)*.5,"Bajo","Equilibrada","Parte en dólares","Opción combinada"]];
+ $("altTbl").innerHTML=`<thead><tr><th>Alternativa</th><th class="n">Efecto a ${n} años (USD)</th><th>Riesgo laboral</th><th>Capacidad</th><th>Tipo de cambio</th><th>Valoración</th></tr></thead><tbody>${R.map(r=>`<tr><td><b>${r[0]}</b></td><td class="n ${r[1]>0?"ok":r[1]<0?"bad":""}">${r[1]?(r[1]<0?"−":"+")+nf(Math.abs(Math.round(r[1]))):"0"}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join("")}</tbody>`+
+  `<caption style="caption-side:bottom;text-align:left;font-size:12.5px;color:var(--mute);padding-top:6px">Efectos con los supuestos de esta pestaña y de Escenarios. En la opción combinada, la jornada parcial se aplica solo a la mitad de los cargos elegibles para no duplicar el ahorro de la tercerización.</caption>`;
+}
+["ptr","pta","ptn","pto","ptp","lp","lm","ll","ln"].forEach(i=>$(i).addEventListener("input",pt));
+
+
+/* ---------- procesos y tesorería ---------- */
+const CAL=[["Finanzas local",["Provisiones y cortes de convenios","Conciliaciones bancarias","Registro de facturas","Cierre de pagos","Ajustes y conciliación final","Envío al regional",""]],
+ ["Contralor regional",["Checklist de pre-cierre","Revisión de intercompañía","","","Revisión de saldos","Consolidación","Estados y notas"]],
+ ["Tesorería",["Saldos y posición cambiaria","","Conversiones del mes","Corte de bancos","Diferencias cambiarias","",""]],
+ ["FP&A",["Proyección de cierre","","","","Ejecución vs. presupuesto","Análisis de desvíos","Reporte ejecutivo"]],
+ ["CFO",["","","","","","Revisión","Aprobación y envío a Dirección"]]];
+function cal(){const hd=["","DH−3","DH−2","DH−1","DH0 · fin de mes","DH+1","DH+2","DH+3"];let h=hd.map((x,i)=>`<div class="hd ${i===4?"m":""}">${x}</div>`).join("");
+ CAL.forEach(([r,a])=>{h+=`<div class="rl">${r}</div>`+a.map(t=>`<div>${t?`<span class="t">${t}</span>`:""}</div>`).join("")});$("cal").innerHTML=h}
+function ts(){const I=+$("tsI").value*1000,R=+$("tsR").value/100,Y=+$("tsY").value/100,V=+$("tsV").value*1000,Sp=+$("tsS").value/10000;
+ $("o_tsI").textContent="USD "+nf(I/1000)+" mil";$("o_tsR").textContent=nf(R*100)+" %";$("o_tsY").textContent=nf(Y*100,2)+" %";$("o_tsV").textContent="USD "+nf(V/1e6,1)+" M";$("o_tsS").textContent=nf(Sp*10000)+" pb";
+ const a=I*R*Y,b=V*Sp;$("tsK").innerHTML=[["USD "+nf(a/1000,1)+" mil","Rendimiento de saldos liberados"],["USD "+nf(b/1000,1)+" mil","Ahorro en diferencial cambiario"],["USD "+nf((a+b)/1000,1)+" mil","Beneficio anual estimado"]].map(([x,t])=>`<div class="kpi"><b class="ok">${x}</b><span>${t}</span></div>`).join("")}
+["tsI","tsR","tsY","tsV","tsS"].forEach(i=>$(i).addEventListener("input",ts));
+
+
+/* ---------- roles y FTE ---------- */
+// [rol, país, FTE hoy, %trans, %control, %análisis, rol futuro, FTE futuro, %trans, %control, %análisis, acción, fuente FTE]
+const ROLES=[
+ ["Contador general","CR",1,.55,.35,.10,"Contador país","1",.50,.38,.12,"Se mantiene; dueño del cierre local DH+3","s"],
+ ["Contador general","PA",1,.65,.30,.05,"Contador país","1",.50,.38,.12,"Se mantiene; formaliza flujo de caja local","s"],
+ ["Contador general","CO",1,.70,.25,.05,"Contador país","1",.50,.38,.12,"Se mantiene; prioridad bajar cierre de 35 días","s"],
+ ["Auxiliar contable y pagos","CR",1.5,.95,.05,0,"Analista de convenios","1",.45,.45,.10,"0,5 FTE al proveedor; reasignación a control de convenios","s"],
+ ["Auxiliar contable y pagos","PA",1,.95,.05,0,"Analista de convenios","0,5",.45,.45,.10,"Pagos al proveedor; reasignación parcial","s"],
+ ["Auxiliar contable y pagos","CO",1,.95,.05,0,"Analista de convenios","0,5",.45,.45,.10,"Pagos al proveedor; reasignación parcial","s"],
+ ["Asistente de nómina","CR / PA / CO",1.5,.90,.10,0,"Soporte de RR. HH. y cargos a proyectos","0,5",.60,.30,.10,"Cálculo de nómina al proveedor","s"],
+ ["Analista de proyectos","CR / CO",1,.50,.30,.20,"Analista de FP&A regional","2",.30,.20,.50,"Se amplía con personal reasignado","s"],
+ ["Tesorería (tarea compartida)","PA",.5,.80,.20,0,"Tesorero regional","1",.45,.25,.30,"Rol nuevo; promoción interna sugerida","s"],
+ ["Contralor regional","Regional",0,0,0,0,"Contralor regional","1",.25,.55,.20,"Rol nuevo; cierre y consolidación","s"],
+ ["Director o CFO","Regional",.5,.20,.30,.50,"CFO","1",.05,.25,.70,"Rol estratégico ante Dirección y Consejo","s"]];
+const fnum=x=>+String(x).replace(",",".");
+function fte(){
+ const cur=ROLES.reduce((a,r)=>a+r[2],0),fut=ROLES.reduce((a,r)=>a+fnum(r[7]),0);
+ const mix=(i0)=>{let t=0,c=0,an=0,f=0;ROLES.forEach(r=>{const n=i0?fnum(r[7]):r[2],o=i0?8:3;t+=n*r[o];c+=n*r[o+1];an+=n*r[o+2];f+=n});return[t/f,c/f,an/f,f]};
+ const m0=mix(0),m1=mix(1),avg=480000/12;
+ $("fteK").innerHTML=[[nf(cur,1)+" FTE","Equipo financiero hoy",'<span class="tag s">Supuesto</span>'],[nf(m0[0]*100)+" %","Tiempo transaccional hoy, calibrado al 75 % del caso",'<span class="tag d">Dato del caso: 75 %</span>'],[nf(fut,1)+" FTE","Equipo con el modelo propuesto, sin contar al proveedor",'<span class="tag s">Supuesto</span>'],[nf(m1[0]*100)+" %","Tiempo transaccional objetivo",'<span class="tag s">Supuesto</span>'],["USD "+nf(avg/1000)+" mil","Costo anual promedio por persona (480 mil ÷ 12)",'<span class="tag v">Derivado</span>']].map(([b,t,g])=>`<div class="kpi"><b>${b}</b><span>${t}</span><span style="margin-top:4px">${g}</span></div>`).join("");
+ const pc=x=>nf(x*100)+" %";
+ $("fteTbl").innerHTML=`<thead><tr><th>Rol actual</th><th>País</th><th class="n">FTE hoy</th><th class="n">Transacc.</th><th class="n">Control</th><th class="n">Análisis</th><th>Rol futuro</th><th class="n">FTE futuro</th><th class="n">Análisis futuro</th><th>Acción</th><th>Fuente</th></tr></thead><tbody>${ROLES.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="n">${nf(r[2],1)}</td><td class="n">${pc(r[3])}</td><td class="n">${pc(r[4])}</td><td class="n">${pc(r[5])}</td><td>${r[6]}</td><td class="n">${r[7]}</td><td class="n">${pc(r[10])}</td><td>${r[11]}</td><td><span class="tag s">Supuesto</span></td></tr>`).join("")}
+ <tr class="k"><td>Total equipo financiero</td><td></td><td class="n">${nf(cur,1)}</td><td class="n">${pc(m0[0])}</td><td class="n">${pc(m0[1])}</td><td class="n">${pc(m0[2])}</td><td></td><td class="n">${nf(fut,1)}</td><td class="n">${pc(m1[2])}</td><td>Transaccional de ${pc(m0[0])} a ${pc(m1[0])}; el resto lo absorben el proveedor y la automatización</td><td><span class="tag v">Derivado</span></td></tr></tbody>
+ <caption style="caption-side:bottom;text-align:left;font-size:12.5px;color:var(--mute);padding-top:6px">La mezcla actual se calibró para que el promedio ponderado sea cercano al 75 % transaccional del caso. Los cargos, FTE y porcentajes por rol son supuestos ilustrativos.</caption>`;
+ const W=520,H=190,L=130,R=10;const bar=(y,m,lab)=>{let x=L,s=`<text x="${L-8}" y="${y+22}" text-anchor="end" style="fill:var(--ink);font-weight:600">${lab}</text>`;[["var(--coral)",m[0]],["var(--sand)",m[1]],["var(--sea)",m[2]]].forEach(([c,v])=>{const w=(W-L-R)*v;s+=`<rect x="${x}" y="${y}" width="${w}" height="34" fill="${c}"/>${w>36?`<text x="${x+w/2}" y="${y+22}" text-anchor="middle" style="fill:#fff;font-weight:700">${nf(v*100)} %</text>`:""}`;x+=w});return s};
+ $("fteChart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Composición del tiempo del equipo financiero">${bar(20,m0,"Hoy")}${bar(90,m1,"Modelo propuesto")}<text x="${L}" y="${H-12}">FTE: ${nf(m0[3],1)} hoy · ${nf(m1[3],1)} con el modelo (más el proveedor)</text></svg>`;
+}
+
+
+function osChart(){const P=[["Inicio",0],["Día 60",0],["Día 120",0],["Día 180",20],["Mes 9",50],["Mes 12",80],["Año 2",85]],W=1000,H=260,L=50,R=36,T=16,B=30;
+ const x=i=>L+(W-L-R)*i/(P.length-1),y=v=>T+(H-T-B)*(1-v/100);const ph=[["Fase 0",0,1],["Fase 1",1,2],["Fase 2",2,3],["Fase 3",3,5],["Fase 4",5,6]],cols=["var(--sea2)","light-dark(#fdf3dc,#33290f)","light-dark(#e3f4ea,#173326)","light-dark(#fbe7e3,#3a1d18)","var(--sea2)"];
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Alcance tercerizado por período">`;
+ ph.forEach(([n,a,b],i)=>s+=`<rect x="${x(a)}" y="${T}" width="${x(b)-x(a)}" height="${H-T-B}" fill="${cols[i]}" opacity=".8"/><text x="${(x(a)+x(b))/2}" y="${T+14}" text-anchor="middle" style="font-weight:600">${n}</text>`);
+ [0,50,100].forEach(v=>s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="3 4"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v} %</text>`);
+ s+=`<polyline points="${P.map((p,i)=>`${x(i)},${y(p[1])}`).join(" ")}" fill="none" stroke="var(--coral)" stroke-width="2.5"/>`;
+ P.forEach((p,i)=>s+=`<circle cx="${x(i)}" cy="${y(p[1])}" r="4" fill="var(--coral)"/><text x="${x(i)}" y="${y(p[1])-8}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${p[1]} %</text><text x="${x(i)}" y="${H-10}" text-anchor="middle">${p[0]}</text>`);
+ $("osChart").innerHTML=s+"</svg>"}
+
+/* ---------- benchmark ---------- */
+const PEERS=[["WildAid","Pesca ilegal y áreas marinas; Galápagos",12392073,-18.9,1.2,6.1,"203644441"],["Island Conservation","Restauración de islas",12161756,0.5,1.3,9.7,"911839907"],["The Coral Reef Alliance","Arrecifes de coral; Arrecife Mesoamericano",4782975,6.5,0.8,9.7,"943211245"],["Galapagos Conservancy","Conservación de Galápagos",4126698,22.7,5.0,33.1,"133281486"],["Mission Blue (Sylvia Earle Alliance)","Áreas marinas protegidas",3371591,4.8,0.3,10.3,"261892969"],["Seacology","Islas y ecosistemas costeros",3140957,16.5,6.3,46.7,"870495235"],["Turtle Island Restoration Network","Tortugas marinas y tiburones; Isla del Coco",1530769,8.1,0.7,33.2,"911818080"],["MigraMar","Especies migratorias del Pacífico Tropical Oriental",839834,54.5,1.0,28.2,"822737816"],["Paso Pacífico","Costa pacífica de Nicaragua; tortugas marinas",558886,4.3,0.5,7.7,"203396421"]];
+const med=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+function hbars(el,rows,fmt,refv,reflab){const W=560,rh=26,L=210,R=60,H=rows.length*rh+24;const vals=rows.map(r=>r[1]).concat(0,refv??0);const lo=Math.min(...vals),hi=Math.max(...vals);const x=v=>L+(W-L-R)*(v-lo)/(hi-lo||1);
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comparación con pares"><line x1="${x(0)}" x2="${x(0)}" y1="0" y2="${H-18}" stroke="var(--line)"/>`;
+ rows.forEach((r,i)=>{const y=i*rh+4,me=r[2];s+=`<text x="${L-6}" y="${y+14}" text-anchor="end" style="fill:${me?"var(--ink)":"var(--mute)"};font-weight:${me?700:400}">${r[0].length>30?r[0].slice(0,29)+"…":r[0]}</text><rect x="${Math.min(x(0),x(r[1]))}" y="${y+3}" width="${Math.max(1,Math.abs(x(r[1])-x(0)))}" height="${rh-10}" rx="3" fill="${me?"var(--coral)":"var(--sea)"}" opacity="${me?1:.8}"/><text x="${r[1]>=0?x(r[1])+4:x(0)+4}" y="${y+14}" text-anchor="start" style="fill:${r[1]<0?"var(--bad)":"var(--ink)"}">${fmt(r[1])}</text>`});
+ if(refv!=null)s+=`<line x1="${x(refv)}" x2="${x(refv)}" y1="0" y2="${H-18}" stroke="var(--coral)" stroke-dasharray="4 4"/><text x="${x(refv)}" y="${H-4}" text-anchor="middle" style="fill:var(--coral)">${reflab}</text>`;
+ el.innerHTML=s+"</svg>"}
+function bench(){if(!window.CUR)return;const last=window.CUR.o[3],tot=last.D+last.I,eMg=last.result/tot*100,eRes=last.res/(tot/12);
+ const mM=med(PEERS.map(p=>p[3])),mI=med(PEERS.map(p=>p[4])),mR=med(PEERS.map(p=>p[5]));
+ $("bmK").innerHTML=[[nf(mM,1)+" %","Mediana del margen operativo de los pares",""],[nf(mI,1)+" %","Mediana de ingresos de inversión sobre gasto",""],[nf(mR,1)+" meses","Mediana del activo neto en meses de gasto",""],[nf(eMg,1)+" %","Ecosistemas Vivos 2029, resultado institucional sobre gasto (plan)",eMg>=0?"ok":"bad"]].map(([b,t,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${t}</span></div>`).join("");
+ $("bmTbl").innerHTML=`<thead><tr><th>Organización</th><th>Foco</th><th class="n">Gasto último año (USD)</th><th class="n">Margen operativo</th><th class="n">Inversión / gasto</th><th class="n">Activo neto (meses)</th></tr></thead><tbody>${PEERS.map(p=>`<tr><td><a href="https://projects.propublica.org/nonprofits/organizations/${p[6]}" target="_blank" rel="noopener">${p[0]}</a></td><td>${p[1]}</td><td class="n">${nf(p[2])}</td><td class="n ${p[3]<0?"bad":""}">${nf(p[3],1)} %</td><td class="n">${nf(p[4],1)} %</td><td class="n">${nf(p[5],1)}</td></tr>`).join("")}
+ <tr class="k"><td>Mediana de los pares</td><td></td><td class="n">${nf(med(PEERS.map(p=>p[2])))}</td><td class="n">${nf(mM,1)} %</td><td class="n">${nf(mI,1)} %</td><td class="n">${nf(mR,1)}</td></tr>
+ <tr class="k" style="background:var(--sea2)"><td>Fundación Ecosistemas Vivos · 2029 con el plan</td><td>Conservación marina; CR, PA y CO</td><td class="n">${nf(Math.round(tot))}</td><td class="n ${eMg<0?"bad":"ok"}">${nf(eMg,1)} %</td><td class="n">—</td><td class="n">${nf(eRes,1)}*</td></tr></tbody>`;
+ const r1=PEERS.map(p=>[p[0],p[3],0]).concat([["Ecosistemas Vivos 2029 (plan)",eMg,1]]).sort((a,b)=>b[1]-a[1]);
+ hbars($("bmC1"),r1,v=>nf(v,1)+" %",mM,"mediana");
+ const r2=PEERS.map(p=>[p[0],p[5],0]).concat([["Ecosistemas Vivos 2029 (reserva)",eRes,1]]).sort((a,b)=>b[1]-a[1]);
+ hbars($("bmC2"),r2,v=>nf(v,1),mR,"mediana");
+}
+
+/* ---------- riesgo laboral ---------- */
+function lab(){
+ const p=+$("lp").value/100,m=+$("lm").value/100,l=+$("ll").value*1000,n=+$("ln").value,save=120000,tr=60000;
+ $("o_lp").textContent=nf(p*100)+" %";$("o_lm").textContent=nf(m*100)+" %";$("o_ll").textContent="USD "+nf(l/1000)+" mil";$("o_ln").textContent=n+(n>1?" años":" año");
+ const gross=save*n-tr,liab=save*n*(1+m)+l,exp=gross-p*liab,be=gross/liab;
+ $("lbK").innerHTML=[["USD "+K(gross)+" mil","Beneficio a "+n+" años si no hay reclamo","ok"],["−USD "+K(liab)+" mil","Costo si se recaracteriza como relación laboral","bad"],["USD "+KS(exp)+" mil","Beneficio esperado con "+nf(p*100)+" % de probabilidad",exp>=0?"ok":"bad"],[nf(be*100)+" %","Probabilidad que anula el ahorro",be<.5?"bad":"warn"]].map(([b,t,c])=>`<div class="kpi"><b class="${c}">${b}</b><span>${t}</span></div>`).join("");
+ $("lbTbl").innerHTML=`<thead><tr><th>Paso</th><th class="n">USD</th><th>Cómo se calcula</th></tr></thead><tbody>
+  <tr><td>Ahorro anual</td><td class="n">${nf(save)}</td><td>480.000 − 360.000</td></tr>
+  <tr><td>Ahorro en el horizonte</td><td class="n">${nf(save*n)}</td><td>120.000 × ${n}</td></tr>
+  <tr><td>Costo de transición</td><td class="n">−${nf(tr)}</td><td>Dato del caso</td></tr>
+  <tr class="k"><td>Beneficio si no hay reclamo</td><td class="n">${nf(gross)}</td><td></td></tr>
+  <tr><td>Diferencia dejada de pagar</td><td class="n">${nf(save*n)}</td><td>Lo ahorrado se vuelve deuda laboral</td></tr>
+  <tr><td>Recargos, multas e intereses</td><td class="n">${nf(save*n*m)}</td><td>${nf(m*100)} % de la diferencia</td></tr>
+  <tr><td>Costos legales</td><td class="n">${nf(l)}</td><td>Supuesto</td></tr>
+  <tr class="k"><td>Costo si se recaracteriza como relación laboral</td><td class="n bad">−${nf(liab)}</td><td></td></tr>
+  <tr class="k"><td>Beneficio esperado</td><td class="n ${exp>=0?"ok":"bad"}">${exp<0?"−":""}${nf(Math.abs(Math.round(exp)))}</td><td>${nf(gross)} − ${nf(p*100)} % × ${nf(liab)}</td></tr>
+  <tr class="k"><td>Punto de equilibrio</td><td class="n">${nf(be*100,1)} %</td><td>${nf(gross)} ÷ ${nf(liab)}</td></tr></tbody>`;
+ // chart expected value vs probability
+ const W=640,H=230,L=60,R=12,T=14,B=28,ps=[...Array(21)].map((_,i)=>i*5),vs=ps.map(q=>gross-q/100*liab),lo=Math.min(...vs,0)*1.1,hi=Math.max(...vs,0)*1.15;
+ const x=q=>L+(W-L-R)*q/100,y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+ let sv=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Beneficio esperado según la probabilidad de recaracterización como relación laboral">`;
+ const st=niceStep((hi-lo)/5);for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st)sv+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${Math.abs(v)<1e-6?"":'stroke-dasharray="3 4"'}/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${K(v)}</text>`;
+ [0,20,40,60,80,100].forEach(q=>sv+=`<text x="${x(q)}" y="${H-8}" text-anchor="middle">${q} %</text>`);
+ sv+=`<polyline points="${ps.map((q,i)=>`${x(q)},${y(vs[i])}`).join(" ")}" fill="none" stroke="var(--sea)" stroke-width="2.5"/>`;
+ sv+=`<line x1="${x(be*100)}" x2="${x(be*100)}" y1="${T}" y2="${H-B}" stroke="var(--coral)" stroke-dasharray="5 4"/><text x="${x(be*100)+5}" y="${T+12}" style="fill:var(--coral);font-weight:600">equilibrio ${nf(be*100)} %</text>`;
+ sv+=`<circle cx="${x(p*100)}" cy="${y(exp)}" r="5" fill="var(--ink)"/><text x="${x(p*100)}" y="${y(exp)-9}" text-anchor="middle" style="fill:var(--ink);font-weight:600">${KS(exp)}</text></svg>`;
+ $("lbChart").innerHTML=sv;
+ const ms=[0,.15,.3,.5,.75,1],ns=[1,2,3,4,5];
+ let h=`<table class="heat"><thead><tr><th>Recargos ↓ · Años →</th>${ns.map(k=>`<th>${k}</th>`).join("")}</tr></thead><tbody>`;
+ ms.forEach(mm=>{h+=`<tr><th>${nf(mm*100)} %</th>`+ns.map(k=>{const g=save*k-tr,lb=save*k*(1+mm)+l,b=Math.max(0,g/lb);const c=b<.4?"#c2412d":b<.6?"#b7800f":"#2f8f5b";return`<td style="background:${c}">${nf(b*100)} %</td>`}).join("")+"</tr>"});
+ $("lbHeat").innerHTML=h+"</tbody></table>";
+ const fee=S.fee*1000,carg=480000*S.ch/100,net=carg-fee;
+ $("lbCmp").innerHTML=`<tr><td>Efecto neto anual</td><td class="n">+${nf(save)}</td><td class="n">${net<0?"−":"+"}${nf(Math.abs(net))}</td></tr>
+  <tr><td>Beneficio esperado a ${n} años</td><td class="n ${exp>=0?"ok":"bad"}">${exp<0?"−":"+"}${nf(Math.abs(Math.round(exp)))}</td><td class="n ${net*n-40000>=0?"ok":"bad"}">${net*n-40000<0?"−":"+"}${nf(Math.abs(net*n-40000))}</td></tr>
+  <tr><td>Riesgo de relación de dependencia de los 12</td><td class="n bad">Alto</td><td class="n ok">Bajo: siguen contratados</td></tr>
+  <tr><td>Exposición cambiaria del costo</td><td class="n">Moneda local</td><td class="n ok">Dólares</td></tr>
+  <tr><td>Efecto en procesos</td><td class="n">Ninguno</td><td class="n ok">Estandariza cierre y pagos</td></tr>
+  <tr><td>Condición</td><td class="n">Opinión legal por país y cargo</td><td class="n">Opinión legal, SLA y revisión fiscal</td></tr>`;
+}
+["lp","lm","ll","ln"].forEach(i=>$(i).addEventListener("input",lab));
+
+/* ---------- routing ---------- */
+const GROUPS=[
+ ["Respuesta al caso","Las cuatro preguntas y los entregables",["respuesta","entregables","a3"]],
+ ["Dirección y Consejo","Vista ejecutiva, memo y acta",["ejecutiva","consejo"]],
+ ["Estrategia","Brecha, escenarios y pares",["brechas","escenarios","benchmark"]],
+ ["Ejecución","Hoja de ruta, procesos y equipo",["tactica","plan180","procesos","roles","outsourcing"]],
+ ["Tesorería y cambio","Coberturas, mercado y política",["tesoreria","mercado","politica"]],
+ ["Personas","Alternativas laborales",["laboral"]],
+ ["Caso y supuestos","Datos, supuestos y método",["caso","supuestos","metodologia"]]];
+const VIEWS=GROUPS.flatMap(g=>g[2]);
+const SHORT=[["Vista ejecutiva","Resumen"],["Matriz de riesgos y medidas","Riesgos"],["Hoja de ruta","Hoja de ruta"],["Indicadores y metas","Indicadores"],["De dónde a dónde","De dónde a dónde"],["Matriz RACI","RACI"],["Qué se gestiona en la región","Regional y local"],["Plan de 60","Plan 60–180 días"],["Diagnóstico y mapeo","Diagnóstico"],["Calendario de cierre","Calendario de cierre"],["Inventario de roles","Roles y FTE"],["Ruta por fases","Fases"],["Qué se terceriza","Alcance"],["Tesorería: coberturas","Tesorería"],["Opciones de cobertura","Coberturas"],["Opciones de concentración","Cash pooling"],["Plan de cierre de brechas","Cierre de brechas"],["Riesgo de recaracterización","Recaracterización"],["Alternativa: reducir la jornada","Jornada parcial"],["Comparación de las alternativas","Comparación"],["Escenarios de sensibilidad","Escenarios"],["Monitoreo activo","Mercado cambiario"],["Benchmark con fundaciones","Pares"],["Prácticas de referencia","Prácticas"],["Caso de estudio","Caso de estudio"],["Anexos del caso","Anexos"],["Condiciones de entrega","Entrega"],["Datos y supuestos","Supuestos"],["Registro de supuestos","Registro"],["A3 ejecutivo","A3 ejecutivo"],["Memo al Consejo","Memo"],["Borrador de acta","Acta"],["Política de gestión cambiaria","Política cambiaria"],["Entregables","Presentación y Excel"],["Metodología técnica","Metodología"],["Respuesta al caso","Respuesta"]];
+const shortL=t=>{t=t.trim();const m=SHORT.find(x=>t.startsWith(x[0]));return m?m[1]:t.split(":")[0].split(" ").slice(0,3).join(" ")};
+const PARTS={};
+VIEWS.forEach(id=>{const sec=$(id);const kids=[...sec.children];const parts=[];let cur=null;
+ kids.forEach(el=>{if(el.tagName==="H2"||!cur){cur=document.createElement("div");cur.className="part";cur.dataset.label=el.tagName==="H2"?shortL(el.textContent):(id==="ejecutiva"?"Resumen":shortL(sec.querySelector("h2")?.textContent||id));parts.push(cur)}cur.appendChild(el)});
+ parts.forEach(p=>sec.appendChild(p));PARTS[id]=parts});
+$("side").innerHTML=GROUPS.map((g,i)=>(i===0?'<div class="lab">Entrega</div>':i===1?'<div class="lab" style="margin-top:14px">Material complementario</div>':"")+`<a href="#${g[2][0]}" data-g="${i}" class="${i?"cx":"main"}">${g[0]}<small>${g[1]}</small></a>`).join("");
+function route(){
+ const raw=location.hash.slice(1),[hid,pi]=raw.split("~"),v=VIEWS.includes(hid)?hid:"respuesta",idx=Math.min(+pi||0,PARTS[v].length-1);
+ const gi=GROUPS.findIndex(g=>g[2].includes(v));
+ if(v==="laboral"){lab();pt()}if(v==="benchmark")bench();if(v==="mercado")fxLoad(false);if(v==="entregables")renderViewers();
+ VIEWS.forEach(id=>$(id).classList.toggle("on",id===v));
+ PARTS[v].forEach((p,i)=>p.classList.toggle("on",i===idx));
+ document.querySelectorAll("#side a").forEach(a=>a.classList.toggle("on",+a.dataset.g===gi));
+ const tabs=GROUPS[gi][2].flatMap(id=>PARTS[id].map((p,i)=>({id,i,l:p.dataset.label})));
+ $("sub").innerHTML=tabs.map(t=>`<a href="#${t.id}${t.i?"~"+t.i:""}" class="${t.id===v&&t.i===idx?"on":""}">${t.l}</a>`).join("");
+ const on=$("sub").querySelector("a.on");if(on)on.scrollIntoView({block:"nearest",inline:"nearest"});
+}
+window.addEventListener("hashchange",()=>{route();window.scrollTo(0,0)});
+buildLevers();heatmap();gantt();raci();riskReg();lab();pt();cal();ts();fte();osChart();mark("Plan base");render();route();
+</script>
+</body>
+</html>
