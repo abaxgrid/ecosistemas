@@ -111,7 +111,9 @@ footer{border-top:1px solid var(--line);margin-top:30px;padding-top:14px;font-si
 .xl td.f{background:light-dark(#f1f8f3,#14261c)}
 .xl code{font-size:12px;color:var(--sea)}
 .xlbox{max-height:70vh;overflow:auto;border:1px solid var(--line);border-radius:8px}
-.raci td,.raci th{text-align:center;white-space:nowrap}.raci td:first-child,.raci th:first-child{text-align:left;white-space:normal;min-width:210px}
+.raci{table-layout:fixed;width:100%}.raci td,.raci th{text-align:center;white-space:nowrap;padding:5px 2px}.raci td:first-child,.raci th:first-child{text-align:left;white-space:normal;width:34%;padding:5px 8px;font-size:13.5px}
+.raci th.rot{height:96px;vertical-align:bottom;padding:4px 0}.raci th.rot span{writing-mode:vertical-rl;transform:rotate(180deg);display:inline-block;font-size:12.5px;line-height:1.1;white-space:nowrap}
+.raci td{font-size:13px}
 .raci .R{background:#1d6a88;color:#fff}.raci .A{background:#d4573b;color:#fff}.raci .C{background:light-dark(#fdf3dc,#33290f);color:var(--warn)}.raci .I{background:var(--sea2);color:var(--sea)}
 .raci td.R,.raci td.A,.raci td.C,.raci td.I{font-weight:700;border:2px solid var(--card)}
 .memo{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px 32px;max-width:860px;margin:12px 0;line-height:1.6}
@@ -276,14 +278,15 @@ body.pa3{page:a3}
   </tbody>
  </table></div>
  <h2>Matriz RACI</h2>
- <p class="mute small">R = responsable de ejecutar · A = aprueba y rinde cuentas · C = consultado · I = informado.</p>
+ <p class="mute small">R = responsable de ejecutar · A = aprueba y rinde cuentas · C = consultado · I = informado. Consejo = Consejo y Comité de Finanzas · Fin. local = Finanzas de cada país · Legal = asesores legales.</p>
  <div class="card scroll"><table class="raci" id="raci"></table></div>
  </section>
 
 <!-- PLAN 180 -->
 <section id="plan180">
- <h2>Plan de 60, 90, 120 y 180 días</h2>
- <p>Secuencia desde el primer día del CFO: primero diagnóstico y control, luego decisiones del Consejo, después implementación y consolidación. Cada hito tiene entregables y un indicador para saber si se cumplió.</p>
+ <h2>Plan integrado: 180 días y fases de tercerización</h2>
+ <p>Secuencia desde el primer día del CFO: diagnóstico y control, decisiones del Consejo, implementación y consolidación. Cada hito indica en qué fase está la tercerización y la compuerta que debe cumplirse para avanzar; el plan sigue después del día 180 con las fases 3 y 4.</p>
+ <div class="card"><h3>Alcance tercerizado del trabajo transaccional</h3><div id="osChart"></div><p class="small mute">Porcentaje del volumen transaccional (pagos, registro, nómina, conciliaciones) que opera el proveedor al final de cada período. Supuesto.</p></div>
  <div class="ms">
   <div class="card"><div class="d">Días 1 a 60</div><h4>Diagnóstico y control inmediato</h4><ul class="small">
    <li>Entrevistas y mapeo de los procesos financieros actuales en las tres oficinas.</li>
@@ -294,6 +297,7 @@ body.pa3{page:a3}
    <li>Calendario de cierre común; conciliaciones bancarias semanales.</li>
    <li>Visibilidad bancaria de todas las cuentas en un solo reporte.</li>
    <li>Mapa de entidades legales por país: estatutos, registros, cuentas bancarias y qué donantes contratan con cada una.</li></ul>
+   <p class="small"><span class="pill p3">Fase 0 · Preparar</span> Procedimientos escritos, alcance a tercerizar y opinión legal y tributaria por entidad. <b>Compuerta:</b> procesos documentados y línea base medida.</p>
    <div class="kp"><b>Entregables:</b> informe de diagnóstico, mapa de procesos, flujo de caja v1, políticas en borrador.<br><b>Indicador:</b> 100 % de convenios inventariados; caja a 13 semanas cada lunes.</div></div>
   <div class="card"><div class="d">Día 90</div><h4>Decisiones del Consejo</h4><ul class="small">
    <li>Aprobación de la política cambiaria, la reserva mínima, la meta de indirectos y los USD 100 mil.</li>
@@ -302,6 +306,7 @@ body.pa3{page:a3}
    <li>Reporte ejecutivo mensual, primera versión.</li>
    <li>Solicitud de propuestas a proveedores regionales de servicios transaccionales.</li>
    <li>Matriz de riesgos con dueños y disparadores.</li></ul>
+   <p class="small"><span class="pill p3">Fase 1 · Estandarizar en casa</span> Equipo regional virtual con el mismo flujo en los tres países; solicitud de propuestas y acuerdos de nivel de servicio.</p>
    <div class="kp"><b>Entregables:</b> acta con resoluciones, plan de conversiones, reporte ejecutivo v1.<br><b>Indicador:</b> cierre en 10 días o menos en los tres países.</div></div>
   <div class="card"><div class="d">Día 120</div><h4>Implementación</h4><ul class="small">
    <li>Plan de cuentas regional mapeado sobre los tres sistemas y capa común de reportes.</li>
@@ -309,6 +314,7 @@ body.pa3{page:a3}
    <li>Herramienta de costo total y semáforo para propuestas nuevas.</li>
    <li>Cuenta concentradora en dólares en Panamá con fondeo programado a las oficinas.</li>
    <li>Selección del proveedor regional y plan de transición; reasignación del personal definida.</li></ul>
+   <p class="small"><span class="pill p3">Fin de la fase 1</span> <b>Compuerta:</b> mismo proceso en los tres países durante dos cierres; proveedor seleccionado; contrato marco y órdenes por entidad firmados.</p>
    <div class="kp"><b>Entregables:</b> plan de cuentas común, modelo de presupuesto, contrato del proveedor.<br><b>Indicador:</b> cierre en 7 días hábiles; posición cambiaria abierta ≤ 70 %.</div></div>
   <div class="card"><div class="d">Día 180</div><h4>Consolidación</h4><ul class="small">
    <li>Cierre a más tardar el día hábil +3 en Costa Rica y Panamá; ≤ 5 en Colombia.</li>
@@ -316,7 +322,22 @@ body.pa3{page:a3}
    <li>Conciliaciones y reportes a donantes automatizados.</li>
    <li>Primer informe trimestral al Comité de Finanzas con sensibilidad cambiaria.</li>
    <li>Revisión del plan y del presupuesto 2028 con datos de seis meses.</li></ul>
+   <p class="small"><span class="pill p2">Fase 2 · Piloto en paralelo</span> El proveedor opera pagos y nómina de la entidad de Panamá mientras el equipo replica el trabajo. <b>Compuerta:</b> dos cierres con precisión de pagos ≥ 99,5 % y cero incidentes críticos.</p>
    <div class="kp"><b>Entregables:</b> informe trimestral, evaluación del piloto, presupuesto 2028.<br><b>Indicador:</b> posición abierta ≤ 60 %; tiempo transaccional ≤ 65 %.</div></div>
+   <div class="card" style="border-top-color:var(--sea)"><div class="d">Meses 7 a 12</div><h4>Escalar por olas</h4><ul class="small">
+   <li>Ola 1: Costa Rica; ola 2: Colombia, cuando su cierre esté estabilizado.</li>
+   <li>Se suman registro contable, conciliaciones y reportes estándar a donantes.</li>
+   <li>El personal pasa a control de convenios y análisis.</li>
+   <li>Cierre a más tardar DH+3 en los tres países.</li></ul>
+   <p class="small"><span class="pill p2">Fase 3</span> <b>Compuerta:</b> cada ola repite los criterios del piloto durante dos cierres.</p>
+   <div class="kp"><b>Indicador:</b> 80 % del volumen transaccional con el proveedor; tiempo transaccional ≤ 60 %.</div></div>
+  <div class="card" style="border-top-color:var(--sand)"><div class="d">Año 2</div><h4>Optimizar y gobernar</h4><ul class="small">
+   <li>Revisión trimestral de niveles de servicio y costos.</li>
+   <li>Automatización y decisión sobre plataforma contable única.</li>
+   <li>Prueba del plan de salida del proveedor.</li>
+   <li>Revisión anual con la Dirección frente a la línea base.</li></ul>
+   <p class="small"><span class="pill p4">Fase 4</span> Gobierno regional del servicio.</p>
+   <div class="kp"><b>Indicador:</b> tiempo transaccional ≤ 50 %; posición cambiaria abierta ≤ 40 %.</div></div>
  </div>
  <div class="card scroll" style="margin-top:14px"><table>
   <thead><tr><th>Frente</th><th>Día 60</th><th>Día 90</th><th>Día 120</th><th>Día 180</th></tr></thead>
@@ -326,6 +347,7 @@ body.pa3{page:a3}
    <tr><td><b>Tipo de cambio</b></td><td>Exposición medida; borrador de política</td><td>Política aprobada; conversiones escalonadas</td><td>Posición abierta ≤ 70 %</td><td>≤ 60 %; evaluar NDF en COP</td></tr>
    <tr><td><b>Proyectos y donantes</b></td><td>Inventario de convenios</td><td>Meta de indirectos aprobada</td><td>Semáforo de propuestas</td><td>Indirectos medidos por convenio</td></tr>
    <tr><td><b>Personas y modelo</b></td><td>Opinión legal de los 12 cargos</td><td>Solicitud de propuestas</td><td>Proveedor seleccionado</td><td>Piloto operando; personal reasignado</td></tr>
+   <tr><td><b>Tercerización</b></td><td>Fase 0: preparar</td><td>Fase 1: estandarizar en casa</td><td>Compuerta de la fase 1</td><td>Fase 2: piloto en Panamá (20 %)</td></tr>
    <tr><td><b>Gobierno</b></td><td>Matriz de riesgos borrador</td><td>Resoluciones del Consejo</td><td>Reporte mensual estable</td><td>Informe trimestral al Comité</td></tr>
   </tbody>
  </table></div>
@@ -368,51 +390,8 @@ body.pa3{page:a3}
    <tr><td><b>Presupuesto y proyección</b></td><td>Presupuesto anual; seguimiento mensual en CR y trimestral en PA y CO</td><td>Desviación, frecuencia, tiempo de preparación</td><td>Presupuesto anual con seguimiento mensual por país y proyecto y proyección al cierre</td><td>FP&amp;A</td></tr>
   </tbody>
  </table></div>
-</section>
-
-<!-- ROLES -->
-<section id="roles">
- <h2>Inventario de roles y análisis de FTE</h2>
- <p>Cómo se reparte hoy el trabajo del equipo financiero y cómo debería repartirse con el nuevo modelo. El caso solo da dos datos sobre el equipo: que el 75 % de su tiempo se va en tareas operativas y transaccionales, y que hay 12 personas en la propuesta contractual con un costo de USD 480 mil. Todo lo demás es supuesto y está marcado.</p>
- <p class="small"><span class="tag d">Dato del caso</span> viene del documento · <span class="tag v">Derivado</span> se calcula con datos del caso · <span class="tag s">Supuesto</span> no está en el caso y debe validarse en el diagnóstico</p>
- <div class="kpis" id="fteK"></div>
- <div class="card scroll"><table id="fteTbl"></table></div>
- <div class="grid2">
-  <div class="card"><h3>Composición del tiempo, hoy y con el modelo propuesto</h3><div id="fteChart"></div>
-   <div class="legend"><span><i style="background:var(--coral)"></i>Transaccional</span><span><i style="background:var(--sand)"></i>Control y cumplimiento</span><span><i style="background:var(--sea)"></i>Análisis y socio de negocio</span></div></div>
-  <div class="card"><h3>Recomendaciones</h3><ol class="small">
-   <li><b>Crear dos roles regionales que hoy no existen:</b> contralor regional y tesorero regional. Pueden cubrirse con promoción interna antes que con contrataciones.</li>
-   <li><b>Llevar pagos, registro y nómina al proveedor regional</b> y reasignar a esas personas a control de convenios y soporte de elegibilidad, donde hoy falta capacidad.</li>
-   <li><b>Formar un equipo de finanzas de proyectos (FP&amp;A)</b> que acompañe a programas desde la formulación y cargue el tiempo real del personal a los convenios.</li>
-   <li><b>Mantener un contador por país</b>, porque cada país tiene su propia entidad legal con libros, impuestos y reportes propios, y para el cierre en DH+3.</li>
-   <li><b>No reducir FTE en el año 1:</b> la capacidad liberada se usa para cerrar brechas de control y análisis; el ahorro viene de los indirectos recuperados y del costo cargado a proyectos.</li>
-   <li><b>Validar el inventario en los días 1 a 60</b> con entrevistas y registro de tiempo de dos semanas por persona.</li>
-  </ol></div>
- </div>
- <div class="card"><h3>Lo que falta saber del caso</h3><ul class="small">
-   <li>Cuántas personas tiene el equipo financiero por país y con qué cargos.</li>
-   <li>Cuáles son las 12 personas de la propuesta contractual: si son de Finanzas, de programas o de soporte.</li>
-   <li>Costo por cargo y por país; qué parte se carga hoy a proyectos.</li>
-   <li>Cómo se reparte el 75 % transaccional entre tareas (pagos, registro, nómina, reportes).</li>
- </ul></div>
-</section>
-
-<!-- OUTSOURCING -->
-<section id="outsourcing">
- <h2>Ruta por fases: de la gestión interna a la tercerización</h2>
- <p>No se terceriza un proceso desordenado: primero se estandariza en casa, luego se prueba con el proveedor en paralelo y solo después se escala por país. Cada fase tiene una compuerta con criterios medibles; si no se cumplen, no se avanza. Las cifras de alcance y plazos son supuestos para planificar.</p>
- <div class="card"><h3>Alcance tercerizado del trabajo transaccional</h3><div id="osChart"></div><p class="small mute">Porcentaje del volumen transaccional (pagos, registro, nómina, conciliaciones) que opera el proveedor al final de cada período. Supuesto.</p></div>
- <div class="card scroll"><table>
-  <thead><tr><th>Fase</th><th>Plazo</th><th>Modelo</th><th>Qué se hace</th><th>Compuerta para avanzar</th></tr></thead>
-  <tbody>
-   <tr><td><b>0. Preparar</b></td><td>Días 1–60</td><td>Interno, por país</td><td>Mapeo de procesos actuales; procedimientos escritos; plan de cuentas común; línea base de indicadores; definir qué se terceriza y qué se retiene; mapa de entidades legales; opinión legal y tributaria por entidad.</td><td>Procedimientos documentados de los procesos a tercerizar; línea base medida; opinión legal favorable.</td></tr>
-   <tr><td><b>1. Estandarizar en casa</b></td><td>Días 60–120</td><td>Centro de servicios compartido interno</td><td>Un equipo regional virtual procesa pagos y registro con el mismo flujo en los tres países; solicitud de propuestas; diseño de acuerdos de nivel de servicio; contrato marco y órdenes de servicio por entidad; plan de reasignación y formación del personal.</td><td>Mismo proceso en los tres países durante dos cierres; proveedor seleccionado; contrato firmado.</td></tr>
-   <tr><td><b>2. Piloto en paralelo</b></td><td>Días 120–180</td><td>Co-sourcing</td><td>El proveedor opera pagos y nómina de la entidad de Panamá (en dólares, sin riesgo cambiario) mientras el equipo interno replica el trabajo; el personal acompaña y documenta.</td><td>Dos cierres con precisión de pagos ≥ 99,5 %, nivel de servicio ≥ 95 % y cero incidentes críticos.</td></tr>
-   <tr><td><b>3. Escalar por olas</b></td><td>Meses 7–12</td><td>Tercerizado con supervisión interna</td><td>Ola 1: Costa Rica. Ola 2: Colombia, cuando su cierre esté estabilizado. Se suman registro contable, conciliaciones y reportes estándar a donantes. El personal pasa a control de convenios y análisis.</td><td>Cada ola repite los criterios del piloto durante dos cierres antes de la siguiente.</td></tr>
-   <tr><td><b>4. Optimizar y gobernar</b></td><td>Año 2</td><td>Tercerizado con gobierno regional</td><td>Revisión trimestral de niveles de servicio; automatización; decisión sobre plataforma contable única; revisión de costos y de alcance adicional; prueba del plan de salida.</td><td>Revisión anual con la Dirección: costo, calidad y riesgo frente a la línea base.</td></tr>
-  </tbody>
- </table></div>
- <h2>Qué se terceriza, qué se comparte y qué se retiene</h2>
+<h3 style="margin-top:22px">Alcance de la tercerización: qué se terceriza, qué se comparte y qué se retiene</h3>
+ <p class="small mute">Resultado del diagnóstico: los procesos marcados para el proveedor en la tabla de arriba. Las fases y compuertas están en el <a href="#plan180">Plan integrado</a>.</p>
  <div class="card scroll"><table>
   <thead><tr><th>Tercerizado</th><th>Compartido (co-sourcing)</th><th>Retenido en la Fundación</th></tr></thead>
   <tbody><tr>
@@ -443,6 +422,36 @@ body.pa3{page:a3}
  </div>
  <div class="note"><b>Por qué en este orden:</b> Panamá primero porque opera en dólares y está en el mismo país del proveedor; Costa Rica después porque ya cierra en 12 días; Colombia al final porque su cierre de 35 días necesita estabilizarse antes de transferirlo. El modelo supone USD 40 mil de transición para cubrir el período en paralelo de las fases 2 y 3; es un supuesto a confirmar con las propuestas de los proveedores.</div>
 </section>
+
+<!-- ROLES -->
+<section id="roles">
+ <h2>Inventario de roles y análisis de FTE</h2>
+ <p>Cómo se reparte hoy el trabajo del equipo financiero y cómo debería repartirse con el nuevo modelo. El caso solo da dos datos sobre el equipo: que el 75 % de su tiempo se va en tareas operativas y transaccionales, y que hay 12 personas en la propuesta contractual con un costo de USD 480 mil. Todo lo demás es supuesto y está marcado.</p>
+ <p class="small"><span class="tag d">Dato del caso</span> viene del documento · <span class="tag v">Derivado</span> se calcula con datos del caso · <span class="tag s">Supuesto</span> no está en el caso y debe validarse en el diagnóstico</p>
+ <div class="kpis" id="fteK"></div>
+ <div class="card scroll"><table id="fteTbl"></table></div>
+ <div class="grid2">
+  <div class="card"><h3>Composición del tiempo, hoy y con el modelo propuesto</h3><div id="fteChart"></div>
+   <div class="legend"><span><i style="background:var(--coral)"></i>Transaccional</span><span><i style="background:var(--sand)"></i>Control y cumplimiento</span><span><i style="background:var(--sea)"></i>Análisis y socio de negocio</span></div></div>
+  <div class="card"><h3>Recomendaciones</h3><ol class="small">
+   <li><b>Crear dos roles regionales que hoy no existen:</b> contralor regional y tesorero regional. Pueden cubrirse con promoción interna antes que con contrataciones.</li>
+   <li><b>Llevar pagos, registro y nómina al proveedor regional</b> y reasignar a esas personas a control de convenios y soporte de elegibilidad, donde hoy falta capacidad.</li>
+   <li><b>Formar un equipo de finanzas de proyectos (FP&amp;A)</b> que acompañe a programas desde la formulación y cargue el tiempo real del personal a los convenios.</li>
+   <li><b>Mantener un contador por país</b>, porque cada país tiene su propia entidad legal con libros, impuestos y reportes propios, y para el cierre en DH+3.</li>
+   <li><b>No reducir FTE en el año 1:</b> la capacidad liberada se usa para cerrar brechas de control y análisis; el ahorro viene de los indirectos recuperados y del costo cargado a proyectos.</li>
+   <li><b>Validar el inventario en los días 1 a 60</b> con entrevistas y registro de tiempo de dos semanas por persona.</li>
+  </ol></div>
+ </div>
+ <div class="card"><h3>Lo que falta saber del caso</h3><ul class="small">
+   <li>Cuántas personas tiene el equipo financiero por país y con qué cargos.</li>
+   <li>Cuáles son las 12 personas de la propuesta contractual: si son de Finanzas, de programas o de soporte.</li>
+   <li>Costo por cargo y por país; qué parte se carga hoy a proyectos.</li>
+   <li>Cómo se reparte el 75 % transaccional entre tareas (pagos, registro, nómina, reportes).</li>
+ </ul></div>
+</section>
+
+<!-- OUTSOURCING -->
+<section id="outsourcing" hidden></section>
 
 <!-- TESORERIA -->
 <section id="tesoreria">
@@ -1229,6 +1238,7 @@ function line(el,cats,vals,ref,fmt){
 
 /* ---------- static pieces ---------- */
 const RR=["Consejo / Comité de Finanzas","Dirección Ejecutiva","CFO","Contralor regional","Tesorería","FP&A","Finanzas local","Programas","RR. HH.","Asesores legales"];
+const RRS=["Consejo","Dir. Ejecutiva","CFO","Contralor","Tesorería","FP&A","Fin. local","Programas","RR. HH.","Legal"];
 const RACI=[
  ["Política cambiaria y de conversiones","A","C","R","C","R","","I","I","",""],
  ["Ejecución de conversiones y liquidez","I","I","A","","R","C","C","","",""],
@@ -1243,7 +1253,7 @@ const RACI=[
  ["Decisión contractual o tercerización","A","R","R","","","C","C","C","R","R"],
  ["Matriz de riesgos y reporte ejecutivo","I","A","R","C","C","R","C","C","C","C"]];
 function riskReg(){const cl=v=>v>=15?"p1":v>=8?"p2":"p4";$("riskReg").innerHTML=`<thead><tr><th>#</th><th>Riesgo</th><th>Causa</th><th class="n">P</th><th class="n">I</th><th class="n">Puntaje</th><th>Medidas de mitigación</th><th>Dueño</th><th>Disparador</th><th class="n">Residual</th></tr></thead><tbody>${RISKS.map((r,i)=>{const m=RMIT[i],sc=r[1]*r[2],rs=m[4][0]*m[4][1];return`<tr><td>${i+1}</td><td><b>${r[0]}</b></td><td>${m[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n"><span class="pill ${cl(sc)}">${sc}</span></td><td>${m[1]}</td><td>${m[2]}</td><td>${m[3]}</td><td class="n"><span class="pill ${cl(rs)}">${rs}</span></td></tr>`}).join("")}</tbody>`}
-function raci(){$("raci").innerHTML=`<thead><tr><th>Actividad</th>${RR.map(r=>`<th>${r}</th>`).join("")}</tr></thead><tbody>${RACI.map(([a,...v])=>`<tr><td>${a}</td>${v.map(x=>`<td class="${x}">${x}</td>`).join("")}</tr>`).join("")}</tbody>`}
+function raci(){$("raci").innerHTML=`<thead><tr><th>Actividad</th>${RR.map((r,i)=>`<th class="rot" title="${r}"><span>${RRS[i]}</span></th>`).join("")}</tr></thead><tbody>${RACI.map(([a,...v])=>`<tr><td>${a}</td>${v.map(x=>`<td class="${x}">${x}</td>`).join("")}</tr>`).join("")}</tbody>`}
 const RISKS=[["Liquidez irrestricta",5,5],["Información tardía",4,4],["Cambiario USD/local",3,4],["Euros",3,3],["Laboral (contratos)",3,5],["Donantes / elegibilidad",2,4],["Capacidad del equipo",4,3]];
 const RMIT=[
  ["Reducción del aporte del fundador sin fuentes que lo reemplacen","Reserva mínima de 3 meses; flujo de caja a 13 semanas; meta de indirectos de 12 %; plan de fondos irrestrictos; plan de contingencia aprobado","CFO / Dirección","Reserva < 3 meses o caja a 13 semanas < 1 mes de gasto",[3,4]],
@@ -1666,12 +1676,13 @@ const GROUPS=[
  ["Respuesta al caso","Las cuatro preguntas y los entregables",["respuesta","entregables","a3"]],
  ["Dirección y Consejo","Vista ejecutiva, memo y acta",["ejecutiva","consejo"]],
  ["Estrategia","Brecha, escenarios y pares",["brechas","escenarios","benchmark"]],
- ["Ejecución","Diagnóstico, hoja de ruta y tercerización",["procesos","tactica","plan180","outsourcing"]],
+ ["Ejecución","Diagnóstico, hoja de ruta y tercerización",["procesos","tactica","plan180"]],
  ["Tesorería y cambio","Coberturas, mercado y política",["tesoreria","mercado","politica"]],
  ["Personas","Roles, FTE y alternativas laborales",["roles","laboral"]],
  ["Caso y supuestos","Datos, supuestos y método",["caso","supuestos","metodologia"]]];
 const VIEWS=GROUPS.flatMap(g=>g[2]);
-const SHORT=[["Vista ejecutiva","Resumen"],["Matriz de riesgos y medidas","Riesgos"],["Hoja de ruta consolidada","Consolidado"],["Hoja de ruta","Hoja de ruta"],["Indicadores y metas","Indicadores"],["De dónde a dónde","De dónde a dónde"],["Matriz RACI","RACI"],["Qué se gestiona en la región","Regional y local"],["Plan de 60","Plan 60–180 días"],["Diagnóstico y mapeo","Diagnóstico"],["Calendario de cierre","Calendario de cierre"],["Inventario de roles","Roles y FTE"],["Ruta por fases","Fases"],["Qué se terceriza","Alcance"],["Tesorería: coberturas","Tesorería"],["Opciones de cobertura","Coberturas"],["Opciones de concentración","Cash pooling"],["Plan de cierre de brechas","Cierre de brechas"],["Riesgo de recaracterización","Recaracterización"],["Alternativa: reducir la jornada","Jornada parcial"],["Comparación de las alternativas","Comparación"],["Escenarios de sensibilidad","Escenarios"],["Monitoreo activo","Mercado cambiario"],["Benchmark con fundaciones","Pares"],["Prácticas de referencia","Prácticas"],["Caso de estudio","Caso de estudio"],["Anexos del caso","Anexos"],["Condiciones de entrega","Entrega"],["Datos y supuestos","Supuestos"],["Registro de supuestos","Registro"],["A3 ejecutivo","A3 ejecutivo"],["Memo al Consejo","Memo"],["Borrador de acta","Acta"],["Política de gestión cambiaria","Política cambiaria"],["Entregables","Presentación y Excel"],["Metodología técnica","Metodología"],["Respuesta al caso","Respuesta"]];
+const ALIAS={outsourcing:"procesos"};
+const SHORT=[["Vista ejecutiva","Resumen"],["Matriz de riesgos y medidas","Riesgos"],["Hoja de ruta consolidada","Consolidado"],["Hoja de ruta","Hoja de ruta"],["Indicadores y metas","Indicadores"],["De dónde a dónde","De dónde a dónde"],["Matriz RACI","RACI"],["Qué se gestiona en la región","Regional y local"],["Plan integrado","Plan integrado"],["Plan de 60","Plan 60–180 días"],["Diagnóstico y mapeo","Diagnóstico y alcance"],["Calendario de cierre","Calendario de cierre"],["Inventario de roles","Roles y FTE"],["Ruta por fases","Fases"],["Qué se terceriza","Alcance"],["Tesorería: coberturas","Tesorería"],["Opciones de cobertura","Coberturas"],["Opciones de concentración","Cash pooling"],["Plan de cierre de brechas","Cierre de brechas"],["Riesgo de recaracterización","Recaracterización"],["Alternativa: reducir la jornada","Jornada parcial"],["Comparación de las alternativas","Comparación"],["Escenarios de sensibilidad","Escenarios"],["Monitoreo activo","Mercado cambiario"],["Benchmark con fundaciones","Pares"],["Prácticas de referencia","Prácticas"],["Caso de estudio","Caso de estudio"],["Anexos del caso","Anexos"],["Condiciones de entrega","Entrega"],["Datos y supuestos","Supuestos"],["Registro de supuestos","Registro"],["A3 ejecutivo","A3 ejecutivo"],["Memo al Consejo","Memo"],["Borrador de acta","Acta"],["Política de gestión cambiaria","Política cambiaria"],["Entregables","Presentación y Excel"],["Metodología técnica","Metodología"],["Respuesta al caso","Respuesta"]];
 const shortL=t=>{t=t.trim();const m=SHORT.find(x=>t.startsWith(x[0]));return m?m[1]:t.split(":")[0].split(" ").slice(0,3).join(" ")};
 const PARTS={};
 VIEWS.forEach(id=>{const sec=$(id);const kids=[...sec.children];const parts=[];let cur=null;
@@ -1679,7 +1690,7 @@ VIEWS.forEach(id=>{const sec=$(id);const kids=[...sec.children];const parts=[];l
  parts.forEach(p=>sec.appendChild(p));PARTS[id]=parts});
 $("side").innerHTML=GROUPS.map((g,i)=>(i===0?'<div class="lab">Entrega</div>':i===1?'<div class="lab" style="margin-top:14px">Material complementario</div>':"")+`<a href="#${g[2][0]}" data-g="${i}" class="${i?"cx":"main"}">${g[0]}<small>${g[1]}</small></a>`).join("");
 function route(){
- const raw=location.hash.slice(1),[hid,pi]=raw.split("~"),v=VIEWS.includes(hid)?hid:"respuesta",idx=Math.min(+pi||0,PARTS[v].length-1);
+ const raw=location.hash.slice(1),[hid0,pi]=raw.split("~"),hid=ALIAS[hid0]||hid0,v=VIEWS.includes(hid)?hid:"respuesta",idx=Math.min(+pi||0,PARTS[v].length-1);
  const gi=GROUPS.findIndex(g=>g[2].includes(v));
  if(v==="laboral"){lab();pt()}if(v==="benchmark")bench();if(v==="mercado")fxLoad(false);if(v==="entregables")renderViewers();
  VIEWS.forEach(id=>$(id).classList.toggle("on",id===v));
