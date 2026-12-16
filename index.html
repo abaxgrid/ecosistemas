@@ -1927,7 +1927,14 @@ function renderViewers(){renderDeck();renderBook()}
 async function exportPdf(){document.body.classList.add("pdf");const prev=document.documentElement.style.colorScheme;document.documentElement.style.colorScheme="light";renderViewers();msg("En el diálogo, elige “Guardar como PDF”.");
  await new Promise(r=>setTimeout(r,150));window.print();setTimeout(()=>{document.body.classList.remove("pdf");document.documentElement.style.colorScheme=prev},600)}
 async function run(btn,fn){btn.disabled=true;msg("Preparando…");try{await fn();msg("Descargado.")}catch(e){msg("No se pudo generar el archivo: "+e.message)}btn.disabled=false}
-$("bXls").addEventListener("click",e=>run(e.target,exportXlsx));
+// El Excel con formato se sirve como archivo junto a la página; si no está disponible, se genera aquí con el mismo contenido y las mismas fórmulas.
+const XLS_FILE="Ecosistemas_Vivos_analisis_CFO_v2.xlsx";
+async function downloadXlsx(){
+ try{const r=await fetch(XLS_FILE,{cache:"no-store"});if(r.ok){const buf=await r.arrayBuffer(),h=new Uint8Array(buf.slice(0,2));
+   if(h[0]===0x50&&h[1]===0x4B&&buf.byteLength>20000){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));a.download=XLS_FILE;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);return}}}catch(e){}
+ await exportXlsx();
+}
+$("bXls").addEventListener("click",e=>run(e.target,downloadXlsx));
 $("bPpt").addEventListener("click",e=>run(e.target,()=>exportPptx()));
 $("bPpt2").addEventListener("click",e=>run(e.target,()=>exportPptx("a3")));
 $("bPdf").addEventListener("click",()=>exportPdf());
